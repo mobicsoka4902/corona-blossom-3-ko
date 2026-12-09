@@ -1,0 +1,414 @@
+0		マスドライバー。	A mass driver.
+1		日本語で言うなら、大質量射出装置といったところだろうか。	In other words, a huge, electromagnetic catapult.
+2		乱暴な言い方をすれば、重力を振り切るほどの速さで、宇宙に荷物を放り投げる装置だ。	In simple terms, it's a device that flings objects into space at a high enough speed to break free of the planet's gravity.
+3		形は、線路を地面からはぎ取って、空に向けたモノだと思って貰えると分かり易いだろうか。	Maybe it's easiest to picture it as a long train track, with the end pointing up towards the sky.
+4		さて、“装置”なんていうからさほど大きなものは想像しないだろう。	The word "catapult" probably makes it sound a little small.
+5		しかし、野球の公式ボール大の物質を宇宙に届けるのに、全長1000kmは優に超える加速線路が必要になる。	In order to launch an object the size of a baseball into space, however, you'd need a runway well over 1000 kilometers long.
+6		越えるべきは重力の呪縛。	We need to overcome the curse of gravity.
+7		それには、秒速８キロメートルという第一宇宙速度を超える速度が必要だ。	To do that, we first have to reach escape velocity: a speed of eight kilometers per second.
+8		故に、マスドライバーとは、もはや装置ではなく、施設といって過言ではない。	Any mass driver would therefore end up looking more like some huge piece of infrastructure than a mere "catapult."
+9		しかし、それでもマスドライバーは装置なのだ。	But that's what it remains, nevertheless.
+10		ただひとつの目的のためだけに存在する――それが“装置”なのだから。	A machine built with one single purpose in mind.
+11		宇宙に運ぶための長大な装置。	Flinging things far into space.
+12		もはや、そのレールは巨人の足に付けられた鎖だ。	So massive, that its rails might be mistaken for some crazy, Brobdingnagian invention - a chain with which to shackle the legs of a giant.
+13		この世界から逃がすまいと、自由を奪い、翼を溶かす鉄の鎖。	A vast, steel chain, designed to rid some titan of its freedom, and keep it from escaping this world.
+14		それでも、その鎖は宇宙へ続く装置なのだ。	A chain reaching into space.
+15		ただひとつの目的のために作られる、無骨な意志の塊である。	It will be an embodiment of our doggedness, our collective determination, created with one single purpose in mind.
+16	リリ	「おーっす」	"'Sup!"
+17	景次	「……ああ、リリか。どうした？」	"Oh, Lily. What's up?"
+18		かけられた声にヴォークスの整備作業から顔を上げると、すっかり風景に馴染んでる海賊船長の姿が見えた。	I look up from the maintenance work I'm doing, and spot a certain space pirate, who I'm now pretty used to seeing around here - to the extent that she tends to blend into the background a little.
+19		アルネも、作業の手を止め、リリの顔をマジマジと見る。	R-ne also stops working, and fixes her eyes on Lily's face.
+20	アルネ	「またサボり？%D$vl1;　その場合、%D$vl2;アルネにはユニへの報告の義務がある」	"Slacking off again? In that case, it's R-ne's duty to report it to Yunie."
+21	リリ	「ちげーよ。銭湯の方の作業が早く終わったから、%D$vl1;ちょっと暇つぶしに。%D$vl2;ほい、%D$vl3;差し入れ」	"I'm not slacking. I finished my work at the bathhouse early, so I came over here to kill some time. Here, have a little snack."
+22	景次	「お、アイスか。ちょうど一段落したし、休むかな」	"Oh, ice cream. This is a good place to stop, so let's take a break."
+23	アルネ	「わぁー♪%D$vl1;　ね、ね、シャモ、%D$vl2;アルネの分はある？」	"Yay! ♪ Hey, hey, Shamo. Do you have some for R-ne too?"
+24	リリ	「ああ、%D$vl1;買ってきてあるぞ、%D$vl2;ほれ」	"Yeah, I bought some for you too. Here."
+25	アルネ	「おお、%D$vl1;これはハゲダツ！%D$vl2;　しかも、%D$vl3;マッチャ！」	"Ohhh, this is Hagedasz! And green tea flavor, too!"
+26	リリ	「んな略し方するヤツ初めてだぞ。%D$vl1;あと、%D$vl2;シャモ言うなら返せ、%D$vl3;金属娘」	"I've never heard anybody pronounce it like that. And if you're gonna call me 'Shamo,' you'd better give that back, Little Miss Metal."
+27		苦笑しながらリリがカップアイスを取ろうとすると、アルネはひょいっと避け。	Lily smiles wryly, and tries to take back the cup of ice cream, but R-ne nimbly gets out of her way.
+28	アルネ	「えへへっ、ありがと、シャモ♪%D$vl1;　冷蔵庫からハチミツ取って食べてくるー」	"Ehehe. Thanks, Shamo. ♪ Gonna get some honey from the fridge to eat it with."
+29	景次	「じーちゃんキレるから、前みたいにかけ過ぎんなよー？」	"Just don't put too much on it, or else Gramps is going to get angry again."
+30	アルネ	「Ｊａー！　わかってるー！」	"Ja! R-ne knows!"
+31	リリ	「ったく。%D$vl1;なんか前より生意気になってないか？」	"Sheesh. Has she gotten even more cheeky than before?"
+32	景次	「ああ、最近磨きがかかってるよ」	"Yeah, looks like that's something she's been working on."
+33	リリ	「あーあ、%D$vl1;困ったもんだぜ。%D$vl2;……で、%D$vl3;アンタはなにしてたんだ？」	"Ah, what a pain in the ass. ...So, what're %i1you%id workin' on?"
+34	景次	「なにって見ての通り、いつもと同じお客さんのヴォークスの整備だけど」	"Just the usual, as you can see - another customer's VORKS."
+35	リリ	「謎の金属生命体を宇宙にぶっ飛ばそうとしてるヤツが、%D$vl1;まぁ悠長なこって」	"You're acting pretty easygoing, for a guy who's supposedly plannin' on firing a mysterious metallic lifeform up into space some time soon."
+36	景次	「アルネの件と仕事は全く別の話だ。それに、アルネ用のは午後からやるからな」	"That's got nothing to do with work. I'll work on the device for R-ne this afternoon."
+37	リリ	「ほう、%D$vl1;なに作ってんだ？」	"Oho? Whatcha cookin' up?"
+38	景次	「んー、アルネが宇宙空間で方向を変えるための推進器だな」	"Hmm... Right now, I'm working on a propeller that will allow R-ne to adjust her trajectory in the void of space."
+39	リリ	「宇宙空間での方向転換なら、%D$vl1;アルネの自力でもいーんじゃねえの？」	"Can't she change course in space by herself?"
+40	景次	「そうなんだけどさ。やっぱあまりフラクタリウムは使わせたくないんだよ。宇宙でなにがあるかわからないし」	"Well, she could, but I don't want her to use up too much of her fractalium that way, because you never know what might happen."
+41	景次	「だから、午後からちょっと、瀬田のおっちゃんトコに行って、アドバイスもらおうかなって。あの人、こういうのに詳しいから」	"So I'm planning to visit Mr. Seta this afternoon, to ask for some advice. He's an expert on stuff like this."
+42	リリ	「ふぅん、%D$vl1;なるほどな」	"Hmm, I see."
+43	景次	「――って、話し込んじゃったな。アイス溶けるな」	"...Sorry for chattering so much. The ice cream is going to melt."
+44	リリ	「ああ、%D$vl1;そうだった。――――%D$vl2;って、%D$vl3;ふたりで分けるタイプのヤツだけど、%D$vl4;いいか？」	"Oh, yeah. This is a double-stick popsicle, by the way. Is that OK with you?"
+45	景次	「もちろん、問題ない」	"Sure, no problem."
+46		笑い合い、近くのベンチに腰掛ける。	We smile at each other, and sit down on a nearby bench.
+47		手を拭ってると、リリがパキリとアイスを２つに割った。	After wiping her hands, Lily splits the popsicle clean in half.
+48	リリ	「ほい」	"Here."
+49	景次	「おう、ありがと」	"Oh, thanks."
+50	リリ	「変なアイスだよな。棒が２本刺さってて、分けられるようになってんだから」	"What a strange kind of popsicle. It's got two sticks in it, so you can split it in half and share it."
+51	景次	「まあ、お陰で俺はこうしてご相伴にあずかれるわけだが」	"Well, thanks to this great invention, I'm able to have some as well."
+52	リリ	「大げさだねぇ……ああ、こぼれちまう。れろっ」	"It's not that big of a deal... Ah, it's melting. *lick*..."
+53		アイスの汗を、慌てて舌で舐めとるリリ。	Lily swiftly licks up the droplet of melted ice.
+54	景次	「どーかしたのか？」	"What's wrong?"
+55	リリ	「あん、なにが？」	"Huh? Whaddya mean?"
+56	景次	「いや、今日はなんかボーッとしてるみたいだからさ」	"You just seem to be spacing out a lot today."
+57	リリ	「……んー、そうかー？」	"...Hmm, really?"
+58		気の抜けた返事。	A muted response.
+59		アイスを舐めるその横顔は、気怠げだが……まあ、いつものリリといえばリリっぽい。	I look at her side-on as she idly licks at her popsicle... She seems a little less energetic than usual.
+60		夏バテ……か？　それとも、俺の気のせい、だろうか……。	Is the hot weather getting to her...? Or am I just imagining things...?
+61	景次	「そういや、銭湯の方はどうだった？　今日、煙突を取り外す日だろ？」	"How are things going over at the bathhouses, by the way? You were taking down the chimneys today, weren't you?"
+62	リリ	「ああ、ヴォークスのお陰で予定より早く終わったな」	"Yeah, thanks to the VORKS, we got it done a lot quicker than expected."
+63	リリ	「グミ子が張り切ってたんだけどよ、それを見て他のヴォークスに乗ってるじーさん達が若い者には負けられないって、はしゃぎだしたのもあんだけど」	"Gumiko was rarin' to go, but the old guys were determined not to lose to us 'young'uns,' so they all jumped in their VORKS as well. That enthusiasm of theirs really helped get the job done."
+64	景次	「ははっ、そうか、目に浮かぶよ」	"Haha, I see. I can totally picture that."
+65		斑馬町は元々ヴォークスの生産・修理・改造で賑わっていた町だ。	Hanma Town used to be full of people building, repairing and modding VORKS mechs.
+66		お年寄りのほとんどは、ヴォークス関係の仕事をしていた人で、一家言ある人が多い。	Most of the older folk in town used to work with mechs, and so they each have their own ways of doing things.
+67	リリ	「お陰で、ほとんど見てるだけで、暇だったな。あー、だからちょっと気怠いのかもな、暇すぎて死にそうってヤツ」	"Thanks to them, all I had to do was watch. I was bored outta my mind. Ahh, that must be why I'm feeling so sluggish. I'm about to die from boredom."
+68	景次	「はは、まあ、リリは機械関係サッパリだし、今は暇だよな」	"Haha, well, working with machines isn't really your forte, so I'm afraid there's not much for you to do right now."
+69	リリ	「ああ、暇で暇で海賊の仕方すら忘れそうだよ」	"Ahh, I'm so bored I'm gonna forget how to pirate."
+70	景次	「大げさだな――ははっ」	"I doubt that... Haha."
+71	リリ	「はん……」	"Hmph..."
+72		リリが薄く笑い、アイスを口にする。	Lily lets out a little laugh, and sticks the popsicle in her mouth.
+73		それがなんだか気になりながらも、自分もアイスを口にする。	Something about what she said bothers me, but like her I go ahead and eat my popsicle too.
+74		――でも、なんだこの違和感は。	...I still can't shake off this feeling that something's wrong, though.
+75		夏バテとか、そういうのじゃない。	I'm sure it's not just the weather.
+76		だって――あの、海賊行為に誇りを持っていたリリが、こんなことを言うか？	I mean... Lily used to be so proud of her pirate roots. Is that really the sort of thing she'd say?
+77	景次	「…………」	"..."
+78	リリ	「おい、ケージ。アイス、そのままだと落ちるぞ」	"Hey, Keiji. Your popsicle's about to melt."
+79	景次	「あ、ああ……あぶねっ。サンキュー」	"Oh, oops... That was close. Thanks for the warning."
+80		慌てて汗をかいたアイスを舐める。	I hurry to lick up the melting popsicle.
+81		うーむ、いつも元気なリリだけに、なんかいつもと違う雰囲気に戸惑いが……。	Hmm... Lily's always full of life, but she's looking somewhat pensive today...
+82		気がつけば、作業用に流してるラジオも消えていて、蝉の鳴き声だけがシャワシャワとうるさい。	I realize that the radio, which I'd been listening to while working, is no longer on; the only sound remaining is the loud cry of the cicadas.
+83	景次	「…………」	"..."
+84	リリ	「あむ……んれろ……」	"...*munch...* *lick*..."
+85		うるさいほどの蝉の声。しかし、リリがアイスを舐めるために口を開くかすかな音、そして舌で表面を削る――そんな音まで聞こえてくるような気がした。	However noisy the cicadas are being, though, it seems like they're still being drowned out by the sounds Lily makes every time she opens her mouth to slurp on her popsicle.
+86	景次	「…………あのさ、リリ」	"...Um, Lily."
+87	リリ	「あー悪い、ケージっ」	"Ah - sorry, Keiji."
+88	景次	「？　な、なにがっ」	"...? W-what?"
+89	リリ	「前に話したことあるだろ？　姉貴が大のアイス好きで、でも金属のカップに入ってるから食べきれなくて、結局アタシが平らげるって話」	"I've told you about this before, haven't I? My sister loved ice cream, but she can't eat the type that comes in metal cups, so I always ended up finishing it for her."
+90	景次	「ああ……そういえば、聞いたことあるな」	"Oh yeah, now that you mention it."
+91	リリ	「んでさ、ある日あまりにも毎度毎度残すから、いい加減怒って、全部自分で処理しろって言ったんだ」	"One day I got mad that she never finished her ice cream, and I told her to do something about it herself."
+92	リリ	「そしたらさ、姉貴、悲しそうな顔して……一口もアイスを食べなかった。大好物のフレーバーだったってのにさ」	"And she looked devastated... She didn't take a single bite, even though it was her favorite flavor."
+93	リリ	「結局、それが姉貴とアイスに関する最後の記憶だ。数ヶ月後、姉貴は家を出て行った」	"That's my last proper memory of my sister - of eating ice cream with her. She ran away from home a few months later."
+94	景次	「え……ララさんって、アイスが原因で家出したのか？」	"Huh...? She ran away because of a spat about ice cream?"
+95	リリ	「は？　んなわけねーだろ！　数ヶ月後って言っただろ？！　姉貴のヤツ、何ヶ月根に持ってんだよ？！」	"Huh!? Of course not! I said it happened a few months later! Do ya really think she'd hold a grudge for that long!?"
+96	リリ	「最後っていうのは、姉貴と一緒にアイスを喰った記憶がってことだ。アイツがなんで海賊家業が嫌になって出て行ったのかなんて、アタシには全然見当もつかねーよ」	"When I said it was my last 'proper' memory of her, I meant that it was my last memory of our eating ice cream together. I don't see how that'd make her shun the pirating business and run away."
+97	景次	「ああ……そういうことか」	"Oh... I get it now."
+98	リリ	「ったく、アンタも姉貴に似て、どっか抜けてるよなぁ……お似合いだぜ」	"Sheesh, you're kind of like her, in a way - you both have a screw loose somewhere... I think you'd be a good match."
+99	景次	「そんなのでお似合いっていわれてもなぁ……あまり嬉しくない」	"If that's the only thing that makes us a good match in your eyes, I'm not sure that's much of a compliment."
+100	リリ	「でもよ、姉貴が出て行ってから数ヶ月して、ようやく気付いたんだ」	"You know, a few months after she left, I finally realized..."
+101	リリ	「アイスを一緒に喰うってアレは、姉貴なりの、アタシとのコミュニケーションの取り方だったんじゃないかって」	"The way she always insisted on sharing her ice cream was her way of bonding with me."
+102	リリ	「だからか、アイス食うと、どうしても思い出すんだよな、その時のこと」	"So every time I have some ice cream, I'm reminded of those times I spent together with her."
+103	景次	「……そうか」	"...I see."
+104		でも、『なんでそのことで謝るんだ？』なんて思ったが、リリの横顔を見て口をつぐむ。	I turn back to her, wondering why she felt the need to apologize for that, but I suppress the urge to ask.
+105		まだ、なにか言いたげだったからだ。	It looks like she's still got more to say.
+106	リリ	「ケージ、本格的に金属娘を帰す準備ができてきて、それはマジで実現しそうになっている」	"Keiji, we're getting ready to send Little Miss Metal back into space, and this time the plan's gonna work."
+107	景次	「ああ、ようやくだ」	"Yeah, finally."
+108	リリ	「――でも、ケージ、アンタはそれでいいのか？」	"...But Keiji, are you actually OK with that?"
+109	景次	「いいもなにもそのために今まで頑張ってきたんだぞ？」	"Why wouldn't I be? Isn't that the whole reason we've been working so hard?"
+110	景次	「それに、それがアルネの願いだから平気に決まって――」	"And we're going to fulfill R-ne's deepest wish. How could I not be OK with-"
+111	リリ	「そんなのわかってる。分かった上できーてんだよ」	"I know all that. But that's why I'm just checking."
+112	リリ	「本当に、このまま別れても平気なのかって」	"Are you really OK parting ways with her like this?"
+113	景次	「…………リリ」	"...Lily."
+114		相変わらずこちらを見ない横顔。	I look up at her face again, but she doesn't turn back to me.
+115		しかし、それでも言いたいこと――その真意は痛いほど伝わってくる。	I can tell that she still wants to say something, though, and her true intentions cut through all the same.
+116		『――本当に、後悔しないのか？』	%i1...Are you sure you won't regret it?
+117		リリは突然姉を失い、その感情を持て余したまま、こうして行方を追って宇宙を彷徨っていた。	Lily lost her sister so suddenly; she must have been left full of regret. That's why she's wandering across space right now, chasing after her.
+118		そんな彼女なりの不器用な助言なのだ。	This is her awkward way of giving me a warning.
+119		『アタシみたいに、後悔するなよ』――という。	%i1"Don't end up regretting it, like I did"%id - that's what she wants to say.
+120	景次	「――――ありがとな」	"...Thanks."
+121	リリ	「はぁ？　なんで、その、いきなり礼なんだよ？　話聞いてたか？」	"Hm? Why, um... Why're you thanking me out of nowhere? Did you listen to anything I said?"
+122	景次	「リリ、リリ、アイス落ちる――」	"Lily, Lily, your popsicle is gonna fall-"
+123		なんて俺の注意も空しく、アイスは棒から転げ落ち――。	My warning comes too late, though, and the popsicle falls from its stick.
+124	リリ	「んひゃっ？！」	"Eep!?"
+125	リリ	「――ったく、いきなり素っ頓狂なこというから落としちまったじゃねーか。べとべとだよ……」	"...Sheesh, I'm all sticky now, thanks to you..."
+126		胸の谷間に落ちた塊を拾い、そのまま食べるリリ。	Lily picks a lump of ice out of her cleavage, and pops it in her mouth.
+127		その手を舐めたかと思えば、再び胸の谷間に延ばし――。	After licking her fingers clean, she puts her hand back up her dress.
+128	リリ	「あーあー、もったいねぇなぁ。奥まで垂れちまってるじゃネーか」	"Ahh, what a waste. It's dripping all down my chest."
+129		いや、待てリリ、そんな、胸に指を突っ込んでがしがし動かすな……ああ、やめろっておい。目のやり場に困るっ。	Lily, wait! Don't just shove your hand up your dress and start fondling yourself like that... Hey, stop it! I don't know where to look!
+130	リリ	「なあ、なんか拭く物ねーか？　胸の間がべっちょべちょになっちまったんだけど……」	"Hey, ya have anythin' to wipe this mess up with? It's all sticky between my boobs..."
+131	景次	「あ、ああ、ちょっと待て、今持ってくる」	"Ah, ahh, wait a minute. I'll go get something right now."
+132	リリ	「ああ、早くしてくれよー」	"Yeah, hurry up, will ya?"
+133		わかってる、とタオルを取りにその場を後にする。	I nod, leaving her for a moment to go and get a towel.
+134		ついでに、ちょっと頭を冷やしておこう……。	Maybe I'll try and cool my head on the way...
+135	リリ	「はぁ、やっとスッキリした――」	"Phew, I feel much better now!"
+136		濡らしたタオルで胸元を拭き、リリが心底気持ちよさそうな声を漏らした。	She wipes her chest with the damp towel, and lets out a contented sigh.
+137		彼女はそのまま、シャツをまくり上げタオルを突っ込み――。	Before lifting her top and stuffing the towel inside...
+138	景次	「っておい、なにしてんだよっ」	"Hey, what are you doing?"
+139	リリ	「あー、%D$vl1;乳の下ってすげー蒸れるんだよ。%D$vl2;あー、%D$vl3;気持ちいいー♪」	"...*sigh* Underboob sweat is the worst. Ahh, this feels great. ♪"
+140	景次	「そう……なんだ」	"Oh... OK."
+141		巨乳あるあるなのだろうか。ということは、志乃さんも似たようなことを……。	I'm sure that's something busty girls struggle with. Wait, does that mean Shino has the same problem...?
+142		いやいやいや、待て、昼間っからなに考えてんだ俺は！	No, no, no - this is not the sort of thing I should be thinking about here, in the middle of the day!
+143		考えるなら独りの時に――いや、そうじゃなくてだな、今外だ、外！	If I'm really going to mull that image over, I should do it when I'm all alone - wait, that's not the issue here. I'm out here in public right now!
+144		なにか、別の話題。そう、気の紛れるなにかを探すんだっ！	I need to find something else to distract me!
+145	景次	「あー、リリ、そういえばさ」	"Oh, Lily. Can I ask you something?"
+146	リリ	「ん？」	"Hm?"
+147		くそ、だからそうやって遠慮ゼロで乳を拭くな宇宙人！　つーか、おまえも茱萸子と一緒でノーブラ派閥かよ！	Dammit, stop wiping your boobs like that! Doesn't this alien have any modesty!? And wait, is she even wearing a bra? She's just like Kumiko!
+148	景次	「その、ずいぶん普通にその服を着てるけど。もう恥ずかしくないのか？」	"Um, I see you're wearing your casual clothes today. Have you gotten over your embarrassment?"
+149	リリ	「あ――――%D$vl1;ああ、%D$vl2;それ、な」	"Ah... Oh, yeah, um..."
+150	景次	「もしかして、思い出させてしまったか？」	"Oh, I didn't mean to call you out on it or anything."
+151	リリ	「いや、%D$vl1;もう大丈夫だ。%D$vl2;この前、%D$vl3;あの白衣のネーちゃんの件でごたついてたときにずっと着てたから、%D$vl4;だいぶ慣れたしな」	"No, it's fine. I was wearin' this throughout the whole incident with old Lab Coat, so I pretty much just got used to it."
+152	景次	「そっか……それはそれで、残念だな」	"I see... That's too bad, in a way."
+153	リリ	「は？%D$vl1;　なにが？」	"Huh? Whaddya mean?"
+154	景次	「いや、照れてるリリが珍しくて、可愛いかったから――」	"Nothing - it's just kinda cute when you get all embarrassed."
+155	リリ	「～～～～～～っ！」	"...!"
+156	景次	「あ――」	"Ah..."
+157		ああああ、なに言ってんだ俺は。そして、おまえもそんなに顔真っ赤にしてんじゃねぇよ！	Oops... What am I saying? And stop blushing like that! Your face is bright red!
+158	リリ	「な、なんだ？%D$vl1;　今日のアンタ、%D$vl2;ちょっとおかしいぞ？%D$vl3;　熱でもあんのか？」	"W-what? You've been acting weird all day today. Ya have a fever or something?"
+159	景次	「な――それはお互い様だっ！　なんか、いきなりしおらしい空気を出して――は、反応に困るだろっ」	"Wha-!? I could say the same about you! You're suddenly putting on this super feminine act... I-I don't know how to deal with that."
+160	リリ	「アァ？！%D$vl1;　アタシのせいだって言いたいのかよ？！%D$vl2;　上等じゃネーか、%D$vl3;今すぐ洗濯機にぶち込んで、%D$vl4;急速脱水コースでスッキリ絞り殺してやる！」	"Huh!? Ya sayin' it's my fault!? Bring it on, then! I'll stuff ya in the washing machine, and squeeze the life right outta ya - stick ya on the fastest spin-dry setting!"
+161	景次	「いや、待て。お互いに落ち着こう。なんか変なことになってるぞ」	"Hang on a sec, let's calm down a little. Things are getting weird now."
+162	リリ	「お――おぅ……%D$vl1;ったく、%D$vl2;これもそれも、全部暇なのが悪いんだ。%D$vl3;暇だと余計なコトばっかり考えちまう」	"O-oh... Sheesh, this is all 'cause I'm so bored. I start thinkin' about all sorts of unnecessary things when I've got nothin' to do."
+163	景次	「まあ……たしかにそうだな、お互いに」	"Well... I guess you're right. It's the same for me."
+164	リリ	「で、でも――%D$vl1;よ、その、本当に、%D$vl2;変じゃないのか？」	"B-but, you know... Um, it really doesn't look weird?"
+165	景次	「なにが？」	"What do you mean?"
+166	リリ	「なにがって、%D$vl1;話の流れでわかんだろーがっ！%D$vl2;　服だよ服！！%D$vl3;　服に着られてる気がして自分じゃわからねーんだよ！」	"Do you really need to ask!? We've been talking about it this whole time! My clothes! I feel like %i1they're%id wearin' %i1me%id, instead of the other way around."
+167	景次	「それに関しては前にも言ったけど……似合ってるぞ」	"I already told you... I think they look fine on you."
+168	リリ	「……喜んでいい、%D$vl1;方の、%D$vl2;似合ってる、%D$vl3;なんだよな？」	"...You mean that... as a compliment, right?"
+169	景次	「おまえは過去にどんな褒められ方してきたんだよ……」	"You couldn't tell? Just how have people complimented you in the past?"
+170	リリ	「まあ、志乃以外で少しでも喜ぶヤツがいるなら、%D$vl1;よ……%D$vl2;このソワソワしてる感じも、%D$vl3;無駄じゃねぇってことだな」	"Well, as long as there are people besides Shino who're happy seein' me like this... I guess I haven't been puttin' up with this creepy feeling for nothing."
+171		……そこまで無理して着なくてもいいだろうに。変なところで義理堅いなこいつ。	...You don't have to force yourself into that outfit, you know? It's like she feels some kind of obligation to wear it.
+172	アルネ	「はぁー、%D$vl1;ハチミツマッチャおいしー！」	"Yum! Green tea with honey is the best!"
+173		事務所から聞こえてきた声に、びくっとする。	Lily and I are startled by a sudden voice from the office.
+174	リリ	「なんだアイツ。%D$vl1;なんか叫んでるぞ」	"What's up with her? She's shouting something."
+175	景次	「ああ、最近なんでもハチミツかけて食べるのにハマっててな」	"Oh, yeah. She's been putting honey on everything lately. It's like she's addicted to the stuff."
+176	リリ	「アイツも、%D$vl1;なんかすっかり変わったよな。%D$vl2;初めて見た頃は、%D$vl3;ずーっとぼけーっとしてるだけの、%D$vl4;なに考えてるかわかんないヤツだったのに」	"She's changed so much, hasn't she? When I first met her, she just spaced out all the time - I could never tell what she was thinking."
+177	景次	「それを言ったら、リリだってだいぶ変わったと思うけどな」	"Well, I think you've changed a lot too, Lily."
+178	リリ	「…………%D$vl1;アタシが？」	"...Me?"
+179	景次	「ああ。といっても、初めて会ったときはメイドモードだったから、全然違うと言えば違うけどさ」	"Yeah. Though, when I first met you, you were stuck in maid-mode, so it only makes sense that you're acting completely different now."
+180	リリ	「…………」	"..."
+181	景次	「あれ、怒ったのか？」	"Huh? Are you mad?"
+182	リリ	「そーじゃねぇ、%D$vl1;ただ、%D$vl2;さ――%D$vl3;自分でもちょっと良くわかんねーんだ」	"No, no! It's just that... I don't really get it myself."
+183		リリはそう言って、アルネがいる方を見て――。	Lily looks at R-ne as she continues.
+184	リリ	「あの白衣のネーちゃんを捕まえた後、%D$vl1;ちょっとだけ話をしただろ%D$vl2;？」	"Remember when we talked to old Lab Coat, after we captured her?"
+185	景次	「ああ――あったな」	"Yeah... sure."
+186		あまりにも話すことが――考え方が違って、リリが中断したアレだ。	Our mindsets were so alien that nothing we said got through. That's presumably why Lily ended the conversation.
+187	景次	「ああ、覚えてるけど……それがどうした？」	"Sure, I remember... What about it?"
+188	リリ	「アイツがアルネを物扱いしてるのを聞いて、%D$vl1;ゾッとした」	"When she talked about R-ne as if she was some kind of object, it sent a shiver down my spine."
+189	リリ	「ああ、%D$vl1;昔のアタシは、%D$vl2;こんな風にモノを言ってたのかって……%D$vl3;傍から見てる気分になってさ。%D$vl4;言葉に出来ないけど……%D$vl5;ただただ、胸糞悪かった」	"I realized that I used to talk about her in the exact same way... I felt like I was catching a glimpse of myself. I can't really put it into words, but... it made me feel really crappy."
+190	リリ	「おかしいだろ？%D$vl1;　宇宙海賊なのによ、%D$vl2;フラクタリウムを物扱いされて、%D$vl3;イラつくなんてよ」	"Isn't that weird? I'm a space pirate, but here I am gettin' pissed at someone for treating a lump of fractalium like it's just an object."
+191	景次	「リリ……それはおまえが変わったからじゃないのか？」	"Lily... Isn't that just because you've changed?"
+192	リリ	「いや、%D$vl1;きっとなんも変わってねぇ。%D$vl2;今でもフラクタリウムを見つけたら、%D$vl3;売り飛ばすと思うし、%D$vl4;それがおかしいなんてこれっぽっちも疑わない」	"No, I'm sure I haven't changed a bit. If I found another stash of fractalium, I'd probably be champin' at the bit to go out and sell it - I wouldn't think twice about it."
+193	リリ	「だって、%D$vl1;それが宇宙海賊なんだから」	"That's just what space pirates do."
+194	リリ	「けれど同時に、%D$vl1;金属娘を大事に思う、%D$vl2;アンタたちの気持ちも理解出来る」	"But at the same time, that metal girl is important to me, and I can understand the way you guys feel about her, as well."
+195	リリ	「……そう、%D$vl1;できるようになっちまったんだ。%D$vl2;宇宙海賊だってのによぉ」	"...I've come to understand that much. Even though I'm a space pirate."
+196	景次	「これから、海賊ができるかどうか不安だってコトか？」	"Are you worried you won't be able to get back into your piratical ways again after this?"
+197	リリ	「あん？%D$vl1;　んなもん続けるに決まってるだろ。%D$vl2;アタシはあの“大海賊、ニャゴヤ・コーチンⅡ世”の%D$vl3;子孫だぞ」	"Huh? As if I'd ever quit! I'm the descendant of the great space pirate Nyagoya Cochin II."
+198	リリ	「海賊家業以外の、%D$vl1;他の生き方なんて考えられねーよ」	"I can't imagine myself living any life besides the pirate one."
+199	景次	「はは、リリらしいよ」	"Haha, that's so you."
+200	リリ	「あったりめーだろ。%D$vl1;生まれてこの方、%D$vl2;アタシはアタシしかやったことねーんだから」	"Of course! I've been this way since the moment I was born."
+201	リリ	「……でもよ、%D$vl1;同時に思うんだよな。%D$vl2;アタシも、%D$vl3;あの天使野郎も、%D$vl4;実はそう変わらないんじゃないかって」	"But you know, sometimes I do wonder... Maybe I'm not all that different from that 'angel' bitch."
+202	景次	「…………」	"..."
+203	リリ	「自分の理想をこれっぽっちも疑わず、%D$vl1;他人の価値観にこれっぽっちも耳を傾けない」	"We never question the values that drive us, nor do we ever listen to other people's views."
+204	リリ	「強いようでいて、%D$vl1;ただ目を閉じて自分勝手なことを喚いてるだけ――」	"We may look strong, but all we do is bluster about, shouting out demands - closing our eyes to everything else..."
+205	リリ	「そんな気がしたら、%D$vl1;なんだか怖くなってさ。%D$vl2;気付いたら、%D$vl3;あの女が見えなくなるようにスイッチを押してた」	"When I realized it, I was kinda frightened. That's why I flipped the switch on the console, so I wouldn't have to look at that woman anymore."
+206	景次	「…………」	"..."
+207		海賊としての矜持。	On the one hand, Lily's still got her pirate pride.
+208		そして、リリ・ルカルサ・シャモーニとして感じてきたこと。	And on the other hand, she's got her personal feelings - as Lily Lucalusa Shamony.
+209		そのふたつが、リリの中で噛み合わずにしっくりこないのだろう。	Those two sides of her don't mesh well together, driving her constantly into internal conflict.
+210	景次	「でも、リリは――」	"But Lily, you're-"
+211	リリ	「いいんだ、%D$vl1;ケージ。%D$vl2;別に慰めて欲しいわけでも、%D$vl3;助言が欲しいわけでもない。%D$vl4;ただ、誰かに喋りたかっただけなんだ。%D$vl5;持て余した、このモヤモヤを」	"It's fine, Keiji. I'm not asking for your sympathy, or your advice. I just wanted to tell somebody, that's all. I needed to get these things off my mind."
+212	リリ	「お陰で――%D$vl1;その、%D$vl2;なんだ、%D$vl3;スッキリした」	"I feel much better now - thanks."
+213	景次	「……そうか、なら良かった」	"...I see. That's good, then."
+214	リリ	「ん」	"Hm."
+215		返事なのか、ただ漏れただけなのか、どちらとも取れない短音。	Lily makes an abrupt sound, and I can't tell if it's supposed to be a reply, or something else.
+216		それでも、リリの気持ちが先ほどより軽くなっているのを感じる。	I can sense that a weight has been lifted from her shoulders, though.
+217	景次	「でも、なんで俺にそんな話を？」	"But why did you decide to tell %i1me%id?"
+218	リリ	「あー……%D$vl1;なんでだろな？」	"Ah... I wonder."
+219	景次	「自分でもわからないのかよ。とことん感覚だけで生きてるな」	"You don't even know? You really do get by on intuition alone, don't you?"
+220	リリ	「うるせぇ」	"Oh, shut it."
+221		手持ちぶさたなのか、リリは食べ終わったアイスの棒を、指先だけでピンピンと跳ねるように振ってるのを見つめながら――。	Lily doesn't seem to know what to do with her hands. She repeatedly flicks her popsicle stick with her fingertips.
+222	リリ	「ほら、%D$vl1;アンタって、%D$vl2;恥ずかしいことヘーキで言うだろ？%D$vl3;　アタシの顔を見て、%D$vl4;『アルネは家族だー！』%D$vl5;とかなんとかさ」	"Well, you're always comin' out with the most embarrassing things, aren't ya? You looked me straight in the eye when you were gushin' about how R-ne was a part of the family."
+223	景次	「うるせぇ」	"Oh, shut it."
+224		さっきのリリと同じ返事をすると、彼女はクスリと笑い――。	I give the same response that Lily gave me a moment ago, and she giggles.
+225	リリ	「まー、%D$vl1;だから、%D$vl2;『コイツは馬鹿なこと言っても、バカ真面目に聞いてくれる』……%D$vl3;そー思ったんだろーな」	"So maybe I just thought, 'This guy's always saying the cringiest stuff - perhaps he'll sit there and listen to me seriously, like the idiot he is.'"
+226	景次	「それ、褒めてんのか」	"Is that supposed to be a compliment?"
+227	リリ	「わかんね。%D$vl1;でも、%D$vl2;その点では信頼してる」	"No idea. But I reckon I can trust you on that point, at least."
+228	景次	「――――」	"..."
+229	リリ	「あん、%D$vl1;なんだよ？」	"Huh? What?"
+230		視線が、久しぶりにこちらを向く。	She looks at me, for the first time in a while.
+231		だというのに、俺は逆に合わせられなくなって。	I can't bring myself to look her in the eye, though.
+232	景次	「おまえだって、同じじゃねーか……恥ずかしいコト言いやがって」	"Aren't you the same...? You're always saying embarrassing stuff too."
+233	リリ	「あん？%D$vl1;　今なんて言った？」	"Huh? What did you say?"
+234	景次	「……なんでもねーよ」	"...Nothing."
+235		『？』と首をかしげるリリ。	Lily tilts her head in confusion.
+236		でも、改めて言うのは、それこそ『恥ずかしいコト』なので無理だ。	It would be too embarrassing to repeat myself. I just can't do it.
+237	リリ	「――あ、%D$vl1;もうひとつあるわ、%D$vl2;アンタにこんな話してる理由」	"...Ah, there's one more reason why I'm telling you."
+238	景次	「なんだよ？」	"What is it?"
+239	リリ	「アンタが地球人だから」	"You're an Earthling."
+240	景次	「すごい雑な枠組みだな」	"That's rather a broad category."
+241	リリ	「アタシがこの星を出て行ったら、%D$vl1;こんなアタシを知ってるヤツは、%D$vl2;地球のアンタしかいない」	"Once I leave this planet, you'll be the only one who knows about this side of me - and you'll be stuck here on Earth."
+242	リリ	「なら、%D$vl1;あとは、%D$vl2;アンタが墓までもってきゃぁ、%D$vl3;秘密は守られるってワケだ」	"Meaning that my secret's safe with you - and you'll take it to the grave."
+243	景次	「俺が他人に話す可能性は考えてねーのかよ」	"You're not considering the possibility that I might tell somebody else?"
+244	リリ	「考えてない。%D$vl1;言ったろ、%D$vl2;信頼してるって」	"No, I'm not. I just told you, I trust you."
+245	景次	「…………そっか」	"...I see."
+246		なんなんだよ、これ。	What the heck is this all about?
+247		ほんっと、宇宙海賊の価値観って全然わかんねぇ……。	I just don't understand the space pirates' values whatsoever...
+248		わかんねーけど……。	I don't understand, but...
+249	景次	「……リリにそう言ってもらえるのは、悪くないな」	"...Coming from you, Lily, that doesn't sound bad at all."
+250	リリ	「おう、%D$vl1;死んでも黙ってろよ」	"Sure. You'd better take that line to the grave too."
+251	景次	「笑顔で言うことかよ」	"And yet you're grinning."
+252	リリ	「あははははっ、%D$vl1;頼んだぜっ」	"Ahahahaha! I'm counting on you, seriously."
+253		豪快に笑い飛ばし、軽く二の腕を殴ってくるリリ。こういうときはほんと、海賊っぽい。	Lily laughs heartily, and punches my upper arm gently. She really does look like a pirate at these moments.
+254		でも、今のやりとりで、ちょっとドキッとしたことがある。	One of the things she said made my heart skip a beat, though.
+255	リリ	「アタシがこの星を出て行ったら、%D$vl1;こんなアタシを知ってるヤツは、%D$vl2;地球のアンタしかいない」	"Once I leave this planet, you'll be the only one who knows about this side of me - and you'll be stuck here on Earth."
+256		――そう、彼女はいつかこの星を出て行くのだ。	Right. One day, she's going to leave this planet.
+257		それは当然のことだ。だって、ここは彼女の故郷ではないのだから。	That's just a matter of course. This isn't her home.
+258		別れの時はいずれやってくる。	Eventually, we'll have to part ways.
+259		――当然、あいつにも。	That goes for R-ne too, of course.
+260		しかもそれは、そう遠くない未来の話だ。	And it's going to happen in the very near future.
+261	アルネ	「あははははっ♪」	"Ahahahaha! ♪"
+262		思わず、日差しの下ではしゃぐアルネの姿を、じっと見つめていた。	I absentmindedly gaze at R-ne, who's frolicking in the sun.
+263		まるで網膜に焼き付けんとするように。	It's almost as if I'm trying to sear her image into my mind.
+264		彼女と過ごしたこの夏を、焼き付けよう――。	If I can just burn the summer I've spent with her into my memory...
+265	アルネ	「おーおー、ジョンー、また甘えてー。またナデナデして欲しいのかー、このいやしんぼうめー♪」	"Ohhh, John! You want more of R-ne's attention? Want me to pet you again? You're a greedy boy, aren't you. ♪"
+266		――おもいっきり噛まれてるけど。	Um, it's biting her. Violently.
+267		昼過ぎ。	It's afternoon.
+268		昼飯ついでに一旦家に帰って、匂うアルネを風呂に沈めることにした。	I've decided to go home for lunch, and make R-ne have a bath while we're there.
+269		――のだが。	However...
+270	花屋	「はぁー、アルネちゃん。大丈夫かい？　誘拐だなんて、怖い思いしたでしょう？」	"Aww... R-ne, are you OK, dear? It must've been scary, getting kidnapped like that."
+271	布団屋	「どこか怪我はないかい？　ちゃんと眠れてるかい？」	"Are you hurt anywhere? Are you getting enough sleep?"
+272	帽子屋	「なにかあったら言いなさいよ？　巽湯さんにはいつもお世話になってるんだからねぇ」	"Tell me if anything's wrong, OK? Everyone at the Tatsumi Baths is always so nice to me - let me know if there's anything I can do in return."
+273	アルネ	「Ｊａ．アルネ、平気。%D$vl1;でも、今はお腹ぺこぺこ」	"Ja. R-ne is fine. But hungry now."
+274	花屋	「だはははは、キモの据わった子だねぇ！」	"Dahahahaha, you've sure got your priorities straight!"
+275		――とまぁ、井戸端会議に来ていた近所のおばちゃん達に捕まってしまった。	And just like that, R-ne's caught up in the neighborhood ladies' usual nattering.
+276	花屋	「もぉー、こんなちっちゃい子を誘拐だなんて。そんなにアルネちゃんって高価なの？」	"Good grief, I can't believe anybody'd kidnap such a cute little girl. Is R-ne really worth that much money?"
+277	布団屋	「天使……？　だっけ？　日置のお嬢ちゃんも、酒の飲み過ぎでとうとう頭が酒浸りになっちまったのかねぇ」	"She said she was an... angel, right? The drink must finally have gone to that Hioki lady's head."
+278	帽子屋	「でも、もう酒が抜けるまで閉じ込めておこうってなったんでしょ？　ウチの飲んだくれもよく物置に放り込んでるよぉ」	"But she's staying locked up until she's sober again, right? Maybe I should stuff my no-good drunk of a husband in the closet, as well."
+279	景次	「あはは……」	"Ahaha..."
+280		相変わらずのマシンガントークで、コチラが入る隙もない。	With their machine-gun chatter, I'm never able to get a word in edgewise.
+281		というか、奏さんのことは酔っ払いの戯言みたいな感じで片付いてるのか……。	And it seems like they've dismissed everything Ms. Kanade said as the ravings of a drunkard...
+282		……まあ、実際にあの騒動を体験してないと、そんなものなのかもしれない。	But I'm sure that's what it sounds like, to anybody who wasn't there during the whole incident.
+283	景次	「そういえば、表の銭湯の煙突。綺麗になくなってましたね」	"I notice that the bathhouse chimneys have been taken down completely."
+284	花屋	「でしょー？　２本並んで立ってたのが商店街のトレードマークみたいなもんだったのに、寂しいわねぇ」	"Yeah. Those two chimneys were like the shopping district's trademark. It looks a bit desolate now that they're gone."
+285	アルネ	「アルネのせい？」	"R-ne's fault?"
+286	布団屋	「あらやだ、そんなことないわよっ。そもそも、宇宙人の落とし物だったんでしょ？　なら、宇宙人が使って当然じゃない」	"Oh my, of course not. Those things were dropped here by aliens in the first place, weren't they? In that case, it's only fair that aliens should get to make use of 'em again."
+287	帽子屋	「そもそも、アルネちゃん、本当に帰るの？　このままウチの商店街にいなさいよ」	"But R-ne, darling, are you really going home? You should stay here and live with us."
+288	アルネ	「……ここに？」	"...Here?"
+289	景次	「いや、ちょっとそれは……みんな準備してるんですし」	"No, that's a bit... I mean, everyone's already making preparations."
+290		思わずそんなことを口走ってた。	I speak without thinking.
+291		当然考えたことだ。でも、それはあくまで俺個人の気持ちで――。	Of course, I've considered that too. But I know that I shouldn't push my personal feelings on her...
+292		――思わずアルネを見る。	I inadvertently look over at R-ne.
+293		いったい、アルネはどう答えるのだろうか……。	How is she going to answer this question...?
+294	アルネ	「ここにいて、%D$vl1;どーするの？」	"If I stayed here, what would I do?"
+295	景次	「…………」	"......"
+296	布団屋	「どうって……生活？　みんなで一緒に仲良くすごせばいいじゃない」	"What...? Just, you know, make a life here? Get along with everyone - have fun together."
+297	花屋	「そうよ。なんなら結婚して、子供を作って、斑馬町に骨を埋めるなんてどうかしら？」	"That's right. How about getting married, having children, and putting down roots here in Hanma Town?"
+298	アルネ	「こども……？%D$vl1;　ケージ、%D$vl2;子供欲しい？」	"Children...? Kayjee, do you want children?"
+299	景次	「――は？」	"...Huh?"
+300	帽子屋	「んま！　大崎の坊ちゃん、あなた――！！」	"My! Quite the ladies' man, aren't you-!!?"
+301	布団屋	「どおりでアルネちゃんから変なニオイがすると思ったわ……昼からお盛んね！」	"I thought R-ne smelled a little funny... To think that you're already going at it in the middle of the day!?"
+302	景次	「なんか変な勘違いやめてもらえませんか？」	"Could you please not get any weird ideas?"
+303	アルネ	「ケージ、アルネの子供、みたくない？」	"Kayjee, don't want to see R-ne's children?"
+304	景次	「ちょっと待て、なんでそんな話に――そもそも、アルネって金属だろう。子作りとかそういう概念あるのか？」	"Wait a minute. How did we get on this topic? First of all, you're made of metal, R-ne. Do you even understand what it means to have children?"
+305	アルネ	「……よくわかんない。%D$vl1;そもそも、%D$vl2;繁殖行動って具体的にどうするの？」	"...Don't really know. How do you make babies, exactly?"
+306	景次	「――――」	"..."
+307	布団屋	「……景次くん、教えてないの？」	"...Keiji, you haven't taught her?"
+308	景次	「どう教えろっていうんですか？！」	"Just how am I supposed to teach her!?"
+309	アルネ	「本には、%D$vl1;男女が愛し合った結果、%D$vl2;生まれると書いてあった。%D$vl3;シノもそう言ってた」	"In the book, it said that babies are born when a man and a woman love each other. Sheeno said so, too."
+310	景次	「志乃さんになに聞いたんだよ……」	"What kind of questions have you been asking her...?"
+311		そして、志乃さんも、ソレが精一杯の答えだったんだろうなぁ。顔を真っ赤にして答えてる姿が目に浮かぶ。	I can just picture Shino trying her absolute best to answer that question, her face bright red all the while.
+312	帽子屋	「宇宙人の子作りって、どーするのかしらねぇ？」	"Hmm, but how %i1do%id aliens make babies?"
+313	アルネ	「アルネの身体で、%D$vl1;小さいアルネをつくる？」	"Make a little R-ne out of R-ne's body?"
+314	景次	「いや、それはただの分裂」	"No, that would be more like cell division."
+315	花屋	「そうよぉ、子供はね、母親と父親、両方の特徴を受け継ぐものなのよ」	"That's right. Children should have characteristics of both the mom and the dad."
+316	アルネ	「わかった、%D$vl1;ケージの顔に似せて作る」	"Got it. Will make it look like Kayjee."
+317	景次	「うん、それは子作りじゃなくて改造だね」	"Umm, that's more like sculpting than having children."
+318	アルネ	「もー、%D$vl1;さっきからケージ、%D$vl2;協力的じゃないー。%D$vl3;ちゃんとアルネと子供のこと考えてー！！」	"Geez! Kayjee, you're no help at all! Think seriously about children with R-ne!!"
+319	景次	「ちょ、おま、なんてことを大声でっ！！」	"Hey, you, don't shout stuff like that out loud!"
+320	帽子屋	「大崎の坊ちゃん……あなた、志乃ちゃんって娘がいながら……宇宙人ちゃんにまで手を出して……！」	"Gosh, kid... You already have Shino, and now you're making advances on the alien girl as well...!?"
+321	花屋	「でも、この際、宇宙人と地球人、ふたつの異なる種族のおしべとめしべが合体するとどうなるか、気になるわね」	"I'm curious to see what the results would be like, though, if you were to cross-pollinate a human and an alien."
+322	布団屋	「あたしたち、もしかしたら世界初の地球人と宇宙人の子供を見られるのかしら。景次くん、ウチにはベビーベッドも置いてあるから、言ってね？」	"Maybe we'd be witness to the birth of the very first human-alien hybrid here on Earth. Keiji, I have a spare crib at home, so you let me know if you ever need it, OK?"
+323	景次	「あーもー、しっちゃかめっちゃかだよー！！」	"Ahh, man! Enough of this nonsense already!!"
+324	アルネ	「ケージは、%D$vl1;子供嫌い？」	"Kayjee, hate children?"
+325	景次	「嫌いもなにも……考えたことない」	"Not in particular... I've just never thought about it."
+326	花屋	「全く、最近の若者だねぇ。あたしたちの若い頃はもう、そりゃあ隙あらばおしべとめしべが――」	"Honestly, kids these days... When I was your age, us young'uns knew all about the birds and the bees. Whenever we got the chance, we'd-"
+327	景次	「はいはい。まだお昼ですよー、猥談は抑えて」	"Hey, come on. It's still bright out, so keep the dirty talk to a minimum, please."
+328	布団屋	「でも、アルネちゃん……どうしても帰らなきゃ駄目なのかい？」	"But R-ne... Do you really have to leave, no matter what?"
+329	アルネ	「ん。%D$vl1;アルネは帰るの。%D$vl2;胸の奥が、帰りたがってる」	"Nn. R-ne is going home. My heart is telling me to."
+330	帽子屋	「……それはそうよねぇ。アルネちゃんの故郷はちゃんと別にあるのよねぇ」	"...I see. So you really do have a home somewhere out there?"
+331	アルネ	「Ｊａ．でも、%D$vl1;ここもアルネの大事な場所だよ」	"Ja. But... this is also an important place to R-ne."
+332	帽子屋	「んまぁ！　アルネちゃん……！」	"My! R-ne, dear...!"
+333	アルネ	「だって、%D$vl1;アイスはおいしいし、%D$vl2;みんなアメくれるし、%D$vl3;シノは遊んでくれるし」	"I mean, the ice cream is yummy, and everyone gives me candy, and Sheeno plays with me."
+334	布団屋	「あはは、もうそんな理由かい。よし、ならおばちゃんアメあげちゃおう。ポッケにあるの全部ね」	"Ahaha, those are your reasons? All right, let me give you some candy too, in that case. I'll give you everything I've got in my pockets."
+335	アルネ	「おぉー♪%D$vl1;　ありがとー！%D$vl2;　……あむ、あむ」	"Ohh! ♪ Thanks! ...*munch* *munch*..."
+336	景次	「おいおい、一気に全部食べるなよ。残しておけ？」	"Hey, don't eat them all at once. Leave some for later, OK?"
+337	花屋	「そっかぁー、アルネちゃんももうすぐ帰っちゃうのね……寂しくなるわぁ」	"So R-ne really will be leaving us soon... It's going to be lonely without you."
+338	アルネ	「寂しい……？」	"Lonely...?"
+339	布団屋	「そうよ、寂しいわっ。でも、アルネちゃん、斑馬町を第２の故郷だと思って、いつでも帰ってきていいんだからね」	"That's right. We'll be lonely. But R-ne, you can think of Hanma Town as your second home. Feel free to come back any time."
+340	アルネ	「帰って、くる……」	"Come back..."
+341	帽子屋	「やーねぇー、アルネちゃんの故郷ってすっごい遠いんでしょ？　隣町のウチの息子夫婦の家じゃないんだから、そう気軽に行き来できないわよ」	"Oh dear, isn't R-ne's home planet very far away? It's not like my son and his wife in the next town over. She can't visit just like that."
+342	花屋	「そうそう、アルネちゃんが帰ってくる頃には、あたしたちおっ死んじゃってるわよ、あはははは！！」	"Right, right. By the time R-ne can come back n' visit us again, we'll all be long dead! Ahahahaha!!"
+343	布団屋	「それもそうね、あははははっ！」	"I bet we will be! Ahahahaha!"
+344	景次	「……豪快だなぁ」	"...You people are always so easygoing."
+345		アルネが戻ってくる……そんなこと、話題にもあげなかったし、こうして笑い話にもできない。	Will R-ne ever come back...? I've never brought that topic up before, and I'm not sure it's something to laugh about.
+346		……でも、そうだよな。行ったらそれっきりなんだ、できることは、全部してあげよう。	...But they're right. Once she leaves, that will be the end of it. That's why I need to do everything I can for her right now.
+347	アルネ	「ごくん……%D$vl1;ケージ、%D$vl2;どうしたの？%D$vl3;　ケージもおなか空いた？」	"...*gulp*... Kayjee, what's wrong? Kayjee, you hungry too?"
+348	景次	「ああ、腹ぺこだ。さっさと戻って、風呂入って、瀬田さんのところに行こう」	"Yeah, I'm starving. Let's hurry back home, take a bath, and go visit Mr. Seta."
+349	アルネ	「ん！%D$vl1;　じゃあ、%D$vl2;ケージ、%D$vl3;一緒にお風呂はいろ！」	"Nn! OK, Kayjee. Let's take a bath together!"
+350	景次	「あ、いやー……その……」	"Ah, no... Um..."
+351	布団屋	「ふふふふ……」	"Heh heh heh heh..."
+352		おばちゃんたちがニヤニヤしてるので、俺は答えないままアルネを押してその場を去った……。	The old ladies grin at us, and I can't think of anything to say. So I give R-ne a little push from behind, urging her to leave with me.
+353		その後、結局別々で風呂に入ったのだが、アルネは大層不満そうだった……。	In the end, we take our baths separately, but R-ne looks dreadfully unhappy about it...
+354	景次	「ふぃー、スッキリしたぁ」	"Phew, I feel much better now."
+355	アルネ	「グミー、この本よくわからないから読んでー」	"Gumi, I don't really understand this book. Read it to me?"
+356	茱萸子	「あー、%D$vl1;はいはい、いつものねー」	"Oh, sure. Just like usual, right?"
+357		仕事を終えての風呂上がり、居間に戻るとアルネが茱萸子に本を手渡しているところだった。	After I've finished my work and taken a bath, I return to the living room to find R-ne handing Kumiko a book.
+358	景次	「なにしてんの？」	"What are you doing?"
+359	茱萸子	「ああ、%D$vl1;あるねんに絵本読んであげてるの。%D$vl2;いつもは、%D$vl3;志乃さんの役なんだけど、%D$vl4;まあ、%D$vl5;たまにあたしが代わりにねー」	"Oh, I'm just going to read R-nen a picture book. Usually that's Shino's job, but, well... Sometimes I do it instead."
+360	景次	「ああ、志乃さん、長風呂だもんなー」	"Oh, yeah. Shino always takes ages in the bath."
+361		なので、こうして茱萸子やアルネは先に上がってしまっていることが多い。	Kumiko and R-ne often finish up and get out before her.
+362	茱萸子	「あるねん、%D$vl1;小説なんかも読めるから、%D$vl2;基本ひとりで読んじゃうんだけどね」	"Usually R-nen reads books alone, though. She can already read novels and stuff by herself."
+363	アルネ	「ときどき、%D$vl1;よくわかんない本があるから、%D$vl2;その時は読んでもらってるの」	"But sometimes, I don't understand a book, so I ask somebody to read it to me."
+364	景次	「ふーん」	"Hmm..."
+365	茱萸子	「それじゃー、まずはこれから読むよー？　えーと、『３匹の子豚』かぁ。あれ、そんな難しい話だっけ？」	"All right, so we're starting from here, are we? Um, 'The Three Little Pigs'? Huh? I don't remember this being a difficult story."
+366	茱萸子	「というか、最近の絵本ってだいぶ変わったよね。話の内容や、登場人物とかも変えられてるし」	"But then picture books have really changed recently. Some of them totally rewrite the original story and characters."
+367	景次	「だよなー。最近は結末で狼を食べたりしないんだろ？　改心した狼と仲良くするんだよな」	"I know, right? The wolf doesn't actually eat the piglets in the newest version, right? Instead, he has a change of heart and befriends them, or something like that."
+368	茱萸子	「え、なにそれ。あたし知らないんだけど」	"Huh? What the heck? I've never heard that version before."
+369	景次	「すでにジェネレーションギャップ炸裂かよ……同い年なのに」	"Wait, the generation gap's already showing...? And we're the same age!"
+370	アルネ	「ねーねー、グミー、ちゃんと読んでー」	"Come on, Gumi. Read it."
+371	茱萸子	「はいはい。んじゃ始めるねー。『昔々、とある村に、３匹の子豚とお母さんが住んでいました――』」	"All right, all right. Let's get started. 'Once upon a time, there were three little pigs who lived with their mother.'"
+372		その後、語られる物語は俺が良く知った内容だった。	The story she tells is very familiar.
+373		奔放に育った３匹の子豚。ある日、彼らを自立させるため、母親は家を出て自分の家を建てるように言う。	The three little pigs are raised in the wild. One day, their mother tells them that they need to become independent - they have to leave the family house and build homes of their own.
+374		その言葉に従い、３匹は思い思いに自分なりの家を建てることにした。	The three pigs obey, and each one builds a house using different materials.
+375		そこに、豚を食べる恐ろしい狼がやってきたところで、話は急展開する……。	But when the wolf arrives to eat the little pigs, the story takes a dramatic turn...
+376	茱萸子	「藁で作られた家のドアを叩き、狼は言いました。『仔豚くん、仔豚くん、ボクを部屋にいれてくれないか？』『そ、そんな……無理、だよ』」	"The wolf knocked on the door of the straw house, and said, 'Little pig, little pig, let me come in.' 'I-I can't,' said the little pig."
+377	景次	「なんでいきなり芝居がかった読み方にしてるんだよ」	"Wait, what's with the amateur dramatics, all of a sudden?"
+378	茱萸子	「いや、だって――ホラ」	"Nothing, it's just... Look."
+379	景次	「？」	"...?"
+380		茱萸子が絵本をこちらに向けて見せてくれたのだが――。	Kumiko turns the book around to show me its contents.
+381	景次	「――え、誰？　ていうか、コレ、３匹の子豚なの？」	"...Huh, who's that? Wait, wasn't this 'The Three Little Pigs'?"
+382	茱萸子	「うん。前のページまでは普通の仔豚のイラストだったんだけど、このページだけなんか、超美形になってんの」	"Yeah. The previous page had normal pictures of pigs, but on this page, they suddenly turned into super handsome men."
+383	茱萸子	「しかも、狼が壁ドンしてるし……いや、この場合藁の家だから、藁ドン？」	"And the wolf is pinning one of them up against the wall... No, it's a straw house, so up against the bales?"
+384	景次	「なんだそりゃ。話の内容改変だけじゃ飽き足らず、登場するキャラまで人間にしたのか」	"What the heck? As if changing the story wasn't enough, they also changed all the characters into humans?"
+385	アルネ	「グミグミ、次のあたりからよくわからないから、ちゃんと読んで？」	"Gumi, Gumi, I don't really understand the next part. Can you read it?"
+386	茱萸子	「ああ、うん。えーと……」	"Oh, OK. Um, let's see..."
+387	茱萸子	「『どうしても入れてくれないって言うのかい？　じゃあ、したくはないけど、ボクの吐息で、君を守る藁を全て吹き飛ばしてしまおう』」	"'Why won't you let me in? I don't want to do this, but if I have to I'll blow away all this straw that's protecting you.'"
+388	茱萸子	「『そして、露わになった君の全てを、ボクが残さず綺麗に食べてあげる』『ああーーッ！　狼、さん……っ！』」	"'And once I've laid you bare, I'll eat you right up.' 'Ahhh...! Please, don't! Mr. Wolf...!'"
+389	景次	「…………」	"..."
+390	茱萸子	「ちょ、ちが、そんな目で見ないで！　本当にそう書いてあるんだから！！」	"Hey, this isn't-! Don't look at me like that! I'm just reading what's written in the book!!"
+391	アルネ	「でも、どうして食べた後なのに、次のページだと、普通に長男生きてるの？　ツヤツヤしてるの？」	"But why is the eldest pig still alive on the next page, even though he was eaten? He's even got a healthy glow."
+392	茱萸子	「あー……えと、それは……と、とりあえず、続きを読めば解決するかも！！　うん、続きを読もう！」	"Ah... Um... That's... Y'know, we might find out if we keep on reading!! Come on, let's continue!"
+393		そうして、慌てて茱萸子が続きを読み進めていったのだが――。	Kumiko panics and tries to move on with the story, but...
+394	茱萸子	「『こんな樹の枝で、ボクから逃れられると思ったのかい？　おろかでおいしそうな仔豚ちゃん……フフッ』『ああ、狼……俺は、おまえとはもう――！！』」	"'You think these little sticks can keep me out? You foolish, delicious little pig... Heh heh.' 'Ahh, Mr. Wolf... I'm through with you-!!'"
+395	アルネ	「んー？　また食べられたはずなのに、次のページで豚がツヤツヤになってるー」	"Hm? This one got eaten too, but he's also glowing healthily on the next page."
+396	茱萸子	「『レンガとはね……末っ子は甘えん坊だって聞いたけれど、とんだヤンチャな仔豚さんじゃないか』『いつまでもあなたの言いなりじゃないんですよ……くっ』」	"'A brick house, huh... I heard that the youngest one was a spoiled brat, but this beats everything.' 'I won't let you dominate me any longer... Hngh!'"
+397	アルネ	「最後は、狼が食べられたはずなのに、なんでやっぱり次のページで狼がツヤツヤなの？」	"In the end, he's supposed to eat the wolf, but why is the wolf glowing on the next page?"
+398	茱萸子	「ああ、最後のこれはね“リバ”って言って――」	"Oh, well, there's this thing called 'switching,' and-"
+399	茱萸子	「――って、これ、完全にそっち系じゃないかよぅ！　違う意味で食べ散らかしてるよ！　あるねん、この本どこから持ってきたの？！」	"...Wait, this is one of %i1those%id books, isn't it! They're being devoured in a totally different way! R-nen, where'd you find this book!?"
+400	アルネ	「んー、ユニィの本棚から借りてきた」	"Nn, borrowed from Yunie's shelf."
+401	茱萸子	「あの子、センスいいなぁ！！！」	"Wow, she's got great taste!!!"
+402	景次	「いやいや、茱萸子さん？　センスがいいってどういうことだよ」	"Wait, what? Kumiko? What do you mean, great taste?"
+403	茱萸子	「…………。勉強になるってことです」	"...This book is very informative."
+404		なに、最後の一瞬の真顔、ちょっと怖い。	That earnest expression of hers is kind of scary.
+405	茱萸子	「ねえねえ、あるねーん、まだ本持ってきてたよね？」	"Hey, R-nen. You brought more books, didn't you?"
+406	アルネ	「んー、まだまだいっぱいあるけど、読んでくれる？　こっちは、ハゲヒゲオヤジがふたり出てくるの」	"Nn. Lots more. Will you read them to me? This one has two bald old men with beards."
+407	茱萸子	「ええ、もちろんですとも！」	"Of course!"
+408	景次	「茱萸子……おまえ……」	"Kumiko... You..."
+409	茱萸子	「後学のためです！　ええ！　後学のためですとも！」	"Just for future reference! Right! I'm studying up here!"
+410	景次	「…………」	"..."
+411		ダメだ、目がマジなのでこれ以上の深追いは危険だ。	It's hopeless. She looks deadly serious about this. It seems dangerous to inquire any further.
+412		そう判断した俺は、そそくさと寝床の準備をすることにした……。	And I guess with that, it's best if I start getting ready for bed...
+413		――その後、夜遅くまで絵本を読みふけって興奮した茱萸子がとてもうるさかったのは述べておこう。	I'll just have you know that Kumiko was very loud that night, reading those so-called 'picture books' through till morning.

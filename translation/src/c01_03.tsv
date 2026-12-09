@@ -1,0 +1,536 @@
+0	茱萸子	「さすがに、%D$vl1;ここまで来たなら大丈夫かな%D$vl2;……リリ、%D$vl3;降りれる？」	"We're pretty far away, so we should be OK now... Lily, can you get down by yourself?"
+1	リリ	「ああ、%D$vl1;ひとりで平気だ――%D$vl2;っと」	"Yeah, I'm fine. Oof!"
+2		ある程度離れたところでヴォークスを止めると、取っ手に掴まっていた茱萸子とリリが飛び降りた。	I stop the VORKS some distance from the spaceship; Kumiko and Lily jump down, supporting themselves on the mech's ladder.
+3		それを見てから、運転席の[キャノピ,1]風防を開く。	Watching them from the pilot's seat, I open the canopy.
+4	志乃	「じゃあ、わたしたちも降りよっか？」	"All right, let's get off ourselves."
+5	ユニィ	「ええ。志乃様、%D$vl1;本来ヴォークスの操縦席は１人乗りですので、%D$vl2;志乃様はお降りください」	"Yes, Miss Shino. VORKS cockpits are designed for just the one person - do please get out."
+6	志乃	「なら、%D$vl1;ユニちゃんも景くんの膝から降りるべきじゃないのかなぁ……」	"Then you should really get off Kei's lap and step outside as well, Yunie..."
+7	ユニィ	「将来の嫁としては、%D$vl1;私の指定席はココだと存じておりますので%D$vl2;問題ありません」	"I don't see the problem. As his future bride, this is surely where I belong, after all."
+8	志乃	「ユニちゃん……」	"Yunie..."
+9	ユニィ	「――景次様、%D$vl1;顔色が……」	"Master Keiji, you look rather pale..."
+10	景次	「……悪い、２人とも、早く降りて」	"Sorry, but could you two hurry up and get out?"
+11	志乃	「ほら、%D$vl1;ユニちゃんっ、%D$vl2;降りるよ？」	"Come on, Yunie. Let's go."
+12		ユニさんも今度は空気を読んでか、素直に従ってくれた。	It seems that Yunie's finally caught on to the situation, as she obliges without any further complaints.
+13		２人が降りたのを見計らって、深呼吸。	After making sure the two have gotten out, I take a deep breath.
+14		身体が芯から重い。胃が絞られ、急に内臓の存在が強く意識される。	My body feels tremendously heavy. It's as though my stomach is being wrung out; I'm suddenly overcome with a painful bout of nausea.
+15	景次	（大丈夫、大丈夫だ…………まだ、我慢できる気持ち悪さだ……このまま、じっとしていれば――）	(It's OK. It's OK... I can manage for now. I just need to stay still for a while...)
+16	奏	「大丈夫、宇宙人に弄ばれた心の傷は、%D$vl1;また私が治してあげるから」	"It's OK. I'll heal all of the wounds those nasty aliens inflicted upon your heart."
+17	景次	「――ッ！」	"...!"
+18		常備してある袋を取り出し、胃の中のものをぶちまけた。	I take out one of the paper bags I always keep on hand, and deposit the contents of my stomach into it.
+19		胃酸で喉が焼ける。	The stomach acid burns my throat.
+20		頭がガンガンと痛み、胸がきりきりと締め上げられていって気持ちが悪い。	My head is throbbing, and my chest is extremely tight. I feel like utter crap.
+21	志乃	「景くん、%D$vl1;大丈夫？」	"Kei, are you all right?"
+22	景次	「ええ……いつもの、機械酔いです」	"Yeah. It's just my usual... aversion to machines."
+23	志乃	「……ん」	"...OK."
+24		いつの間にかこちらを覗き込んでいる志乃さんに笑ってみせるも、あんまり反応は芳しくない。	I suddenly notice Shino peeking inside the cockpit. I try smiling at her, but her response is muted.
+25		こういうときばかりは、良く知った仲というのは厄介だ。	At times like these, it's kind of annoying how well she understands me.
+26		川岸を撫でる夜風に身をさらしながら、身体が落ち着くのを待つ。	Basking in the cool night breeze now sweeping across the riverside, I wait for my stomach to settle down.
+27		しかし、身体と心は天秤のようで、心が落ち着かないとそうそう身体も大人しくなってくれない。	The body and soul lie in balance, however, like the arms of a scale. Unless I calm my mind, my body's not going to follow suit.
+28	リリ	「……はぁ、ったく、なんなんだこの状況は。%D$vl1;あの飲んだくれがいきなり訳わかんねーこと言い出したと思ったら、%D$vl2;ウチの子分まで洗脳されちまってよぉ」	"...*sigh* Sheesh, what the heck is going on? All of sudden, that drunk just starts spoutin' a bunch of nonsense about 'humanity' - she's even brainwashed the underlings."
+29	茱萸子	「あげく、あるねんまで捕まっちゃったし……%D$vl1;これからどうすればいいのやら……」	"Yeah, and she kidnapped R-nen... Just what're we supposed to do?"
+30	リリ	「ンなもん、%D$vl1;舐められっぱなしで居られるわけねーだろ。%D$vl2;やられたらやり返す。ンなのは、%D$vl3;海賊じゃなくてもトーゼンだろ」	"Isn't it obvious? We can't just let her walk all over us. We have to take revenge. You don't need to be a pirate to come to that conclusion - it's common sense."
+31	志乃	「話し合いでなんとかなる%D$vl1;なら１番いいんだけど、%D$vl2;ちょっと無理そうだよね」	"I think a diplomatic approach is best, usually, but it doesn't seem like that would work here."
+32	景次	「多分……無理でしょうね」	"Yeah... Probably not."
+33		様子がおかしくなってからの、あのほんの少しの時間だけでも、話が通じない相手だというのは明白だった。	In the short time we spent with Ms. Kanade after she started acting strange, it became pretty clear that nothing we could say would get across to her.
+34	景次	「奏さん、一体どうしたんだ……」	"Just what happened to Ms. Kanade...?"
+35	茱萸子	「んー、%D$vl1;あるねんを狙ってる研究所っていうのに洗脳されてる、%D$vl2;とか？」	"Hmm... Maybe she's been brainwashed by the people at the laboratory - y'know, the ones who are after R-nen?"
+36	リリ	「ンな顔に見えなかったけどな。%D$vl1;むしろ、%D$vl2;なんでも承知の上での確信犯のツラだったぞありゃあ」	"She sure didn't seem brainwashed. It looked more premeditated, to me - like she was perfectly aware of what she was doing."
+37	ユニィ	「…………」	"..."
+38	志乃	「どうしたのユニちゃん？」	"What's wrong, Yunie?"
+39	ユニィ	「あ、いえ……。%D$vl1;アルネは、無事でしょうか」	"Ah, nothing... I'm just wondering if R-ne is all right."
+40		あからさまに話題を変えたのだが、それを追求するよりもたしかにそちらが気がかりだった。	She's obviously just trying to change the topic, but she's right to do so - after all, that's the thing we should be worrying about right now.
+41	茱萸子	「どうなんだろう……%D$vl1;ねえ景次、%D$vl2;ウチのヴォークスってあるねんが遠隔操作してたんだよね？」	"I wonder. Hey, Keiji, R-nen was controlling the VORKS remotely, right?"
+42	茱萸子	「なのに、%D$vl1;途中で止まっちゃったのってつまり……」	"But then it suddenly stopped, so..."
+43	景次	「アルネのエネルギーが切れたか、意識がなくなったか……」	"Yeah, she probably either ran out of energy, or lost consciousness..."
+44		不幸中の幸いというか、アルネを動けなくした薬は、その能力まで抑えられるものではなかったようだ。	We're lucky that the drug that paralyzed R-ne didn't suppress her powers as well.
+45	景次	「どちらにしろ、確実なことは俺たちはアルネに助けられて、アイツはまだ捕まったままだということだ」	"In any case, R-ne's still in the enemy's clutches, despite saving us."
+46	志乃	「心配だね。%D$vl1;……まさか、%D$vl2;奏さんがわたしたちを騙していたなんて」	"I'm so worried... I still can't believe that Ms. Kanade was deceiving us this whole time."
+47	リリ	「ここまできてまだ『さん』付けか、%D$vl1;いったいどれだけお人好しなんだよ」	"She's still 'Ms. Kanade' to you, after everything that's happened? Just how soft-hearted are you?"
+48	志乃	「……たしかにそうだね」	"You may have a point."
+49	景次	「…………」	"..."
+50		思わずお互いに顔を見合わせてしまう。	We exchange a glance.
+51	志乃	「そうは言ってもね、%D$vl1;景くんが大変な時期に、%D$vl2;あの人が支えてくれたのは事実なの」	"But still, she did support us when Kei was going through a really tough time."
+52	リリ	「それも、%D$vl1;アイツがウチの姉貴との接点を得るためにやってた芝居なんだろ」	"Wasn't that just an act she was putting on to try and find out more about my sister?"
+53	景次	「…………」	"..."
+54	リリ	「あ――いや、%D$vl1;悪い。%D$vl2;そういうつもりじゃ……」	"Ah... I'm sorry. I didn't mean to..."
+55	景次	「いや、リリの言うとおりだ。たしかに、あれは芝居だったのかもしれない」	"No, you're right, Lily. It may all have been an act."
+56	景次	「でも、俺はそれに気づけなかった。それはつまり、俺にとっては真実と同じだったんだ」	"I never noticed anything, though. To me, it was all real."
+57	景次	「――今日までは」	"...Until today, that is."
+58	リリ	「まあ……なんだ、%D$vl1;いきなり卓袱台ひっくり返されて、%D$vl2;辛いだろうけどよ、%D$vl3;その……」	"Well... Yeah, it must be tough, suddenly having your world turned upside down. Um..."
+59	景次	「いいんだ、俺のことは。問題は、父さんや、母さんの、ことで――」	"Don't worry about me. I'm more concerned about my parents..."
+60	リリ	「あ？%D$vl1;　なんでアンタの両親の話が出てくんだよ？」	"Huh? Do they have anything to do with this?"
+61	景次	「聞いただろ？　俺の親は、研究中の事故で死んだ」	"You know that they worked at the laboratory, right? They died in a lab accident."
+62	景次	「研究中の、宇宙技術の、事故で――っ。宇宙の、技術があったから――」	"They were experimenting with... alien technology. And they only obtained that because..."
+63	茱萸子	「ちょっと、%D$vl1;景次、%D$vl2;あんたもしかして――」	"Wait, Keiji. What are you thinking-?"
+64	景次	「俺が、ララさんに願ったからだろ？　だから、ララさんは装置を使って赦悪に追われ、結果、宇宙の技術をこの[ほし,1]惑星に残していくことになってしまった」	"It was all because I asked Lala for help. She used that CATS device because I asked her to, and that allowed the SHARKS to track her down. That's how their technologies ended up here on Earth."
+65	景次	「俺が――俺が、奇蹟を願ったから、父さん達は――」	"My parents died because I... Because I wished for a miracle-"
+66	志乃	「待って、%D$vl1;景くん――%D$vl2;それは――」	"Wait, Kei. That's not-"
+67		『――違う』	"...true."
+68		そう、言葉にしようとして、志乃さんが黙り込む。	That's what Shino was going to say, but she swallows her words.
+69		そのまま、俺の服を掴み、顔を伏せ――。	And instead, grabbing my shirt, she hides her face from me.
+70	志乃	「――景くん。%D$vl1;景、くん――――」	"Kei... Kei..."
+71		俺に追いすがるその腕が震えていた。	Her hands quiver as she clings to me.
+72	景次	「あ――――」	"Ah..."
+73		その姿を見て、ようやく自分の失言に気付く。	When I see how shaken she is, I finally realize my mistake.
+74		俺は、なんて残酷な言葉を彼女に向かって吐いてしまったのだろう。	I realize the cruelty of my words just now.
+75		『志乃さんを助けたから、俺の両親は犠牲になった』	"My parents died because I saved you, Shino."
+76		――そう、言葉で抉ってしまったのだ。	That's what it sounded like to her. I'm sure that cut her deep.
+77	景次	「違う――そうじゃ――」	"No... It's not like..."
+78		言葉が擦れる。	I'm at a loss for words.
+79		彼女の命を、これまでを否定するような自分の発言に。	It's like I just repudiated her very existence, and everything that's happened up until now.
+80		なにより、１番傷ついている志乃さんが――申し訳ないと思っている志乃さんが謝らないのだ。	And yet Shino, who's hurting more than anyone... Shino, consumed with guilt, doesn't apologize to me.
+81		[それ,1]謝罪が、なにより俺を傷つけることだと知ってるから、言わないのだ。	Because she knows that would hurt me more than anything else.
+82		ただ、真っ白になるほど、拳を握っている。	She just clenches her fists so tight that her knuckles turn white.
+83		そんな彼女に、俺が何を言えるってんだ。	What could I say to her right now?
+84	志乃	「わかってる――%D$vl1;わかってるよ、%D$vl2;景くん」	"I know... I understand, Kei."
+85	景次	「――でも――俺、今――」	"...But... I just-"
+86	志乃	「やめて、景くん」	"Stop it, Kei."
+87	景次	「――――」	"......"
+88		胸が絞られる。脳がきしむ。	My chest is leaden; my brain is a mess.
+89		先ほど感じた気持ち悪さなんて目じゃないぐらい、頭が芯から苦いもので満たされていく。	This is so much worse than the sickness I was struck with a moment ago. My whole head's on fire.
+90		俺は、大事な何かを見逃したのか。	To think that I lost sight of something so important...
+91		俺は――。	I...
+92	茱萸子	「ああ、%D$vl1;間違ってる！%D$vl2;　景次も、%D$vl3;志乃さんも、%D$vl4;ふたりとも大間違いだよ！」	"No, you're wrong! Keiji, Shino, you've both got it all wrong!"
+93	景次	「茱萸子……？」	"Kumiko...?"
+94	志乃	「茱萸子、%D$vl1;ちゃん……？」	"Kumi... ko...?"
+95	茱萸子	「いい、%D$vl1;ハッキリ言うよ。%D$vl2;あたしはふたりほど付き合いも長くないし、%D$vl3;当時の詳しい事情なんかも知らないけど、%D$vl4;でも、%D$vl5;言わせてもらう！」	"Listen. I'm gonna say this loud and clear. I haven't known you as long as you've known each other, and I don't know all the details of what happened back then. But let me say this much!"
+96		茱萸子はそこですっと息を吸い、ためらいを吹き飛ばすようにこちらを見据え――。	Kumiko takes a deep breath, and fixes her gaze on us, as though trying to rid herself of any hesitation.
+97	茱萸子	「誰かのためにって願った善意や、%D$vl1;誰かとの出会いが悪かったなんてこと、%D$vl2;ありえない！」	"No way is it wrong to wish for someone to get better - nor is it ever wrong to meet new people!"
+98	茱萸子	「断言するし、%D$vl1;あたしは絶対%D$vl2;認めない！」	"I'm telling you, I won't accept that!"
+99	茱萸子	「志乃さんを助けようとした景次は悪くない！」	"Keiji, you didn't do anything wrong when you tried to save Shino!"
+100	茱萸子	「ましてや、%D$vl1;志乃さんも、%D$vl2;機械を使ったララさんも、%D$vl3;誰も悪くない！」	"You didn't do anything wrong either, Shino. And neither did Lala, when she used the CATS device! Nobody put a foot wrong!"
+101	景次	「茱萸子――」	"Kumiko..."
+102	茱萸子	「いい？%D$vl1;　景次はクッソ真面目で融通が利かない頑固頭だから、%D$vl2;念を押しとく」	"Got it? I know you can be super serious and stubborn about these things, Keiji, so I just want to make this one thing clear..."
+103	茱萸子	「子供だった自分に――%D$vl1;過去の自分のせいにするなんて、%D$vl2;ただの弱いものいじめだ！」	"Shifting the blame onto your past selves is just the same as bullying little kids!"
+104	茱萸子	「言い返せない、%D$vl1;未熟だった自分を、%D$vl2;自分で責めてどーすんだっ！！」	"Your younger selves can't answer back to you - what's the point in blaming them!?"
+105	茱萸子	「そのときはそのときで、%D$vl1;一生懸命考えてしたことでしょ！%D$vl2;　目を背けたくなるような結果だとしても、%D$vl3;過去の自分を悪者にするなっ！！」	"At the time, you thought about the problem as hard as you could to come up with a solution, right!? Even if the outcome is too much to bear, don't treat your past selves as if they're the ones at fault!!"
+106	茱萸子	「そんなこと……っ！%D$vl1;　そんなことしたら、%D$vl2;しちゃったら、%D$vl3;悲しすぎるよ――」	"That would be... so sad, you guys!"
+107		一歩、燃えるような眼差しが踏み込んでくる。	Her fiery gaze drives right through us.
+108	茱萸子	「あとから、%D$vl1;そら見たことかなんて言う、%D$vl2;そんな生き方は、%D$vl3;卑怯だっ！！！」	"You're such a coward, if all you can do is say, 'I told you so,' after the fact!"
+109	茱萸子	「ねえ、%D$vl1;あんたはそんな卑怯者なの？%D$vl2;　ねえ、景次っ！！%D$vl3;　答えろっ！」	"Are you that kind of coward, Keiji? C'mon, answer me!"
+110	景次	「茱萸子――」	"Kumiko..."
+111	茱萸子	「――――そこは、%D$vl1;名前じゃなくて、%D$vl2;答えろよぉっ！！」	"...Don't 'Kumiko' me! Give me an answer!!"
+112		――ぽす、と俺の胸板を叩く小さな拳。	With a soft thud, her small fist lands on my chest.
+113		全然力がこもってないのに、酷く胸が痛む。	There's no power in her punch at all, but it hurts a lot.
+114	茱萸子	「――応えてよ、%D$vl1;景次ぃ……」	"Answer me, Keiji..."
+115		――その熱いものに触れて、思う。	I lay my hand on her warm fist, and think...
+116		これは、俺と志乃さんへの紛れもない本心なのだろう。	This must be how she truly feels about Shino and me.
+117		同時に、きっと茱萸子自身に向けられた言葉だった。	But her words are obviously directed towards herself, too.
+118		事故でロボット競技者としての生命が危うくなり、何度も後悔しそうになった彼女への。	Kumiko's accident may have cost her a burgeoning athletic career, and she must have at least come close to regretting her actions many times.
+119		それでも、悔いることをせずに、不安と向き合い前向きにリハビリをしている自分への。	And yet she's intent on keeping a positive outlook throughout her rehabilitation, and carrying on without remorse.
+120	景次	「ああ――なんか俺、かっこわるいなぁ」	"Ah... I must look pathetic right now."
+121	茱萸子	「まだ言うか」	"You're still saying stuff like that?"
+122	景次	「ああ、心底そう思う」	"Well, that's how I really feel."
+123		――だって、女の子をこんなに泣かせてしまってるんだ。	I mean, I just made a girl cry.
+124	景次	「だから、泣き言はこれでもう最後だ」	"That's why I'm going to stop whining now."
+125	茱萸子	「――――。%D$vl1;おうよっ」	"...That's the way to go!"
+126	志乃	「……茱萸子ちゃん」	"...Kumiko."
+127	茱萸子	「あ、志乃さん……%D$vl1;あの、%D$vl2;あたし、%D$vl3;あそこまで強く言うつもりじゃなかったんですけど……」	"Oh, Shino... Um, that may have come off way harsher than I meant."
+128	茱萸子	「なんか、%D$vl1;自分のことも重ねちゃって、%D$vl2;なんか気持ちが入っちゃったというかなんというかで……%D$vl3;お恥ずかしいです」	"It's just that it's kinda similar to my situation, so I got all worked up about it... I'm a bit embarrassed now."
+129	志乃	「ううん、そんなことない。%D$vl1;有り難いよ？」	"You don't have to be. I appreciate it."
+130	茱萸子	「……はい。そう言ってもらえると、%D$vl1;なんか……%D$vl2;言いたいこと言った甲斐があります」	"OK. If you're sure that's how you feel, then I guess it was worth saying."
+131	リリ	「んー、身内の話は終わったかー？%D$vl1;　危うく寝るところだった」	"Hmm, are you guys done talkin' over there? You're about to put me to sleep."
+132	ユニィ	「また、%D$vl1;リリ様はそのようなコトを……%D$vl2;はぁ、%D$vl3;全く素直ではありませんね」	"There you go again, Lady Lily... *sigh* You never listen to what anybody says."
+133	リリ	「うっせ。%D$vl1;誰が悪いとか言い出したら、%D$vl2;そもそもの原因はウチの姉貴の家出だぞ？」	"Shut it. 'Sides, if we're talkin' about who's at fault, then wouldn't it be my sister, for runnin' off like that?"
+134	リリ	「でもな、%D$vl1;その理由はシャモーニの家が変な躾をしたとかそんなんじゃねー。%D$vl2;あくまで、%D$vl3;姉貴自身の問題だ」	"It's not like that reflects on the Shamony Clan itself, though! In the end, it's all down to my sister, and her alone."
+135	リリ	「アタシは、%D$vl1;姉貴のやったことを１ミリも恥じる気はねえよ。%D$vl2;あいつはあいつらしくやった結果だしな」	"I don't feel ashamed for a single thing she did! She's just the way she is, and this is the sort of stuff that happens as a consequence."
+136	茱萸子	「天下の宇宙海賊の%D$vl1;リリ・ルカルサ・シャモーニも、%D$vl2;お姉ちゃんには激甘だねぇ」	"The great space pirate Lily Lucalusa Shamony sure has a soft spot for her big sister."
+137	リリ	「うっせぇ、%D$vl1;黙れグミ子。%D$vl2;ともかく、%D$vl3;起きたことをグチグチ言ってもしゃーねーってコトだ」	"Shut it, Gumiko. Anyway, it's pointless to keep on jabberin' about stuff that happened ages ago."
+138	景次	「たしかにそうだ。今考えるべきは、別にあるもんな」	"You're right. We have other things to think about right now."
+139	茱萸子	「そうそう、%D$vl1;そーと決まったら、%D$vl2;どうするか早速考えようよ」	"Right, right. Now that we've got that figured out, let's hurry up and think of a plan."
+140	景次	「そうだな。あ、でも、その前に――」	"Yeah. Oh, but first..."
+141		途中で皆の視線が集まり、思わず言葉に詰まってしまう。	Everybody's gazes focus on me, and suddenly it's a lot more difficult to speak.
+142	志乃	「ん、%D$vl1;どーしたの？」	"Mm? What's wrong?"
+143		その笑顔を見て、小っ恥ずかしさから来る喉のつかえは消え――。	When I see her smile, the embarrassment that was blocking my throat fades away.
+144	景次	「みんな、ありがとう。お陰で頭がスッキリして集中できそうだ」	"Thanks, all of you. I feel a lot better now. I think I'm able to focus again."
+145		その言葉に、みなそれぞれ微笑みを返してくれた……。	Everybody smiles in response.
+146		とりあえずはと作業場に戻った俺たちは、早速状況を整理することにした。	We decide to go back to the workshop for now, to start analyzing the situation.
+147	ユニィ	「アルネがヴォークスで回収した子分を端末で確認したところ、%D$vl1;やはり船に積まれていた予備を含め、%D$vl2;全ての機体がこちらの制御下を離れています」	"When I used my data terminal to check out the underlings that R-ne captured with the VORKS, it was clear that we'd lost control of all of them - including all the ones still on the ship."
+148	リリ	「洗脳されてんのは分かってたけど、%D$vl1;まさか予備まで全部もってかれてるとはなぁ」	"I get that she hacked them, but I can't believe she even managed to get ahold of all the spares."
+149	茱萸子	「子分と船も占領されて、%D$vl1;対抗しようにもコッチは正味ヴォークスぐらいしか有効な手段がないんだよねぇ……」	"If she's got both the ship and the underlings, the only weapon we've got left is this VORKS, huh..."
+150	リリ	「まあ、%D$vl1;緊急時のために町の数カ所に武器は隠してあるけど、%D$vl2;それでも手持ちの駒が少なすぎるよな」	"Well, I did hide a few weapons around town for emergencies, but that doesn't really increase our options all that much."
+151	志乃	「隠してるんだ……%D$vl1;心を入れ替えたと思ってたのに」	"You hid what...? I thought you'd turned over a new leaf."
+152	ユニィ	「どちらかといえば、%D$vl1;小動物が餌を土の中に蓄えておく習性のようなものですので」	"It's something of a habit, a little like how some small animals hoard food by burying it all over the place."
+153	茱萸子	「とはいえ、%D$vl1;肝心の相手の戦力もよく分からないし、%D$vl2;正直なーんも対抗策が思いつかないよ」	"But to be honest, it's hard to come up with a concrete plan when we don't know what we're up against."
+154	景次	「対抗策か……最大の問題は、奏さんだよなぁ。あと、背後にある研究所もどんなものか未知数だし……」	"A concrete plan, huh... I think Ms. Kanade is our main problem, although we also have no idea about the lab that's backing her up..."
+155	ユニィ	「そもそも、%D$vl1;彼女はこの星の人間なのでしょうか？」	"To begin with, is that woman even from this planet?"
+156	景次	「どういうことですか？」	"What do you mean?"
+157	ユニィ	「根拠は、先ほど、%D$vl1;ヴォークスを逃がすまいと使われた、%D$vl2;不可視のチカラです」	"I'm referring to that invisible power she appeared to use, when she tried to prevent us from escaping in the VORKS."
+158	茱萸子	「へ？　あれって、%D$vl1;宇宙の超テクノロジーな兵器じゃなかったの？」	"Huh? Wasn't that some kind of... I dunno, space weapon?"
+159	ユニィ	「いえ。%D$vl1;あれは我々の技術ではありません。%D$vl2;どちらかというと、%D$vl3;潜在能力や手品の類いです」	"No, it's not any technology that we're familiar with. It is more likely some latent power that she possesses, or some kind of magic trick."
+160	志乃	「手品というと、%D$vl1;透視とか、%D$vl2;物を動かしたりとかそういうのだよね」	"By 'power,' do you mean stuff like X-ray vision, or moving objects with your mind?"
+161	ユニィ	「ええ。%D$vl1;ですが、%D$vl2;あれほど攻撃的なものは珍しいですね」	"Indeed. Offensive powers, like she just displayed, are a rarity though."
+162	茱萸子	「なんか、%D$vl1;普通に受け入れてるけど……%D$vl2;宇宙人的には%D$vl3;珍しくないの？」	"But you seem to be pretty open to the idea... Are supernatural powers that common among aliens?"
+163	リリ	「まあ、%D$vl1;珍しくはねーな。%D$vl2;襲った宇宙金持ちの３人に１人は、%D$vl3;なにかしらのチカラを持ってたしなぁ」	"Well, I guess. About one outta every three of the moneybags we rip off seems to have some kind of power."
+164	ユニィ	「ですが、%D$vl1;彼女のはこの星にはまず存在しないレベルです」	"But a power of that sort shouldn't exist on this planet."
+165		だから“彼女はこの星の人間なのでしょうか？”――と疑問に思ったワケか。	So that's what made her doubt whether Ms. Kanade is really human...
+166	景次	「となると、奏さんは……宇宙人、ってことか？」	"So that would suggest... Ms. Kanade is an alien?"
+167	茱萸子	「金属生命体に、宇宙海賊ときて、次は能力者ときたかぁ……%D$vl1;宇宙人のオンパレードだなぁ」	"First we get a metallic organism, then space pirates, and now some kind of psychic...? It's like an alien parade."
+168	志乃	「……改めてみると、%D$vl1;途方もない話だよね」	"It really is unbelievable, thinking about it."
+169	景次	「うーん……しっかし、どうするか……」	"Hmm... But what should we do...?"
+170	ユニィ	「状況はかなり厳しいですね」	"It's a rather hopeless situation."
+171	景次	「そうですね。状況を整理すればするほど実感します」	"Yeah... And the more we try to make sense of it, the more impossible it seems."
+172	景次	「あと、不明部分が多すぎてなんの目処も立てられないのが、なんとももどかしいというか……」	"So much is still unclear, too - I really don't know where to start. It's so frustrating..."
+173		頭を悩ませながら、修理で預かってるヴォークスにもたれかかる。	Racking my brain for answers, I lean against a VORKS that's currently undergoing repairs.
+174	景次	「こんな時、アルネがいればなぁ……」	"If only R-ne were here right now..."
+175	鉄次	「悪い癖が出てるぞ、景次」	"That bad habit of yours is showing again, Keiji."
+176	景次	「え……じーちゃん？」	"Huh...? Gramps?"
+177	鉄次	「ここだ」	"Down here."
+178	景次	「？！」	"...!?"
+179		どこからの声だと周りを見渡してると、ヴォークスの下からじーちゃんの顔がぬっと生えてきた。	Looking around for the source of the voice, I notice Gramps' head poking out from underneath the VORKS.
+180		[クリーパー,4]作業用寝板で下に潜って作業をしていたらしい。	Apparently he'd been lying there on a creeper, doing work to the chassis.
+181	茱萸子	「親方、い、いつの間に……」	"Boss... How long have you been there...?"
+182	鉄次	「急ぎのヤツでな。ずっと作業をしていた」	"This was an urgent order. I've been working on it all day."
+183	景次	「……全然気付かなかった」	"...I didn't notice you there at all."
+184		それほど、自分たちの話に集中していたという事でもある。	That just proves how preoccupied we were with the topic at hand.
+185		じーちゃんは油に塗れたままの顔を拭いもせずに立ち上がり――。	Gramps stands up, without even wiping the oil from his face.
+186	鉄次	「ともかく、話は聞いた。難儀しているようだな」	"Anyway, I heard. Sounds like you're having some trouble."
+187	景次	「あ、いや――その……」	"Ah, Well... Um..."
+188	鉄次	「俺にも一枚噛ませろと言ってる」	"Let me in on this too."
+189	景次	「え、じ、じーちゃんが？」	"Huh? G-Gramps?"
+190	志乃	「そんな、鉄次さんまで巻き込むなんて――」	"We couldn't possibly get you involved, Mr. Tetsuji-"
+191	鉄次	「そうしてなんでも自分たちだけの問題にするのはガキの悪い癖だ」	"You brats are always trying to solve all your problems on your own. That's the bad habit of yours I mentioned, Keiji."
+192	景次	「――――」	"..."
+193		……自分たちだけの問題、か。	...We try to solve all our problems by ourselves, huh.
+194		たしかに、ここまで来て、なんでもかんでも自分たちだけで済まそうというのは独りよがりかもしれない。	He's right. Maybe it was arrogant of us to try and take care of everything alone, up until now.
+195	景次	「じーちゃん」	"Gramps."
+196	鉄次	「なんだ」	"What?"
+197	景次	「巻き込んでいいの？」	"You don't mind getting involved?"
+198	鉄次	「なにを言ってる。オメェは言ったそうじゃねぇか。あの娘は家族だと。なら俺の家族でもある」	"What are you talking about? Didn't you say the girl was family? Well, then she's my family too."
+199	鉄次	「侵しちゃならん境界線はとうに過ぎている」	"They've crossed a line that should never have been crossed."
+200	景次	「じーちゃん……ありがとう。頼むよ」	"Gramps... Thank you. We'll be counting on you."
+201		頭を下げると、じーちゃんは静かに頷いて――。	I bow my head, and Gramps nods silently.
+202	鉄次	「なら招集をかけるか」	"Then let's rally the troops."
+203	景次	「招集？」	"Troops?"
+204	鉄次	「斑馬町の[ガキ,1]大人どもにだ」	"All the guys in Hanma Town."
+205		その日、深夜にもかかわらず商店街は人で溢れていた。	The shopping district is swarming with people tonight.
+206	魚政	「くぁー、こんな時間に呼び出したぁ、明日は閉店確実だな」	"Gahhh! Ya call me out at this time o' night, I'll hafta close the shop tomorrow."
+207	肉花	「そう言うなよ。大崎のじーさんに呼ばれたら、逆らうことなんてできねーし……」	"Stop complainin'. It's ol' Osaki who called us 'ere - we can't exactly ignore 'im..."
+208	果物屋	「ほれほれー。腹減ってる人はバナナでも食べていきなよぉー。すぐエネルギーになっからー」	"C'mon, c'mon. If you're hungry, then have a banana or something. It'll give you a big energy boost!"
+209		良く見知った顔から、日頃は町の外に働きに行ってる人もちらほら見える。	It's not just the familiar faces; even people who work out of town during the day have gathered here.
+210		みんな知り合いで、だけどこの時間に集まるのは珍しくて。	Everybody knows each other, but it's unusual for us to get together at this time of night.
+211	志乃	「すごいね、%D$vl1;お祭りの準備でもないのに夜中の商店街がこんな賑やかなのってなかなかないよね」	"Wow... The shopping district is hardly ever this lively at night unless we're preparing for a festival."
+212	茱萸子	「これ全部、親方の呼びかけで集まったんですよね……%D$vl1;すごいなぁ」	"All these people responded to the boss' summons... This is crazy."
+213	景次	「だな」	"Yeah."
+214	茱萸子	「で、%D$vl1;その当の本人はどこに？」	"So where exactly is he?"
+215	景次	「ああ、向こうで日頃使ってないヴォークスがいくつかあるから、調子見てくるって」	"Oh, he said he was going to inspect a few spare VORKS that we barely use."
+216	茱萸子	「んじゃ、%D$vl1;アタシもちょっと手伝ってくる」	"All right, then I'll go and help him out."
+217	景次	「ああ、俺も――」	"Oh, me too-"
+218	茱萸子	「いやいや、%D$vl1;景次は今回の言い出しっぺなんだから、%D$vl2;ここに残って質問とかに答えてよ」	"No, Keiji. This was all your idea, so you should stay here and answer people's questions."
+219	景次	「――それもそうか」	"...Oh yeah. I guess so."
+220	茱萸子	「んじゃー、志乃さん、%D$vl1;後は頼みます」	"All right. Shino, I'll be counting on you, too."
+221	志乃	「あ……%D$vl1;う、%D$vl2;うん？%D$vl3;　わかったー、%D$vl4;いってらっしゃーい」	"Ah... O-OK? Got it. Be careful!"
+222		手を振って去って行く茱萸子。	Kumiko waves us goodbye.
+223	志乃	「お願いされたけど……なにがだろ？　%D$vl1;わたし、そんなに役に立てなさそうだけど……」	"She said she's counting on me... but for what, exactly? I don't think there's much I can do..."
+224	景次	「まあ、志乃さんは居てくれるだけで俺にとって充分ですから」	"Well, I'm happy enough just to have you stick with me."
+225	志乃	「え……あ、%D$vl1;う……そ、%D$vl2;そう？%D$vl3;　なははは」	"Huh...? Oh, um... O-OK? Hahahaha."
+226	八百屋	「よぉ、大変みたいじゃねぇーか」	"Hey there. Sounds like yer in a buncha trouble, you lot."
+227	景次	「ああ――どうも、八百尚さん。すみません、こんな夜遅くに」	"Yeah... Thank you for coming, Mr. Yaonao. Sorry for calling you here so late at night."
+228	八百屋	「気にすんな。あの宇宙人のじょーちゃんは、志乃ちゃんぐらいの常連様だしなぁ」	"Don't sweat it. That lil' alien girl is just as much a regular at my place as Shino nowadays."
+229	魚政	「それによぉ、なんだかんだで、花火大会の時に世話になったからナァ、これぐらいどうってこたぁねぇよ」	"And, y'know, she saved all of us at the fireworks display, so this ain't nothin'!"
+230	景次	「これぐらいって……なにをするか、話は聞いてるんですよね？」	"Nothing...? Have you heard what we'll be asking you to do?"
+231	肉花	「ああ、あの宇宙人のじょーちゃんが捕まったから、助けに行くんだろ？　ったく、あんなちっちゃな子を誘拐するたぁ、許せねーよなぁ！」	"Yeah. The lil' alien girl was kidnapped, 'n we're gonna go save 'er, right? Goshdarnit, who in their right mind'd kidnap a lil' girl like that... Unforgivable!"
+232	景次	「でも、結構危険ですよ？」	"It will be dangerous, though."
+233	魚政	「はん、だからってオメオメ引き下がれってのか？　さらわれたのが自分のガキだとしたら、どーよ？」	"Hmph! Ya think that's enough to stop us? What if it'd been yer own kid that'd been kidnapped?"
+234	景次	「……もちろん、何が何でも助けます」	"...I'd save her no matter what, of course."
+235	魚政	「そういうこった。ガキが気張ってんのに、俺たちがボサッとしてるわけにはいかねーだろ」	"Well, that's how we feel too. We can't go slackin' off while all the young'uns are tryin' their hardest."
+236	肉花	「それに、大崎のじーさんの頼みじゃ断れないしねぇ……」	"And no way are we goin' to ignore a request from good ol' Osaki..."
+237	志乃パパ	「全くだ」	"Well said."
+238		ヤケに素直だけど、みんなじーちゃんに弱みでも握られてるのか？	They're awfully obedient... Does Gramps have dirt on all of them, or something?
+239	志乃	「お父さん、%D$vl1;来てくれたんだっ」	"Dad, you're here too?"
+240	志乃パパ	「あったりまえだろーが。居候とはいえウチの娘を悪いことに利用しようなんざ、どんな理由があっても許せねぇーな」	"Of course. She may be a bit of a freeloader, but she's still part of the family. I'll never forgive anyone who tries to exploit 'er, no matter what their reasons might be."
+241	志乃パパ	「それに、ご近所トラブルは町内で解決するのが、今月の商店会のモットーだしな、がははは！」	"And besides, solvin' these kinda local troubles %i1is%id the town council's job! Ghahahaha!"
+242	肉花	「ああ、なら、困ったときはお互い様じゃねぇか」	"Yeah. We help each other in times o' trouble, ain't that right?"
+243	魚政	「こうやって、夜に駆り出されるのも、誰かさんがしょっちゅう山で迷子になってたから、慣れたもんだしな」	"We're used to bein' called out at night like this, anyway, thanks to a certain kid who used to get lost up in the mountains all the time."
+244	景次	「……その節はお世話になりました」	"...I'm so sorry about that."
+245	魚政	「かはは、そういうのと全然かわんねぇよ。だから、細けーことは気にせず、あの嬢ちゃんの救助だけ考えとけや」	"Ghahaha, this is the same kinda thing. Don't go sweatin' the small stuff. Just focus on savin' the girl."
+246	景次	「はい。ありがとうございます」	"Yes. Thank you very much."
+247	志乃パパ	「なにお利口な態度してんだよ。いっちょ前に大人のつもりか」	"Actin' all smart, huh? Ya reckon yer all grown up now?"
+248	景次	「……大人なら、ちゃんと守れてたと思うよ」	"...If I really was a responsible adult, I would have been able to protect her."
+249	志乃	「景くん……」	"Kei..."
+250	志乃パパ	「がははは、それは違ーぞけー坊」	"Ghahaha, you've got it all wrong, K-boy."
+251	景次	「？」	"...?"
+252	志乃パパ	「何でもかんでも先回りできるわけじゃネェ。なにかが起きるのは仕方ねぇ」	"Even us grown-ups aren't prepared for everything. We can't keep these things from happenin'."
+253	志乃パパ	「それでも、結果的にゃぁ、なんとしてでも大事な人を守るのが大人ってもんだ」	"But we still do our best to protect the people dear to us. That's what it means to be an adult."
+254	志乃パパ	「意地張って、自分だけでなんとかしようとして盛大にスッ転んで、結局周りに迷惑をかけるのがガキなんだよ」	"Kids tend to get stubborn, try 'n solve everything alone - but then they stumble, and end up causin' trouble for everyone else."
+255	景次	「…………そうだね。じいちゃんにも似たようなこと言われた」	"...You're right. Gramps told me something similar."
+256	志乃パパ	「とはいえ、男なんだから意地を張らなきゃなんねぇときもある。けー坊、そん時ぁ踏ん張れや」	"As a man, though, sometimes ya just need to stand firm. At times like those, K-boy, ya need to give it yer all."
+257	景次	「うん、わかってる」	"Yeah, I know."
+258	志乃	「今日のおとーさん、%D$vl1;なんだかとってもおとーさんって感じがする。%D$vl2;えへへ……%D$vl3;かっこいいよ」	"Wow, Dad, you're actually being pretty... paternal, today. Ehehe... It's kind of cool."
+259	志乃パパ	「はん、茶化すんじゃネェよォ」	"Hmph, don't mock me."
+260	魚政	「良かったじゃねぇか、娘にイイカッコできてよぉ」	"Ain't ya glad, gettin' to show off like that in front of yer daughter?"
+261	志乃パパ	「うるせぇ、ほら、オレらも準備に行くぞ！」	"Shaddup. Come on, let's go and get ready!"
+262		微笑む娘に、おじさんが居心地悪そうに頭をかいて、離れていく。	Shino smiles, and Pops awkwardly scratches his head before leaving the scene.
+263	志乃	「あはは、照れてたね」	"Ahaha, he was blushing."
+264	景次	「そりゃそーでしょ」	"Well, duh."
+265	リリ	「おーい、志乃、ちょっといいか？%D$vl1;　[プラズマガン,2]光線銃取りに行くから、%D$vl2;銭湯の鍵貸してくれー」	"Hey, Shino, d'you have a moment? I'm gonna go 'n get the plasma guns, so I need to borrow the key to the bathhouse."
+266	志乃	「あ、うん、%D$vl1;ちょっと待ってね。今、出すから――」	"Ah, OK. Just a moment. I'll get it right now-"
+267	志乃	「って、%D$vl1;えええ？%D$vl2;　ちょっ、%D$vl3;ウチにまであるの？！」	"Wait, whaaaat? Hey, did you hide guns at our house as well!?"
+268	乾湯主人	「あー、いたいた、景次くん。お、海賊のネーちゃんもいるのか、ちょうど良かったちょっと困ってんだ」	"Oh, there ya are, Keiji. And the pirate girl, too. Great timin'. I'm in a bit of a bind."
+269	景次	「どーしたんですか？」	"What's wrong?"
+270	乾湯主人	「いいからいいから、こっちだこっち」	"Just come over 'ere for a sec."
+271		乾のおじさんの先導で向かったところには、ちょうど人だかりができていた。	Mr. Inui leads us towards a group of people.
+272		少し離れて何かを囲んでいるみたいで、ザワザワとしている。	They're huddled around something, some distance from the rest of the crowd, and muttering to themselves.
+273	景次	「どうしたんですか？」	"What's going on here?"
+274	乾湯主人	「なんか、迷い込んできたらしくてなー。ちょっと見て欲しくてよぉ」	"Looks like this thing just wandered in... Could ya have a look?"
+275	景次	「……？　あの、すみません、通してくださいー」	"...? Um, excuse me. Could you let me through please?"
+276		疑問に思いつつ、人ごみをかき分け近づくと――。	Wondering what on earth it could be now, I make my way into the center of the group.
+277	景次	「え――」	"Huh...?"
+278	子分予備	「対象……認証、不一致、不一致、不一致……」	"CONFIRMING TARGET... NO MATCH, NO MATCH, NO MATCH..."
+279		人だかりの中心で困ったように右往左往していたのは、良く見た姿で。	A very familiar silhouette is barreling to and fro in the middle of the crowd, looking rather lost.
+280	リリ	「子分じゃネーか！%D$vl1;　なんだおまえ、%D$vl2;逃げてきたのかっ？」	"It's one of my underlings! Hey, lil' guy, did ya manage to escape?"
+281	子分予備	「対象――声紋認証、一致。作戦、第２フェーズニ移行」	"ANALYZING VOICEPRINT... MATCH, TARGET CONFIRMED. PROCEEDING WITH PHASE TWO."
+282	子分予備	「リリ・ルカルサ・シャモーニヲ、無力化シ、捕獲シマス！」	"NEUTRALIZE AND SEIZE LILY LUCALUSA SHAMONY!"
+283	リリ	「おい、%D$vl1;まさかアンタ……%D$vl2;アタシを捕まえに来たってのか？！」	"Hey, you... Did ya come here to catch me, or something!?"
+284		戸惑うリリに、子分ロボはおもむろに背中のプラズマガンを手にし――。	Lily is taken aback when the underling calmly removes a plasma gun from its back and points it at her...
+285	リリ	「え――」	"Huh!?"
+286	景次	「リリッ！！」	"Lily!!"
+287		気付いたときには身体が動いていた。	I dive for her, before I have time to think.
+288	リリ	「ふみ゛ぁ――ッ？！」	"Meoooow!?"
+289		間一髪でリリを押し倒し、なんとか光線銃の直撃を免れた。――が。	I push Lily to the ground, allowing us a narrow escape from the blast. But...
+290	乾湯主人	「おいおいおいおい、なんだァ今のァっ！　ソバ辰んトコの[タヌキ,2]信楽焼が粉々じゃネェか！」	"Hey, hey, hey, what the heck was that! Ya shot Sobatatsu's tanuki statue to smithereens!"
+291		小さな子供の背ぐらいある陶器の置物が、粉々に砕け散っていた。	An earthenware figure about the size of a small child lies in pieces on the ground.
+292	景次	「マジかよ……おまえ、あんなの喰らって一瞬気絶するだけで済んでたのか？」	"Are you kidding me...? You took a clean hit from that thing earlier, and you were only knocked out for a moment."
+293	リリ	「いつつ……%D$vl1;あぁ？%D$vl2;　ちゃんと対策してあるに決まってるだろ。%D$vl3;つっても、%D$vl4;あんときのはリミッター外されてたから、%D$vl5;気絶しちまったが……」	"Ow ow ow... Huh? I'm always prepared for eventualities like this, you know. It got me good that time, 'cause the limiter happened to be turned off, but otherwise..."
+294	リリ	「つーか、あの[やろう,1]子分、やっぱ洗脳されてんのかよ……」	"Anyway, it seems like the lil' bastard has been hacked, after all."
+295	子分予備	「第一射命中セズ。続イテ第二射ヘト移行――リチャージ中」	"FIRST SHOT MISSED. PREPARING FOR SECOND SHOT - CHARGING."
+296	リリ	「やっべ、%D$vl1;ケージ！%D$vl2;　次が来る！%D$vl3;　早くどけっ！」	"Crap, Keiji! He's about to go again! Get out of the way!"
+297	景次	「――ああっ」	"...Yeah!"
+298		と、立ち上がろうと手をついて踏ん張り――。	I push my hands to the ground, in an attempt to stand up.
+299	景次	「――ッ！」	"...!"
+300		腕に痛みが走る。	Pain shoots through my arm.
+301	リリ	「ケージ？%D$vl1;　おまえ、%D$vl2;まさか――？！」	"Keiji? Did you just-!?"
+302	子分予備	「３，２，１――」	"THREE, TWO, ONE..."
+303		銃口がゆっくりとこちらに向く。	The gun barrel slowly turns towards me.
+304	景次	（――くそっ、こうなったらリリだけでも――ッ！）	(...Dammit! I need to save Lily, at least!)
+305	リリ	「おい、ケージ、%D$vl1;離れろってっ！」	"Hey, Keiji! I told ya to get outta the way!"
+306	茱萸子	「てりゃああああああッ！！！」	"Hyaaaaaaaah!!!"
+307	子分予備	「ハッシァ――%D$vl1;ガガッ！！」	"FIRE-! GAH! GAH!"
+308	景次	「茱萸子？！」	"Kumiko!?"
+309		目の前に躍り出た茱萸子のドロップキックが、子分ロボに突き刺さった。	Kumiko makes a typically dramatic entry, landing a dropkick on the underling right in front of me.
+310		茱萸子はそのまま、地面に落ち――。	Before falling to the ground.
+311	茱萸子	「みんな、あとよろしくっ！！」	"I'll leave the rest to you guys!"
+312		茱萸子の呼びかけに、町内会のおっちゃんたちが一斉に群がった。	When Kumiko gives the word, all the old guys from the town council gang up on the underling at once.
+313	八百屋	「おうよっ！！　魚政、縄だ！　押さえておくからふん縛っちまえ！！」	"We got this!! Uomasa, get some rope! I'll hold it down so ya can tie it up!!"
+314	魚政	「おうよ！　よくもソバ辰をやりやがったなぁ！」	"Got it! And you - how dare ya blow up Sobatatsu!"
+315	子分予備	「ゴガ――ハナセ――ッ」	"HNNNGH-! LET GO!"
+316	肉花	「いやいや、やられたのはソバ辰じゃなくて、ソバ辰の置物だからな！」	"No, wait - it destroyed Sobatatsu's lil' statue, not Sobatatsu hisself!"
+317	魚政	「細けーこと言ってないで、ちゃんと押さえてろっ！！」	"Stop nitpickin' and hold it down!!"
+318	子分予備	「ヤメ――行動不能、不能――！」	"STOP! ERROR! CANNOT MOVE!"
+319	景次	「……はぁ、助かった」	"...Phew, we're saved."
+320		目の前で子分ロボが縛り上げられ、無力化されるのを見てどっと脱力する。	I'm suddenly overcome with fatigue as I watch the underling being tied up and neutralized.
+321	リリ	「……おい、%D$vl1;ケージ」	"...Hey, Keiji."
+322	景次	「あ、悪いリリ、今すぐどくから――」	"Ah, sorry, Lily. I'll get off you now-"
+323		と、覆い被さっていたのを離れようとして――。	I'd fallen on top of her, but when I try to get up...
+324	リリ	「なに考えてんだっ！」	"What were you thinkin'!?"
+325	景次	「――？！」	"...!?"
+326		襟首を掴まれ、引き戻される。	Lily grabs my shirt collar, and pulls me back down.
+327		リリは、俺の腕の傷をチラリと確認して――。	She checks out the injury to my arm.
+328	リリ	「バカかっ！%D$vl1;　なんでアタシを庇った？！%D$vl2;　たまたまこの程度の傷で済んだけど、%D$vl3;一歩間違えば、%D$vl4;腕がもげてたかもしれねーんだぞ！」	"You idiot! Why're ya tryin' to protect me!? You're lucky you got away with a little scrape - if you'd taken one wrong step, your entire arm could've been blown off, ya know!"
+329	景次	「そういわれても、リリだって危なかったわけだし……」	"But you were in danger too, Lily..."
+330	リリ	「言っただろ！%D$vl1;　アタシは宇宙海賊だっ、%D$vl2;ちゃんとプラズマガンの対策はしてんだよっ！%D$vl3;　でも、%D$vl4;アンタはただの地球人だろーが！」	"What'd I just say? I'm a space pirate! I can deal with the odd blast from a plasma gun! You're just a regular Earthling!"
+331	リリ	「アンタが、%D$vl1;ここで危険を冒して、%D$vl2;もしもの事があったら%D$vl3;どーすんだっ！」	"You're always runnin' headlong into danger - what if somethin' had gone wrong!?"
+332	景次	「……だからって、あの状況で見て見ぬフリはできない」	"...But I couldn't exactly ignore the situation."
+333	リリ	「なんだとてめぇっ」	"Are ya tryin' to pick a fight!?"
+334	茱萸子	「はいはい、%D$vl1;その辺にしときなさいって」	"There, there. Let's put this to one side for now, OK?"
+335		茱萸子が割って入り、リリの腕を離させる。	Kumiko interrupts us, and makes Lily let go of my arm.
+336	茱萸子	「心配なのはわかるけど、%D$vl1;そー怒鳴らないで」	"I understand that you're both worried, but there's no need to go yelling at each other."
+337	リリ	「心配なんかしてねぇ！%D$vl1;　アタシは怒ってんだ！%D$vl2;　アンタはこの作戦のリーダーだろ？%D$vl3;　自分の立場もちったぁ%D$vl4;考えろよっ！」	"I'm not worried - I'm angry! Aren't ya supposed to be in charge of this whole operation? Remember where you stand!"
+338	景次	「あー……まあ、そうだけどさ」	"Ah... Yeah, I guess you're right."
+339	茱萸子	「とっさに動いちゃったもんはしょーがないでしょ」	"He must've acted on impulse - I doubt he could help it."
+340	リリ	「そ、%D$vl1;それでも、%D$vl2;責任ってもんがあるだろーがよっ」	"B-but still, ya gotta take some responsibility, Keiji."
+341	景次	「ああ、リリに怪我させちゃったら、それこそ責任問題だろ」	"Exactly. It'd be seriously negligent of me to allow anybody to hurt you."
+342	リリ	「な、%D$vl1;なんのだよっ！」	"Negligent? How!?"
+343	景次	「うーん……まあ、俺の目覚めは悪くなる」	"Hmm... Well, I wouldn't be able to sleep easy, at least."
+344	リリ	「知るか%D$vl1;そんなもんっ！！」	"Ya think I care about that!!?"
+345	茱萸子	「はいはい。%D$vl1;リリ、%D$vl2;落ち着きなって。%D$vl3;幸いかすり傷で済んだみたいだし、%D$vl4;感謝こそすれ、%D$vl5;責めなくていいじゃない」	"There, there. Lily, calm down. He was lucky enough to get away with just a scratch, y'know. Why don't you say thank you, instead of criticizing him?"
+346	リリ	「……ったく、%D$vl1;緊張感のねえヤツだな」	"...Sheesh. You have no idea what a tight spot we're in, do you?"
+347	茱萸子	「…………で？」	"...Well?"
+348	リリ	「あ？」	"Huh?"
+349	茱萸子	「言うこと、あるでしょ？」	"Haven't you got something to say?"
+350	リリ	「…………チッ、%D$vl1;わーってるよ」	"...Tch. I know, I know."
+351		リリは、俺と茱萸子に向き直り――でも、視線は逸らして――。	Lily turns to face Kumiko and me, but then averts her gaze.
+352	リリ	「……ありがとう」	"...Thank you."
+353	茱萸子	「んふ、%D$vl1;なんのなんの。%D$vl2;“助け合い”が今月の斑馬町商店会のモットーですから」	"Hm-mm, don't worry about it. Gotta 'help each other out' - that's the motto of the town's Chamber of Commerce this month."
+354	景次	「おう、そうだな、そういうことでひとつ」	"Yeah, that's right - it is."
+355	リリ	「ったく、%D$vl1;どーしようもないお人好し共だな……」	"Sheesh, what are ya, some kinda charity...?"
+356	茱萸子	「んーなの、宇宙人拾って、%D$vl1;故郷に帰そうとしてあげてんだから、%D$vl2;今更でしょ」	"Hey, we're just trying to help our alien friend get home. We're all invested in that now."
+357	リリ	「……はっ、%D$vl1;違ーねぇ」	"...Heh. You're not wrong there."
+358	魚政	「んで、このとっ捕まえたヤツ、どうすりゃいいんだ？」	"So, what should we do with this lil' guy?"
+359	景次	「んー、そうだなぁ……」	"Hmm, let's see..."
+360	ユニィ	「…………ふーむ」	"...Hmmm."
+361		一旦、分解調査した子分ロボ。それを再び組み立て直しながら、ユニィさんが唸った。	Yunie, who's now reassembling the underling she'd inspected, lets out a troubled groan.
+362	景次	「どうです？　洗脳の原因特定は難しそうですか？」	"How's it looking? Are you having trouble figuring out how they've been hacked?"
+363	ユニィ	「ええ、これは……%D$vl1;なかなかに難儀なものですね。%D$vl2;プログラム的なものであれば、%D$vl3;ハード面から攻められるのですが……%D$vl4;乱暴に言えば、%D$vl5;フルフォーマットをかければ済む話ですし」	"Yes. This is rather difficult work. If she did it using some kind of software program, we could resolve it by altering the robots' hardware... In other words, by reformatting them."
+364	景次	「感染プログラムが原因じゃないんですか？」	"So it's not some kind of computer virus?"
+365	ユニィ	「ええ、%D$vl1;どちらかといえば、%D$vl2;アルネがヴォークスを動かす機構に似ていますね。%D$vl3;神経に命令を伝えているのではなくて、%D$vl4;外部から動かしているのです」	"No. If I had to draw a comparison, it's similar to how R-ne uses her powers to operate a VORKS. She doesn't issue commands to the CPU - she physically moves the machine from the outside."
+366	景次	「……どう違うんですか？」	"...How are those things different?"
+367	ユニィ	「そうですね、たとえば――」	"Let's see... Allow me to demonstrate..."
+368		そう言って、ユニさんは俺の手をとって、自分の胸に。	Saying that, Yunie grabs my hand and places it on her boob.
+369	景次	「――って、あああああの、ちょっと？！」	"...Wait, whaaaaaat!? Hey!"
+370	ユニィ	「ここで景次様の脳に『揉め』と命令を飛ばして、揉ませるのが感染プログラムだとします」	"Now, if I were to send a signal to your brain, ordering you to squeeze, that would be akin to a computer virus."
+371		そこで、次に、俺の手に自分の手を重ねて――。	Next, she lays her hand on top of mine.
+372	ユニィ	「こうして、私が景次様の手を動かして、揉ませる。これが、今この子たちを操っている方法です」	"If I do this, though, I can physically move your hand and make you squeeze my breast. That's how these guys are currently being controlled."
+373	景次	「あの……今のって、口で十分説明出来ますよね？」	"Um... A verbal explanation would've been enough, don't you think?"
+374	ユニィ	「景次様……そんな、%D$vl1;手じゃなくて口でのプレイをご希望だったとは……%D$vl2;ですが、%D$vl3;積極的なのは、%D$vl4;嫌いではありません」	"Oh, Master Keiji... You prefer it when girls use their mouths, rather than their hands? That's somewhat unexpected. Though I certainly don't have a problem with that degree of assertiveness."
+375	景次	「頬を赤らめているところ申しわけありませんが、話を戻していいですか」	"Sorry to interrupt you while you're swooning all over me, but can we get back on topic?"
+376	ユニィ	「はい、では後ほどゆっくりと」	"All right, I'll leave my 'swooning' for later, then."
+377		この顔、冗談じゃない感じがオソロシイ。	The fact that she might not be joking is actually a little scary.
+378	景次	「解除は難しそうですか？」	"Will it be difficult to regain control of them?"
+379	ユニィ	「なんとか試みてみますが、%D$vl1;現状では道具も施設も足りませんね」	"I can try, but I don't have access to the necessary tools and facilities right now."
+380	電気屋	「大崎の坊ちゃん、頼まれていたパソコンと、工具持ってきたよ」	"Hey, kiddo, I went and got ya that computer, and the tools ya asked for."
+381	景次	「ああ、どうも、ありがとうございます。ユニさん、こちら電気屋の[ろくかわ,1]六川さん」	"Oh, thank you very much. Yunie, this is Mr. Rokukawa. He runs the appliance store here in town."
+382	電気屋	「いつもどおり電六でいーよ。坊ちゃん」	"I'm always tellin' ya, just call me Denroku, kid."
+383	ユニィ	「いつもウチの旦那様が%D$vl1;おせわになっております」	"Thank you very much for assisting my dear husband."
+384	景次	「だから、真顔でそういうのはやめてくださいって……」	"Hey, don't say stuff like that so straight-faced..."
+385	電気屋	「ははは、愉快な宇宙人さんだ。しかし、坊ちゃんは志乃ちゃん一筋だと思ってたが……隅に置けないね」	"Hahaha, what a funny alien you are. But kid, I thought ya were all about Shino... There's more to ya than meets the eye, huh?"
+386	景次	「勘弁してくださいよ……。電六さん、ちょっと見てもらえますか？」	"Please, give me a break... Mr. Denroku, could you have a look at this?"
+387	電気屋	「あいあい、お嬢さん、ちょっと代わってくれるかな？」	"Sure, no prob! Girlie, lemme see that for a sec, OK?"
+388	ユニィ	「……%D$vl1;わかりました」	"...Understood."
+389		何か言いたげな顔だが、ユニさんが子分ロボの手前の作業スペースを譲った。	Yunie moves away from the underling, though she looks like she wants to say something.
+390		作業を始める電六さんを横目に、ユニさんが耳打ちするように迫ってくる。	Mr. Denroku starts work on the little robot. Yunie, casting him a sidelong glance, leans over to whisper something in my ear.
+391	ユニィ	「景次様……%D$vl1;言いたくはありませんが、%D$vl2;この[ほし,1]惑星の電気技師が診ても理解できないかと。%D$vl3;あと、%D$vl4;ニャンコティアは一夫多妻でも構いませんので」	"Master Keiji... I'm sorry to have to point this out, but I don't think an Earthling electrician is going to be capable of solving our problem. And by the way, on Nyancotia, we have no objections to polygamy."
+392		どちらかというと、後半の方の主張がメインに聞こえますね。	It seemed like she put a lot more emphasis on the second sentence than the first.
+393	景次	「まあ、ものは試しですよ。ああ見えて、結構詳しい人ですから」	"Well, it can't hurt to let him try. He's a lot more knowledgeable than he may look."
+394	ユニィ	「そうですか……」	"Is that so...?"
+395		まだ納得してない様子だな。仕方ないか。	She doesn't seem quite convinced yet. Oh well.
+396		その後、電六さんは軽い質問をしながら作業を進め、数分が経過した……。	Mr. Denroku carries on with his work, occasionally asking us questions. And a few minutes later...
+397	景次	「どーですか？%D$vl1;　なにかわかりました？」	"What do you think? Did you figure anything out?"
+398	電気屋	「いやぁ、さすが宇宙のテクノロジー、サッパリだね」	"Nah... This space technology is really somethin' else. I'm stumped."
+399	ユニィ	「……%D$vl1;やはりそうですか」	"Well, that's to be expected."
+400	電気屋	「でも、だいたい悪さしてるところの目星は付けられたよ」	"All the same, I've got some idea of where the problem lies."
+401	ユニィ	「え――？%D$vl1;　どういうことですか？%D$vl2;　検査キットも無しにどうやって」	"What!? What is it? And how did you work that out without a proper diagnostic kit?"
+402	電気屋	「サッパリだが、完璧な仕事なのはわかるよ。装置が緻密に計算されて配置されているからね」	"No clue, but I can tell that they did a perfect job of it. Whatever device they're usin', it's been placed in a carefully calculated spot."
+403	電気屋	「だからこそ、撫でてみれば、違和感のある場所がわかるんだよ」	"But that's exactly why somethin' feels off when I run my fingers over the surface."
+404	ユニィ	「撫でる――？%D$vl1;　素手で、%D$vl2;ですか？」	"Your fingers...? You mean, you noticed it using your bare hands?"
+405	電気屋	「ああ、この部分だけ、妙に出っ張ってて違和感がある。ここ、なにかついてないかい？」	"Yeah, this bit's protrudin' a little - feels kinda strange. Is this connected to anythin'?"
+406	ユニィ	「――確認します」	"...Allow me to confirm."
+407		ユニさんがモノクルを操作し、指摘された箇所をじっと見つめる。	Yunie adjusts her monocle, and scrutinizes the part of the robot that Mr. Denroku's pointing at.
+408	電気屋	「ん、どうだい？」	"Hm? How 'bout it?"
+409	ユニィ	「そんなまさか……%D$vl1;ありました。%D$vl2;極小のチップが取り付けられています。%D$vl3;こんなものは見たことがありません」	"Unbelievable... There really is something here. In fact, it would seem as though some kind of microchip has been fitted to it. I've never seen anything like this."
+410	景次	「じゃあ、それが原因っぽいですね」	"So, that's what's causing this?"
+411	ユニィ	「ええ、%D$vl1;地球の素材で作られているみたいですし、%D$vl2;その可能性は大きいです。%D$vl3;しかし、%D$vl4;なぜ……%D$vl5;触れただけで分かるんですか？」	"Yes. It appears to have been constructed of materials found here on Earth, so there's a high possibility that this is the cause of our troubles. How, though...? How could he tell just by touching it?"
+412	電気屋	「人の感覚ってのは繊細でね、機械じゃ見落とすようなものも、指先で違和感を覚えたりするんだよ。それこそミクロン単位でね」	"People's senses are very delicate, ya see. We can pick up on microscopic differences with just our fingertips - feel things that no machine is goin' to notice."
+413	ユニィ	「感覚、ですか……%D$vl1;そんなアナログな……」	"Your 'senses,' huh... So you're working entirely in analog."
+414	景次	「まあ、電六さんは若い頃町工場で働いてたからね、匠の技ってヤツだよ」	"Well, Mr. Denroku used to work in one of the local factories when he was younger, so he has the skills of a true craftsman."
+415	電気屋	「よしてよ。もう、今はしがないお色気サイトを回るのが趣味のケチな電気屋さ」	"Cut it out, will ya. These day's I'm just an ol' miser - spend most o' the day surfin' sexy websites."
+416	ユニィ	「ありがとうございます。%D$vl1;お陰で原因は特定できましたが――」	"Thank you very much for helping us to identify the cause of the problem. Now, all that remains is-"
+417	景次	「解除の仕方がわからない、という感じですか？」	"Working out how to remove it. Right?"
+418	ユニィ	「そうですね。幸い、%D$vl1;このチップからはあのチカラが%D$vl2;使用されたときの反応が%D$vl3;感知されています。%D$vl4;ごく微量なので、%D$vl5;見落としていたようです」	"Indeed. Fortunately, I do detect a response from the microchip - it's from back when Ms. Kanade released that power of hers. It's miniscule though, so I must have overlooked it before."
+419	景次	「ということは、そのチップが洗脳信号の受信機ということですか？」	"So this chip is some kind of receiver allowing her to hack the robots remotely?"
+420	ユニィ	「ええ、そのようです。%D$vl1;ですから、%D$vl2;これを取り外せばいいのでしょうが――」	"Yes, that would seem to be the case. All we need to do is take it out. However..."
+421	電気屋	「コアな部分に噛んじゃってるから、取り外しが難しいとか？」	"It's embedded in the core, ain't it. Won't it be hard to remove?"
+422	ユニィ	「ええ。%D$vl1;少しでも手元が狂えば、%D$vl2;致命的な部分を損傷してしまいます。%D$vl3;脳手術を行うような繊細な技術が必要です」	"Correct. One slip of the hand, and you might damage a critical component. You might compare the process to brain surgery - it requires the utmost delicacy."
+423	ユニィ	「ですが、現状、それを可能とする器具はありません。%D$vl1;宇宙船に戻ればなんとか出来そうですが……%D$vl2;ここでは難しいですね」	"We don't possess the necessary tools right now, though. If only we could go back to the ship, I'm positive I'd be able to work something out... It'll be difficult out here."
+424	電気屋	「そういうことなら、こっちもさすがにお手上げだね」	"...'Fraid I can't help you any further, either."
+425	景次	「んー、そうか……」	"Hmm... I see..."
+426	志乃	「お疲れさまー。%D$vl1;差し入れ持ってきたよ」	"Good job, everyone. I brought you some snacks."
+427	景次	「あ、どうも」	"Oh, thanks."
+428	ユニィ	「これは“第２婦人の志乃様”、%D$vl1;ありがとうございます」	"Hello there, Lady Shino - or wife number two, should I say. Thank you very much."
+429	志乃	「ユニちゃん、%D$vl1;まだそれ言ってるんだ……%D$vl2;あ、%D$vl3;うまくいったんだね」	"Are you still going on about that, Yunie...? Oh, have you fixed it?"
+430	景次	「え？　まだまだですけど……そう見えます？」	"Huh? No, not yet... Does it look like we're already done?"
+431	志乃	「そうなの？%D$vl1;　だってほら、%D$vl2;子分ちゃん電源入ってるみたいだし……」	"You're not? But it seems like the power's back on..."
+432	景次	「え――」	"Huh-?"
+433	子分予備	「[エマージェンシー,3]緊急事態、緊急事態、[コア]核ニ危険ヲ感知。自己防衛システムヲ展開、危険ヲ排除シマス」	"EMERGENCY, EMERGENCY. POTENTIAL THREAT TO CORE DETECTED. ENGAGING SELF-DEFENSE SYSTEM. ELIMINATE THREAT."
+434	ユニィ	「まずいですっ！　強制起動しました！」	"This is bad! It's going to force restart!"
+435		チップを触ったから、予備バッテリーで起動したのか！？	Did touching the chip activate the spare battery or something!?
+436	子分予備	「排除！」	"EXTERMINATE!"
+437	景次	「ま、待てっ！！」	"W-wait!!"
+438		暴れ出そうとした子分を、慌てて押さえ込む。	I try to pin the underling to the floor, before it can cause any damage.
+439	子分予備	「離セ！　離セ！」	"LET ME GO! LET ME GO!"
+440	景次	「いてっ、ちょ、やめろ、叩くな！　電六さん、押さえるの手伝って！」	"Ow! Hey, stop hitting me! Mr. Denroku, could you give me a hand!?"
+441	電気屋	「待って、巽の旦那じゃないんだから、俺、そういうの無理だって！」	"Wait a sec, I'm not like ol' Tatsumi. No way'd I be able to hold that thing down!"
+442	志乃	「わ――%D$vl1;わたしが手伝う！%D$vl2;　子分ちゃんも、%D$vl3;暴れちゃダメっ！！」	"I... I'll help! Stop fighting, little underling!!"
+443	子分予備	「ピガッー」	"PI-KKAAA!"
+444	志乃	「……あれ？%D$vl1;　今、変な音したよね？」	"...Huh? What was that weird noise?"
+445	景次	「ええ……あと、急に大人しくなりましたね」	"Right? But look - it's stopped flailing about."
+446	ユニィ	「というか、%D$vl1;煙が出てますね」	"In fact, it's started emitting smoke."
+447	志乃	「ふわあああ、%D$vl1;も、%D$vl2;もしかして壊しちゃった？」	"Fwaaaaaah! D-did I break it?"
+448	ユニィ	「試しにそーっと離してみてください」	"Let's do a little experiment. Can you please let go of it, very slowly?"
+449	志乃	「えと……うん、%D$vl1;離すよー？」	"Um... I'll try, OK?"
+450	志乃	「――――」	"..."
+451	ユニィ	「…………」	"..."
+452	子分予備	「ガガ、%D$vl1;ピ――」	"GAH GAH, BEEEEEEP."
+453	志乃	「ご、ごめんなさいっ！%D$vl1;　わたし、機械に触ると、%D$vl2;なんでか壊しちゃうみたいでっ！」	"I-I'm sorry! For some reason, every gadget seems to break as soon as I touch it!"
+454	子分予備	「志乃たん、ドウシテ悲シソウ？　マタ、ドケチ親分ニ、イイガカリ付ケラレタ？」	"SHINOTAN, WHY SO SAD? DID OUR CHEAPSKATE BOSS FALSELY ACCUSE YOU OF SOMETHING AGAIN?"
+455	志乃	「え……こ、%D$vl1;子分ちゃん？%D$vl2;　正気に戻ったの？」	"Huh...? Have you turned back to normal, little guy?"
+456	子分予備	「正気……？%D$vl1;　常識ト思イヤリニ続イテ、%D$vl2;リリ様ニ足リナイ要素ノコト？」	"NORMAL? YOU MEAN, IN POSSESSION OF COMMON SENSE, AND SYMPATHY, AND EVERYTHING THAT LADY LILY LACKS?"
+457	ユニィ	「ええ、%D$vl1;正常運転に戻ったみたいですね」	"Yes, it would seem like it's functioning normally again."
+458		今ので判断するのか……。	That one line was enough to come to that conclusion...?
+459	景次	「でも、どうして……？　志乃さん、スイッチかなにか触りました？」	"Why, though...? Shino, did you touch any buttons on this thing?"
+460	志乃	「わ、%D$vl1;わかんない、%D$vl2;無我夢中だったから、%D$vl3;止めなきゃって抱きついただけで……」	"I-I don't know. I just grabbed it as fast as I could, because I was desperate to stop it..."
+461	ユニィ	「――！%D$vl1;　まさかそういう……」	"...! Could it be...?"
+462	景次	「ユニさん、なにか気付きました？」	"Yunie, have you noticed something?"
+463	ユニィ	「ええ。%D$vl1;志乃様、%D$vl2;少々よろしいでしょうか――」	"Yes. Miss Shino, if you would bear with me for a moment..."
+464	志乃	「ふえ？」	"Huh?"
+465	リリ	「んで、%D$vl1;調べた結果、%D$vl2;シノには子分の洗脳を解くチカラがあったってワケか」	"Well, the data bears it out: Shino has the power to undo this mass hack of the underlings."
+466	志乃	「うん、そうみたい……」	"Yeah... That's what it looks like..."
+467	子分予備	「志乃たん、助ケテクレテ、%D$vl1;アリガトウゴザイマス。スゴイ感謝」	"SHINOTAN, THANK YOU FOR SAVING ME. YOU HAVE MY ETERNAL GRATITUDE."
+468		数時間後、俺たちはみんなを集め、報告を行っていた。	A few hours later, we gather everybody together and report what happened.
+469		あの後、いくつか実験をして導き出された結論を共有しようというわけだ。	We conducted a few more experiments before sharing the results with everyone else.
+470	茱萸子	「子分ロボって特殊なチップで操られてたんだよね？%D$vl1;　じゃあ、志乃さんも、%D$vl2;同じモノを持ってたってわけ？」	"So the underlings were being controlled by some kind of special chip? Does that mean that Shino's got weird powers too?"
+471	ユニィ	「さすが勘だけでこの世を渡り歩いてきたグミ子……%D$vl1;妙に鋭いですね」	"It's obvious that you're used to getting by on your instincts alone, Gumiko... You're strangely perceptive."
+472	茱萸子	「ユニィは褒めるなら素直に褒めることを%D$vl1;覚えた方がいいと思うよ」	"Yunie, you really need to learn how to compliment people properly, if that's what you were going for."
+473	リリ	「なあ、%D$vl1;本当にあのインチキパワーと同じなのか？%D$vl2;　ああいう能力は宇宙じゃ珍しくねーけど、%D$vl3;この[ほし,1]惑星じゃあの白衣女以外に見たことねーぞ」	"So she really has some sort of power? Something like the other one's bogus trickery? You come across weird powers like that in space, from time to time, but I've never seen anyone with 'em on this planet, other than that woman in the lab coat."
+474	ユニィ	「広義では同じと言えるでしょうが、%D$vl1;もっと具体的に言えば“体質”でしょうね」	"It is the same sort of thing, in the broadest sense, but it's more of a 'condition' than a 'power,' I'd say."
+475	リリ	「おいおい、%D$vl1;子分どもの洗脳を解く体質って……%D$vl2;いくらなんでも都合よすぎだろ」	"Hey, come on, she has a 'condition' that just undoes the underlings' hacking...? Isn't that a little too convenient?"
+476	茱萸子	「あ、%D$vl1;そういえば、%D$vl2;志乃さんって機械を触ると壊しちゃう人でしたけど……%D$vl3;それがパワーアップしたとか？」	"Ah, that reminds me - you're always breaking machines as soon as you lay hands on them, right, Shino? So this is, like, a powered-up version of that?"
+477	ユニィ	「つくづく勘だけはスルドイですね。%D$vl1;まるで野生動物レベルですね。%D$vl2;人間社会では生きづらいでしょうに……」	"You really are sharp - even if you're only following your nose, like a wild animal. It must be difficult getting by in human society like that..."
+478	茱萸子	「はいはい、あたしが野に帰ったら%D$vl1;あんたにポストカード書くね」	"Sure, sure, I'll send you a postcard once I've returned to the wilderness."
+479	茱萸子	「で、%D$vl1;志乃さんがパワーアップしたってことでいいの？」	"So, are we right to assume that Shino's somehow powered up?"
+480	ユニィ	「正確には“変質”です。%D$vl1;しかもそれは、%D$vl2;１０年以上前に起きています」	"It would be more accurate to say that Shino's simply 'changed.' Moreover, that change happened over ten years ago."
+481	茱萸子	「変質……１０年以上前……」	"She changed... ten years ago...?"
+482	茱萸子	「あっ、%D$vl1;ＣＡＴＳ！」	"Oh! The CATS device!"
+483	ユニィ	「そのとおりです、%D$vl1;志乃様はＣＡＴＳにて治療を受けた。%D$vl2;その副作用として『機械に触れると壊してしまう』%D$vl3;という特殊な体質を得たのです」	"Exactly. Miss Shino was treated using the ship's CATS device. A side effect of that treatment was apparently this condition, causing her to disable any machine merely by touching it."
+484	志乃	「うん、たしかに言われてみれば、%D$vl1;機械が壊れやすくなったのって、%D$vl2;病気が治ってからだった」	"Yeah, now that you mention it, it only started after I recovered from my illness - things breaking as soon as I touched them."
+485	リリ	「あん？　でも、%D$vl1;そんなの聞いたことないぞ。%D$vl2;ＣＡＴＳを使ったヤツの話はいくつか知ってるが『変質』なんてよ……」	"Huh? I've never heard of anything like that. I know plenty of stories about people using CATS, but for it to bring about a change to their physical properties...?"
+486	茱萸子	「変質したなら、%D$vl1;都合良く洗脳しているチップだけが壊れるっていうのも、%D$vl2;おかしいよね」	"And even if that's true, isn't it strange that she only broke the chip, and not the robot itself?"
+487	ユニィ	「その検証のために、いくつか実験を行いました。%D$vl1;景次様、お願いします」	"We've conducted several experiments to verify this. Master Keiji, if you would."
+488	景次	「ああ、それがこれだ」	"Ah, yes, they're right here."
+489		俺は、先の検証実験で使ったいくつかの光線銃を取り出した。	I take out a cache of plasma guns which we used in our experiments earlier.
+490	リリ	「あん？%D$vl1;　ウチの銃じゃねぇか？%D$vl2;　これがどうしたって――」	"Huh? Those are our guns. What's up with them-"
+491	リリ	「――って、%D$vl1;ナンダコレ、%D$vl2;半分はぶっ壊れてんじゃネェか」	"...Wait, what's this? Half of them are broken!"
+492	ユニィ	「それは全て、%D$vl1;志乃様に触れていただいた物です。%D$vl2;ご覧の通り、壊れる物と無事な物に分かれました」	"I had Miss Shino touch all of these. As you can see, some of them are broken, while others are not."
+493	茱萸子	「？%D$vl1;　それって、%D$vl2;何が違うの？」	"...? So what's the difference?"
+494	リリ	「……ああ、%D$vl1;パーツか」	"...Oh, must be the parts."
+495	景次	「そうだ、壊れた物には全て、一部に地球製のパーツを代替品として使って修理しているヤツなんだ」	"That's right. All the broken ones underwent repairs here on Earth, and so contain parts that were made here."
+496	茱萸子	「え、なに、%D$vl1;それじゃあ志乃さんの体質って、%D$vl2;地球製の物を壊すってコト？」	"Huh? What, so Shino's condition only breaks things that were made on Earth?"
+497	ユニィ	「そのとおりです。%D$vl1;ＣＡＴＳはフラクタリウムを使っているために、%D$vl2;その影響で特殊な電気信号を帯びています」	"Precisely. Because the CATS runs on fractalium, anybody treated using it starts emitting a special kind of electronic signal."
+498	ユニィ	「これは、%D$vl1;宇宙技術では一般的なものですが、%D$vl2;この[ほし,1]惑星ではそもそも存在していなかったものです」	"It's often used in space technology, but it doesn't occur naturally on this planet."
+499	志乃	「それで、%D$vl1;装置を使った影響で、%D$vl2;わたしがその特殊な電気を帯電するようになったんだって」	"So my body became charged with this special electronic signal when the device was used on me."
+500	茱萸子	「だから、%D$vl1;志乃さんは触る機械をことごとく壊してたんですね」	"And that's why every single machine you touch breaks down, without fail."
+501	リリ	「で、%D$vl1;純粋な宇宙技術で作られている物は、%D$vl2;触っても平気ってコトか」	"That would also explain why you don't have the same issue with anything made using space technology."
+502	茱萸子	「つまり、%D$vl1;子分ロボの洗脳が、%D$vl2;地球製の特殊チップで行われている以上、%D$vl3;志乃さんが触れるとチップだけ壊れるってコト？」	"So Shino was able to fix the underling 'cause he was hacked using a microchip made on Earth?"
+503	志乃	「……ら、らしいです」	"...I-it would seem so."
+504	茱萸子	「どうしたの志乃さん？%D$vl1;　あんまり嬉しそうじゃないね」	"What's wrong, Shino? You don't look too happy about this."
+505	志乃	「あ、%D$vl1;ううん……%D$vl2;なんでもない」	"Ah, no... It's nothing."
+506		チラリ、と志乃さんがこちらを見たような……なんだ？	I feel like Shino just shot me a brief glance... What's the matter?
+507	リリ	「ともかく、%D$vl1;これで子分の洗脳を解く方法が出来たわけだな」	"Anyway, we have a means of recovering the hacked underlings now."
+508	茱萸子	「そもそも、%D$vl1;子分はどーしてリリを襲ったの？」	"But why did this little guy attack you in the first place, Lily?"
+509	子分予備	「フェリダエノ起動ニハ、リリ様ガ必要。ダカラ、カナデカラ捕縛＆連行ヲ命令サレタ。アトハ、憶エテナイ」	"LADY LILY IS NEEDED TO START THE ENGINE OF THE S.S. FELIDAE. KANADE ORDERED ME TO SEIZE HER AND BRING HER TO THE SHIP. THAT'S ALL I REMEMBER."
+510	志乃	「なるほど……%D$vl1;だからリリちゃんを探してたんだね」	"I see... So that's why you were looking for Lily."
+511	景次	「船を動かせないってことは……まだ、あの場所に泊まってるってことか」	"If she can't start the engine... that means she's still stuck in the same spot."
+512	リリ	「ハン、%D$vl1;他人様の船を乗っ取るからそうなるんだ、%D$vl2;いい気味だぜ」	"Hmph, that's what ya get if ya try hijackin' someone else's ship. Serves 'er right."
+513	景次	「あの人の目的は分かった……。でも、アルネを取り戻すためには、まだまだ問題は山積みだな」	"We know what her goal is now... But there are still a ton of problems to solve before we can get R-ne back."
+514	ユニィ	「いかがなさいますか、景次様」	"What shall we do, Master Keiji?"
+515	景次	「もちろん、アルネは取り戻しますし。リリも奪わせない」	"We're going to get R-ne back, of course. I won't let them take Lily either."
+516	志乃	「さっきも景くんと話したんだけど、%D$vl1;そのために町内会議をしようとおもうの」	"Kei and I were just talking about this - we're thinking of holding a town meeting."
+517	リリ	「はぁ？　町内会議だぁ？」	"Huh? A town meeting?"
+518		その後、夜を徹して『アルネ奪還作戦立案町内会議』が行われた。	After that, we stay up all night for an R-ne themed "Town Council Strategy Meeting."
+519		子分ロボの洗脳を解除する方法は分かった。ならプラズマガンはどのように防ぐのか？　どのように子分達を無力化して志乃さんの元まで運ぶのか？	We know how to undo the hacking of the underlings. But how can we avoid being hit by their plasma guns? How can we neutralize the underlings, and get them to Shino?
+520		他にも、ユニさんが次々と問題点を挙げていくが、町のみんながアイデアを出していく。	Yunie raises a lot of other issues, and everyone in town throws out ideas and suggestions.
+521		ヴォークスでの強行突破や、鉄板でのシールドなど――解決というには乱暴な方法ばっかりだったけど、現状、他に採れる策もない。	We could force our way inside using some VORKS mechs, with steel plates to shield ourselves, for example... Most of the suggestions are rather violent, but right now, that may be the only route open to us.
+522		ある程度、作戦に目処が立ったかというとき――やはり大きな問題がひとつ残った。	By the time we've come up with something resembling a plan, only one big problem remains.
+523	リリ	「話は分かった。%D$vl1;大筋の作戦に異論はねぇ。%D$vl2;でもよ、%D$vl3;いくら対策を練っても、%D$vl4;１番の問題は兵隊の数だ」	"I see. I have no objections to the plan in general, but ya know... No matter how well-crafted our strategy, our lack of troops is a major issue."
+524	ユニィ	「子分達ですが、%D$vl1;宇宙船にある予備も全て起動していれば、%D$vl2;１００はくだりません」	"Supposing she's activated all the underlings still on board the ship, there will be at least a hundred of them."
+525	リリ	「いくら作戦を用意してても、%D$vl1;あの数相手じゃうまくコトを運ぶのは至難の業だろ」	"It's gonna be a tough job seein' this through, no matter how well-prepared we are."
+526	鉄次	「なら、任せろ」	"Just leave it to me."
+527	景次	「……じーちゃん？」	"...Gramps?"
+528	鉄次	「ちょうど来たみたいだな」	"Seems like they're here now."
+529	景次	「？」	"...?"
+530		じーちゃんの視線の先、いくつものトラックがこちらに向かってるのが見える。	I follow Gramps' gaze, and see a few trucks heading our way.
+531		その全ての荷台には鉄の塊――。	Atop the bed of each truck is a big hunk of steel.
+532	リリ	「なんだおい……%D$vl1;アレ全部、%D$vl2;ヴォークスか？」	"What the heck...? Are those all VORKS?"
+533		ヴォークスが、立ち並ぶ。	The VORKS are lined up in a row.
+534	鉄次	「斑馬町は腐ってもヴォークスの町、死ぬほど機体はある。数で劣るなら、技術力でねじ伏せるのみだ」	"The mech industry may have declined, but Hanma Town's still known for its VORKS. We have loads of 'em. And if we're still lacking in numbers, we'll have to make up for that through our own skill and ingenuity."
+535		こうして、多少乱暴ながらも、アルネ奪還作戦は決行されることとなった……。	With that, our somewhat messy plan to retrieve R-ne is put in motion...

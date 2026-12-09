@@ -1,0 +1,437 @@
+0		――作戦決行は、夜明けを待たず行われた。	We immediately jump into action, without waiting for dawn to break.
+1	景次	「……よしよし、まだ動き出す様子はないな」	"...All right, it doesn't look like they've moved."
+2		待機場所の堤防の陰から覗き込んで確認すると、リリが呆れたようにため息をついた。	I peek out from behind the embankment, which we've chosen as a standby location. Lily lets out an exasperated sigh.
+3	リリ	「そりゃそーだろ、%D$vl1;フェリダエはアタシがいなきゃ動かねーんだぞ？」	"Well, duh! The S.S. Felidae can't go anywhere without me, remember?"
+4	景次	「他の船で引っ張ってったりしてるかもしれないだろ」	"Well, they could have towed it away using another ship, or something like that."
+5	ユニィ	「いえ、今は錨をおろしている状態ですので大きく動かすことはできません」	"No, the ship's anchored right now - even if they tried, they wouldn't get very far."
+6	リリ	「で、%D$vl1;その錨を戻せるのも、%D$vl2;船長であるアタシだけってことだ」	"And as the captain, I'm the only one who can raise the anchor."
+7	景次	「そういうことか……」	"I see..."
+8		どーりで作戦会議で問題点を挙げるとき、そこに関しては心配ないと言ってたわけだ。	That explains why she said that we didn't have to worry about them escaping, during the strategy meeting earlier.
+9		リリは光線銃に長距離射撃用のパーツを取り付け、フェリダエに向けてスコープを覗き込んだ。	Lily fits her plasma rifle with some extra parts to enhance its long-range performance, and takes a peek at the S.S. Felidae through the scope.
+10	リリ	「アタシは[ここ,1]堤防から狙撃で援護するから、%D$vl1;突入班はしっかりやってくれよ」	"I'll cover you guys from here - the boarding party'd better keep their act together."
+11	茱萸子	「あいよ、%D$vl1;任せて。%D$vl2;ヴォークスに乗って一暴れするのは得意だから」	"No worries! Leave it to us. Going wild in a VORKS is my specialty."
+12	リリ	「あぁー、アタシも乗り込みてぇ……%D$vl1;直接乗り込むなんて、%D$vl2;海賊行為の花じゃネェか」	"Ugh, I wanna go too... Boarding enemy ships is like the pinnacle of piracy!"
+13	ユニィ	「いけません。%D$vl1;リリ様が捕まったら、%D$vl2;フェリダエが起動して錨が上がるということで――」	"You mustn't. If they capture you, Lady Lily, they'll be able to start the engine and raise the anchor, which would-"
+14	リリ	「へーへー、分かってるよ。%D$vl1;今回、%D$vl2;アタシはあくまでサポートだろ」	"Yeah, yeah, I know. I'm playing the support role this time."
+15	景次	「おう、頼んだぞ」	"All right, we'll be counting on you."
+16	リリ	「ふん」	"Hmph."
+17		不服そうに鼻を鳴らすが、着々と準備を進めていくリリ。	Lily snorts indignantly, but carries on making her preparations.
+18		さすが海賊の船長、こういう荒事になると、頼りがいがある。	I'd expect no less of our pirate captain. She seems genuinely reliable in tough times like these.
+19	志乃	「景くん、%D$vl1;おとーさんたち来たよ」	"Kei, Dad and the others are here."
+20	志乃パパ	「おう、けー坊、オレたちゃァ準備万端、いつでもイケるぜ」	"Hey there, K-boy. We're ready to go whenever you give the word."
+21	景次	「わかりました。じゃあ、時間どおりに始めましょう」	"Understood. All right, then, let's get going on time."
+22	志乃パパ	「おうよ。任せろ。そっちも無茶すんじゃねぇぞ？　独りじゃねぇんだからよ」	"Sure. We've got this. Don't go doin' anything too reckless, OK? Remember - you're not alone."
+23	景次	「……ええ、わかってます」	"Yes, I know."
+24	リリ	「にしても、%D$vl1;なんで夜明けなんだ？」	"But why're we attacking at dawn?"
+25	志乃パパ	「生き物が１番油断してる時間帯だからだろ。戦国時代の重要な合戦でも、明け切らないうちに始めるのが定石だったらしいしな」	"That's 'cause all livin' beings are off-guard at dawn. In the Warring States period, most of the important battles started before dawn had even broken. It's the oldest tactic in the book."
+26	リリ	「なるほどな。%D$vl1;まあ、%D$vl2;相手は機械と変なチカラを使う酔いどれ……%D$vl3;どこまで通用するかだけどな」	"I see. Though our 'enemy' consists of a bunch of robots and a drunkard with weird magic powers... I'm not sure that conventional tactics are gonna work on them."
+27	茱萸子	「景次、%D$vl1;そろそろあたしたちも準備しよう」	"Keiji, we should get ready too."
+28	景次	「ああ、そうだな」	"Yeah, you're right."
+29		頷き合い、それぞれヴォークスに乗り込む。	We give each other a nod, and head over to our respective VORKS.
+30	茱萸子	「あー、%D$vl1;魚政さんとこの娘しっくりくるー。%D$vl2;あたし、%D$vl3;もうすっかりこの操縦席に馴染んじゃってるわー」	"Ah, It feels so good to be back in Mr. Uomasa's old girl. I've gotten totally used to the controls."
+31	魚政	「おい、グミ、あんま無茶すんじゃねぇぞ、明日の仕入れでも使うんだからよ」	"Hey, Gumi, take it easy. I need that thing for tomorrow's stock."
+32	志乃パパ	「なにシケたこと言ってんだテメェは。グミ、ガッツリ暴れてウチの宇宙人娘を取り返してこい」	"Don't be a buzzkill, man. Go wild, Gumi - go get our lil' space girl back, ya got it?"
+33	茱萸子	「あいあい。%D$vl1;任せて。%D$vl2;暴れてやりますよー」	"Aye, aye! Leave it to me. I'll go all out!"
+34	魚政	「あぁ～、ホドホドに頼むぜ～、グミ～」	"Ahhh... Please don't overdo it, Gumi..."
+35	志乃	「全くもう、緊張感無いなぁ……%D$vl1;まあ、%D$vl2;それがいいところでもあるんだけど」	"Geez, how are you not worried right now...? Though to be honest, I do rather like that side of you."
+36		茱萸子達のやりとりに苦笑しながら、志乃さんがこちらへ。	Shino smiles ruefully at Kumiko's exchange with the others, and then comes over to me.
+37		俺はヴォークスに乗り込むために、[ラダー,1]梯子に手をかけつつ――。	I place my hand on the ladder of my VORKS, ready to climb in.
+38	志乃	「景くん、気をつけてね。%D$vl1;アルネちゃんを、%D$vl2;絶対取り戻してきてね」	"Kei, be careful. Make sure you get R-ne back, no matter what."
+39	景次	「ああ、わかってる。志乃さんも気をつけて、洗脳を解くことができるといっても気を抜かないで」	"Yeah, I know. You need to be careful too. Even if we do regain control of the underlings, we can't trust them completely."
+40	志乃	「うん、ありがとう。%D$vl1;頑張るね」	"Yeah, thanks. I'll do my best."
+41		志乃さんはこちらに残って、無力化し、連れてきた子分の洗脳を解くという後方支援だ。	Shino is going to remain here, and support us by undoing the underlings' hacking once we've neutralized them and carried them out here.
+42		地味に危険だから、細心の注意を払って行うよう、徹底している。	It's still a dangerous job, though, so I'm determined to proceed with the utmost caution.
+43		見送る志乃さんに頷き、[キャノピ,1]風防を下げる。	I nod to Shino as she waves us off, and lower the canopy.
+44		こうなれば、直接会話はできない。外との会話は通信のみとなる。	I can't talk to anybody outside directly anymore. The only way to communicate is via the headset.
+45		全体通信のスイッチを入れる。	I switch it to the group call setting.
+46	景次	「乗りました。準備はいいでしょうか」	"I'm set now. Are you all ready?"
+47	茱萸子	≪オッケー。%D$vl1;いつでもいけるよ≫	<<OK. Ready whenever you are.>>
+48		茱萸子の返事を皮切りに、次々と準備済みの返事がくる。	After Kumiko, I receive responses from the others, too. They're all done with their preparations.
+49	景次	「それじゃあ、予定どおり２分後に行動を開始します。宜しくお願いします」	"All right, we'll get moving in two minutes' time, all according to plan. Let's do this."
+50		方々から順に返答が来る。了解と一通り聞いたところで、個人通信に切り替える。	Everybody replies in turn. After making sure they're all ready, I switch my headset to a private channel.
+51	景次	「茱萸子、大丈夫か？」	"Kumiko, are you OK?"
+52	茱萸子	≪なーにが？%D$vl1;　曖昧な質問に困ってはいるけどー？≫	<<Whaddya mean? How exactly am I meant to answer that?>>
+53	景次	「その様子じゃ、大丈夫みたいだな」	"Sounds like you're OK."
+54	景次	「…………」	"..."
+55	茱萸子	≪なにか言いたいなら早くしなよ、%D$vl1;もう出発だよ？≫	<<If you've got something to say, then hurry up! It's time to go, y'know?>>
+56	景次	「茱萸子、巻き込んですまない」	"Kumiko, I'm sorry for dragging you into this."
+57	茱萸子	≪なに言ってんの。%D$vl1;ここまで来てあたしだけ仲間はずれとか、%D$vl2;その方があり得ないし≫	<<What're you talking about? If you hadn't asked for my help, I'd have felt super left out, after everything we've gone through together.>>
+58	茱萸子	≪まあ、%D$vl1;どーしても悪いって思いたいなら、%D$vl2;これからはもうちょい職場の後輩に優しくしてあげてもいいんじゃないですかねー？≫	<<Though if you're really feeling sorry, then you %i1could%id be a little nicer to me at work, y'know?>>
+59	景次	「それはダメだ」	"Nope. No can do."
+60	茱萸子	≪ケチー≫	<<You meanie.>>
+61	景次	「大事な後輩だから、中途半端はしたくない」	<<Well, my dear assistant, I don't want to do things half-assed, do I?>>
+62	茱萸子	≪……そ。%D$vl1;わっかりましたよーだ≫	<<...Oh. OK then.>>
+63	茱萸子	≪さあ、景次先輩、%D$vl1;時間ですよ。%D$vl2;仕事がたんまり残ってるんですから、%D$vl3;ちゃっちゃとあるねん助けて、%D$vl4;平常運転に戻りましょう！≫	<<C'mon, Keiji-senpai, it's time. There's still plenty of work to be done. Let's hurry up and save R-nen, and then it'll be back to business as usual!>>
+64	景次	「ああ――そうだな」	"Yeah, you're right."
+65		深呼吸をひとつ、時計を確認して全体通信に切り替える。	I take a deep breath, check my watch, and switch back to the group call.
+66	景次	「では、これより、アルネ奪還作戦を始めます！　各員、前進ッ！」	"All right! The R-ne Rescue Mission's a go! Everyone, forward!"
+67		ヴォークスで橋を慎重に渡る。	We carefully make our way onto the pier in our VORKS.
+68		全員で渡ると重量的に厳しいので、俺と茱萸子だけで先行している状況だ。	If we all tried to cross it together, the combined weight of our mechs would pose an issue, so Kumiko and I go on ahead.
+69	リリ	≪コッチは異常なし。%D$vl1;見回りの子分が数匹ウロチョロしてるだけだ。%D$vl2;ケージ、%D$vl3;そっちはどーだ？≫	<<Nothin' out of the ordinary here. They've got a couple of underlings patrolling the area, but that's all. Keiji, how are things on your end?>>
+70	景次	「特になんにもなし。見回りがいるってことは、さすがに向こうもコッチが来るのは警戒してるか……」	"Not much going on here, either. If they're patrolling though, that means they're probably expecting us..."
+71	ユニィ	≪こちらは、%D$vl1;桟橋の強度的に送り込めるヴォークスの数には限度があります。%D$vl2;立てこもって迎え撃つのは当然ですね≫	<<Due to their weight, we can only send a limited number of VORKS onto the pier at once. It would make total sense for them to stay holed up in the ship, and then greet us with gunfire.>>
+72	リリ	≪そろそろ、%D$vl1;相手の[プラズマガン,2]光線銃の射程範囲だ。%D$vl2;気をつけろよ≫	<<You're almost in range of their plasma guns, so watch out.>>
+73	景次	「了解――」	"Got it."
+74	茱萸子	≪早速%D$vl1;来たよ！！≫	<<Here it comes!!>>
+75	景次	「よし、リリ、撃ち込め！！」	"All right, Lily! Shoot!!"
+76	リリ	≪了解≫	<<Roger!>>
+77		――後方から、花火が上がるような音が近づいてくる。	From behind, I hear a whistling sound, like a firework being launched.
+78		だが、その緩やかな放物線を描くのは鮮やかな火花を散らす火薬の玉ではない。	But there's no colorful, shimmering burst of gunpowder arcing across the sky.
+79		窓を割り、店内にゴトリと放り込まれた弾は、しばらくして激しく回転を始め、煙を吐きだした。	Rather, the projectile smashes through a window into the cafe, and then starts to spin rapidly, emitting smoke.
+80		それを、入り口手前の物陰で待つ。	We wait in the shadows in front of the entrance.
+81		――まだだ、まだ早い。もっと煙が充満するのを待つんだ。	...Not yet. It's too soon. We need to wait for the room to completely fill with smoke.
+82	子分Ｃ	「煙幕発生。視界明瞭度７２％ダウン」	"SMOKESCREEN DETECTED. VISIBILITY REDUCED BY 72\%."
+83	奏	≪はは、%D$vl1;ロボ相手に煙幕とは。%D$vl2;構わず撃ち続けなさいっ！≫	<<Haha, are they seriously using a smokescreen to fight robots? Ignore it - keep on shooting!>>
+84	子分Ｂ	「了解。総員、侵入者ヲ撃退セヨ！」	"ROGER. ALL HANDS ON DECK. REPEL THE INTRUDERS!"
+85		店内備え付けのスピーカーからあの声が聞こえ、子分達が一斉にこちらに向けて射撃を開始。	As soon as I hear her voice over the speakers in the cafe, all the underlings open fire on us.
+86		――が。	But...
+87	奏	≪なに？　%D$vl1;レーザーが……途中で消えてる？≫	<<What? The lasers are all... disappearing, before they reach their targets!>>
+88	子分Ｂ	「警告！　煙幕ニ、プラズマヲ霧散サセル成分ヲ検知！」	"REPORTING IN! A PLASMA-DISPERSING COMPOUND HAS BEEN DETECTED IN THE SMOKE!"
+89	奏	≪ちょこざいな――%D$vl1;ええい、%D$vl2;窓を開けて換気扇を回しなさい、%D$vl3;今すぐ晴らすのよ！≫	<<Those cheeky brats... Ugh! Open the windows and turn on the ventilation fan. Get rid of this smoke!>>
+90	子分Ｃ	「了解、カナデ様！」	"ROGER, LADY KANADE."
+91		――よし、中は混乱してるみたいだ。	All right, looks like it's chaos in there.
+92	景次	「今だ茱萸子、乗り込むぞっ！！　入り口を破れ！」	"Now, Kumiko! Let's charge!! Break the door open!"
+93	茱萸子	≪待ってましたぁ！！%D$vl1;　おいよっと！！≫	<<Finally! Here we go!!>>
+94	子分Ａ	「玄関ガ破壊サレマシタ！　屋内ニヴォークス２機ガ侵入！」	"THEY'VE BROKEN THROUGH THE DOOR! TWO VORKS MECHS HAVE ENTERED THE ROOM!"
+95	奏	≪相手は旧性能の工作機械がたったの２機よ！%D$vl1;　増援が桟橋を渡りきる前に破壊しなさい！≫	<<It's just two rickety old labor mechs! Get rid of them before their reinforcements cross the bridge!>>
+96	子分達	『「了解！」「了解！」「了解！」』	"ROGER!"
+97	景次	「茱萸子、ここは俺があしらっておくから、次の行動に移れ」	"Kumiko, I'll keep them busy here - you can move on to the next part of the plan."
+98	茱萸子	≪わかってる――！%D$vl1;　――てりゃあ！！≫	<<I know! ...Hyah!!>>
+99		群がってくる子分を振り払いながら、茱萸子のヴォークスを守る。	I shake off the mob of underlings, and shield Kumiko's VORKS.
+100		青の機体は小脇に抱えていた銛の先端を、テラスの床に次々と突き立てていく。	She sticks a harpoon, which her mech had been carrying under its arm, into the floor of the terrace.
+101	奏	≪あの青い機体、%D$vl1;なにをしてるの……？%D$vl2;　杭を殴って打ち付けて――船を壊す気？≫	<<What's that blue one doing...? Driving a stake into the floor...? Are they trying to destroy the ship?>>
+102	茱萸子	≪よし、打ち込み全部終了！！%D$vl1;　おまたせ景次、%D$vl2;このままここを制圧するよ！≫	<<All right, it's in there nice and tight!! Sorry it took so long, Keiji! Let's take back this place now!>>
+103	景次	「ああ！」	"Yeah!"
+104	奏	≪止めなさい！%D$vl1;　自爆しても構わないから、%D$vl2;ヤツらを動けないようにしなさい！≫	<<Stop them! I don't care if you've got to self-destruct or whatever, just make sure they're not moving!>>
+105	子分達	『「了解！」「了解！」「了解！」』	"ROGER!"
+106	景次	「くっそ、ムチャクチャだな――！」	"Dammit, this is crazy-!"
+107	茱萸子	≪自爆なんてさせるわけないでしょ！%D$vl1;　このぉ！！≫	<<We won't let you blow yourselves up! You little-!>>
+108		群がる子分達に向かい、魚政機の肩に仕込んであった投げ網砲が火を噴いた。	Flames burst forth from the net gun attached to the shoulder of Mr. Uomasa's VORKS, and something flies towards the underlings.
+109	子分Ｃ	「ムガ？！」	"GAH!?"
+110	茱萸子	≪よっしゃあ、大漁大漁――%D$vl1;ゴメンね、%D$vl2;っと！≫	<<All right, looks like a nice big catch! Sorry, but... There!>>
+111	子分Ｃ	「ンガガガガガガガガ――ッ！！」	"HNGAHGAHGAHGAHGAH!!"
+112	奏	≪網で電気ショックですって？%D$vl1;　そんなもの、一時的な足止めにしかならないわ。%D$vl2;すぐに再起動して――≫	<<She's electrocuting them using a fishing net? That'll only stop them for a brief moment. They'll reboot right away->>
+113	茱萸子	≪分かってますよーーーー……%D$vl1;だッ！≫	<<I know that-! Hyah!>>
+114		茱萸子は網を持ち上げたかと思うと、そのまま振り回して海へと放り投げた。	It looks at first as if Kumiko is just lifting up the net, but in the blink of an eye, she turns around and tosses it into the sea.
+115	奏	≪投げ捨てたっ？！%D$vl1;　子分も自分たちの家族と言ってたクセに、%D$vl2;追い込まれればこの扱い！%D$vl3;　つくづく野蛮だわ！%D$vl4;　やはり私が導いてあげないとっ！≫	<<You're just going to chuck them out!? You said the underlings were like family, and yet when you're driven into a corner, that's how you treat them!? What barbarians you are! It seems like you really do need my guidance!>>
+116	茱萸子	≪よーし、%D$vl1;順調っ！%D$vl2;　ケージ、このまま奥に――≫	<<Everything's going according to plan! Keiji, you head on into the ship's interior!>>
+117		その瞬間、一陣の強い風が、店内を通り抜けていった。	But then, a sudden, strong gust of wind roars through the cafe.
+118		当然、視界を覆っていたプラズマを無効化していた煙はいとも簡単に吹き飛ばされ――。	Naturally, the smoke we'd been using to neutralize the plasma guns is blown away in an instant.
+119	茱萸子	≪うっそ、%D$vl1;ちょっと、風吹くの早すぎっ！≫	<<Wait! No way, that was way too soon!>>
+120	子分Ｂ	「光線銃、射撃可能」	"PLASMA GUNS, READY TO FIRE."
+121	奏	≪次が飛んでくる前に、%D$vl1;今度こそ蜂の巣にしてしまいなさい！！%D$vl2;　でも、景次くんだけは生かしなさい。%D$vl3;大事な人質よ！≫	<<Cut them to ribbons, before they attack again!! But spare Keiji. He's a valuable hostage!>>
+122	子分Ｂ	「オーダー了解。射撃開始」	"ORDERS RECEIVED. COMMENCING ATTACK."
+123	茱萸子	≪うわぁああああああああ！！%D$vl1;　ちょ、あたしばっか！！≫	<<Uwaaaaaaahhhhhhhhh!! Wh-why just me!!?>>
+124	景次	「くそ、リリ、次の煙幕は？」	"Dammit, Lily, where's the next smoke-bomb?"
+125		…………。	......
+126	景次	「リリ――おい、聞こえてるかっ？！」	"Lily-! Hey, can you hear me!?"
+127	子分Ｄ	「目標確保！　自爆カウントダウン開始。５――」	"LOCKED ON TO TARGET. COMMENCING COUNTDOWN TO SELF-DESTRUCTION. FIVE-"
+128	茱萸子	≪ちょおおおお、%D$vl1;張り付かれたっ！%D$vl2;　とってとって、%D$vl3;この頭のヤツっ！！≫	<<Heeeeeey! It's clinging to me! Get it off! Get it off! Get it off my head!!>>
+129	景次	「ああ、ちょっと待て今――」	"Ah, wait a sec, I'm just-"
+130	子分Ｄ	「１――」	"ONE..."
+131		茱萸子のヴォークスの頭に張り付いた子分ロボを取ろうと、腕を振り抜こうとする。	I turn my VORKS around and swing its arm with all my might, trying to remove the underling from the other VORKS' head.
+132		――が、くそ、遅いか。	Dammit, am I too late?
+133	茱萸子	「――ッ！！！」	"...!!!"
+134		快音と共に、目の前で、茱萸子機の上に張り付いていた子分が吹き飛んだ。	I hear a loud noise, and the underling that had been clinging to Kumiko's VORKS goes flying, right in front of me.
+135	茱萸子	≪ふえ――？%D$vl1;　助かった？≫	<<Huh...? I'm OK?>>
+136	リリ	≪悪い。%D$vl1;ライフルの調整に手間取った。%D$vl2;ランチャーがぶっ壊れたから、%D$vl3;プラズマ無効弾は撃てない！%D$vl4;　だから、%D$vl5;実弾による排除のプランＢに移行した！≫	<<Sorry, it took some time for me to tune my rifle. The launcher went kaput, and I couldn't fire any more plasma blockers! So I switched to plan B: clearin' 'em out with live rounds!>>
+137	茱萸子	≪報告が%D$vl1;遅いってのぉーーー！！≫	<<You could've told us sooner-!!>>
+138	リリ	≪うるさい。%D$vl1;文句言ってないで、%D$vl2;蹴散らせ！≫	<<Oh, shut it. Quit grousin' and mess 'em up!>>
+139	茱萸子	≪やってる！%D$vl1;　だけど――≫	<<I'm trying, but...!>>
+140	景次	「くそ、やっぱり数が多い！」	"Dammit, there are too many of them!"
+141		気がつけば、既に囲まれてしまっている。	Before I realize it, I'm surrounded.
+142	奏	≪あははは、景次くん、%D$vl1;観念しなさい。%D$vl2;所詮、あなたは迷える子羊。%D$vl3;なにかを成し遂げる側の人間ではないわ≫	<<Ahahaha! Keiji, just give up. In the end, you're nothing more than a little, lost sheep. You're really not the sort of person to ever accomplish anything.>>
+143	奏	≪今投降したら、%D$vl1;隣のお嬢ちゃんも命は保証してあげるわ≫	<<If you surrender now, I promise to spare the life of the girl next to you as well.>>
+144	茱萸子	≪うるさい！%D$vl1;　１度は爆破しようとしたクセに、%D$vl2;コロコロ態度を変えてるんじゃないっての！%D$vl3;　リーダー失格でしょ！≫	<<Shut up! You tried to blow me up! You don't make much of a leader, y'know, doing massive 180s like that!>>
+145	景次	「おい、茱萸子――」	"Hey, Kumiko-"
+146	奏	≪柔軟、と言って欲しいわね。%D$vl1;でもいいわ、%D$vl2;うるさいだけの小鳥は楽園には不要よ。%D$vl3;やってしまいなさい≫	<<I prefer to see it as flexibility. Oh well. We're not going to need noisy little birds like you in the paradise awaiting us. Guys, get rid of her.>>
+147	景次	「くそ、近づくな――！」	"Dammit, stay away from her-!"
+148	茱萸子	≪ちょ、リリー！%D$vl1;　このワラワラ群がってくるの、%D$vl2;なんとかしなさいよ！≫	<<Hey, Lily! Can you do anything about these little guys!? They're swarming like insects!>>
+149	リリ	≪無茶言うな！%D$vl1;　こっちは１体ずつ始末すんのが精一杯だ！≫	<<Don't ask for the impossible! It takes all I've got to take care of 'em one by one!>>
+150	奏	≪そのまま、%D$vl1;景次くんを操縦席から引きずり出しなさい。%D$vl2;少女の方はいいわ。%D$vl3;あとで一緒に爆破なさい≫	<<All right guys, pull Keiji from the pilot's seat. Don't mind the girl. We'll blow her up later, along with the mech.>>
+151	子分Ｅ	「了解デス、カナデ様」	"ROGER, LADY KANADE."
+152	景次	「くっそ、あんた、人の命をなんだと思ってるんだ！」	"Dammit, don't you value people's lives at all!?"
+153	奏	≪コレは必要なことなの。%D$vl1;でも、景次くんは分かってくれないのね。%D$vl2;残念だわ≫	<<I'm afraid this is necessary. It's a pity you don't understand, Keiji.>>
+154	景次	「――くっ」	"...Kh!"
+155		ダメだ、やっぱり話は通じない。それこそ別次元、見ているモノが違いすぎる。	It's no use. Nothing I say seems to get through to her. It's like she's living in another dimension, looking at a funhouse mirror version of everything we see.
+156		くそ、このままじゃキャノピも剥がされそうだ、どうすれば――。	Shit, at this rate they're going to pry open the canopy. What should I do...?
+157	八百屋	≪うおおおおお！　待たせたな、景次！≫	<<Whooooooah! Sorry to keep ya waitin', Keiji!>>
+158	景次	「八百尚と、肉花のおっちゃん！　待ってたよ！」	"Mr. Yaonao, Mr. Nikuhana! You're late!"
+159	奏	≪増援？%D$vl1;　どうして？%D$vl2;　橋は誰も渡ってないはず！≫	<<Reinforcements? How? Nobody came over the pier!>>
+160	肉花	≪あー、ヴォークス動かすのだって久しぶりだってのに、まさか、水上スキーをさせられるとはね。危うく転覆するところだったよ≫	<<Dang, it's been ages since I last rode a VORKS. I can't believe ya made me waterski in it! I was 'bout to be fish food!>>
+161	奏	≪水上スキーですって？≫	<<What? Waterski?>>
+162	茱萸子	≪まさか、%D$vl1;無意味に銛を打ち付けてると思った？≫	<<You really think I stuck a harpoon in the ship for no reason?>>
+163		先ほど打ち込んだ銛。その先端にはワイヤーが結んであり、全てヴォークスのウィンチに繋がっている。	One end of the harpoon that's lodged into the floor has cables wrapped around it, which are connected in turn to the winches on each VORKS.
+164		そう、あとは巻き上げて、イカダで海を渡り、乗船する――それが、橋を避けた乗船方法だった。	All they had to do was cross over on a raft while winding up their winches, and clamber on board - that's how they got here without crossing the pier.
+165		そうして、次々とヴォークスが船に上がっていく。	The next VORKS arrives in the same manner, having climbed up the side of the ship.
+166	景次	「奏さん。一応聞くけど、降伏する気はある？」	"Ms. Kanade. I'll ask, just to be sure - do you intend to surrender?"
+167	奏	≪つくづく生意気な子供たちねっ！%D$vl1;　――ええい、%D$vl2;行きなさいオマエたちっ！≫	<<You cocky brats! Hey, guys - go and get them!>>
+168	子分達	『「了解！」「了解！」「了解！」』	"ROGER!"
+169	八百屋	≪させるかぁ！≫	<<I won't let ya do that!>>
+170	肉花	≪景次ィッ、ここは俺たちに任せて、金属ちゃんを――！≫	<<Keiji! We'll hold the fort for ya here - go 'n save Missy Metal-!>>
+171	景次	「はい！　行くぞ、茱萸子――！」	"Yes, sir! Let's go, Kumiko-!"
+172	茱萸子	≪うん。カッコイイよ、%D$vl1;おっちゃんたち！≫	<<Yeah. Looking good there, guys!>>
+173	奏	≪このぉ――！！≫	<<You little-!!>>
+174	景次	「こちら、景次。船内に入った！」	<<This is Keiji. We're inside the ship!>>
+175	リリ	≪おっしゃ、%D$vl1;後は任せ――≫	<<Alrighty, leave the rest to me->>
+176	景次	「リリ？」	"Lily?"
+177	ユニィ	≪船内は、通信が、不安定です――%D$vl1;どうか、気をつけて――≫	<<Reception is rather poor inside the ship. Please be careful.>>
+178	景次	「ええ、分かりました――」	"Yeah, I know!"
+179	茱萸子	≪外との通信は切れちゃったね。%D$vl1;頼みはあたしたちの短距離回線だけか≫	<<Seems like we can't communicate with the guys outside. If we need help, we'll have to rely on each other - we can always talk via the short-range system.>>
+180	景次	「織り込み済みだ。行くぞ、茱萸子っ」	"It's OK. I was prepared for this. Let's go, Kumiko!"
+181	茱萸子	≪あいよ。%D$vl1;ちゃっちゃとお迎えして、%D$vl2;お風呂に入ろうっ！≫	<<Got it. Let's hurry up and get her back, so we can go home and take a bath!>>
+182	子分Ｒ	「オダニッ！」	"HAVE MERCY!"
+183	茱萸子	≪はいはい、%D$vl1;そのままじっとしててねー≫	<<Yeah, yeah, just stay still, OK?>>
+184		子分ロボを投げ縄で一旦無力化し、その間に茱萸子がワイヤーで縛り上げ、ヴォークスの手首を回転させてねじり上げる――。	Having rendered the underlings momentarily powerless using a lasso, Kumiko ties them up with some wire, and pulls it tight by rotating the VORKS' wrist.
+185		そんな作業を繰り返し、ようやくここまでやって来た。	We repeat this over and over, until all the underlings are finally rounded up.
+186	景次	「アルネを返してもらいに来たっ！」	"We're here to get R-ne back!"
+187	奏	「まったく、%D$vl1;品性の欠片もない乱暴な訪問ね」	My, what a violent entrance. Not a hint of refinement from any of you.
+188	景次	「アルネッ！！」	"R-ne!!"
+189	アルネ	「…………！　ケージ！」	"...! Kayjee!"
+190		ぼんやりとしていたアルネが、俺の存在に気付き、驚いた表情を見せる。	R-ne seems to have been spacing out. She looks surprised when she notices that I'm there.
+191		一瞬、喜びに満ちた顔は徐々に曇っていき――。	Then her face, which was filled with happiness at first, slowly clouds over...
+192	アルネ	「……やっぱり、来た」	"...You came after all."
+193	景次	「アルネ、今行くぞ――」	"R-ne, we're getting out of here-"
+194	奏	「させないわ」	"No, you're not."
+195	景次	「うぐ――ッ？！！！」	"Ugh...!!!?"
+196		いとも簡単にヴォークスがはじき飛ばされる。	My VORKS is blasted away with ease.
+197		そう――彼女の不可視のチカラ、だ。	Right - that 'invisible power' of hers.
+198	奏	「景次くん、%D$vl1;そんな簡単に人類進化の鍵を渡すわけないでしょう？」	"Keiji, don't tell me you'd throw away the key to humanity's evolution without a second thought?"
+199	景次	「――？！　なんだ、ヴォークスが……ヘコんでいる？」	"...!? What? There are big dents... in my VORKS?"
+200		彼女が手を握る動作と共に、操縦席周りの金属が軋みをあげていく。	When she raises her hand and makes a gripping motion, the metal around the pilot's seat creaks loudly.
+201		嘘だろ、単発の衝撃を与えるものだけかと思ったら、こんなに長時間圧をかけられるのか？	This can't be happening. I thought her power just enabled her to send single shockwaves - she can keep applying pressure like this, as well?
+202		衝撃に比べ、圧をかけるというのは、相当のエネルギーが必要になる。	This must cost a lot more energy.
+203		なのに、こんなにいとも簡単に……。	But she makes it look so easy...
+204	奏	「さて、景次くん、%D$vl1;大人しくその無様な鉄の塊から降りてくれるかしら？」	"Well then, Keiji. Are you finally going to behave, and get out of that great hunk of steel?"
+205	景次	「――――」	"..."
+206	奏	「そう、%D$vl1;このまま潰される方がいいってコトね」	"I see. You'd prefer to be crushed in there."
+207	景次	「いいんですか？　奏さん、俺を人質に取るつもりなんですよね？」	"How about you, Ms. Kanade? Weren't you planning to take me hostage?"
+208	奏	「――はぁ、%D$vl1;景次くん、%D$vl2;そういう駆け引き、%D$vl3;どこで覚えてくるの？」	"...*sigh* Keiji, where did you learn how to negotiate like that?"
+209	茱萸子	「ひぃ――――？！」	"Eeep-!?"
+210	景次	「茱萸子――！」	"Kumiko-!"
+211	茱萸子	「ちょ、ちょ――%D$vl1;待って待って、%D$vl2;ああ、キャノピが曲がって、%D$vl3;開かな――」	"H-hey-! Wait a minute! Ah, the canopy is all warped - it won't open-!"
+212	茱萸子	「ひゃぁ――っ！！」	"Ahhhhh!!"
+213	景次	「待ってくれ奏さん！　わかった、降りるからっ！！」	"Ms. Kanade, wait - please! All right, I'll get out!!"
+214	奏	「そう。%D$vl1;そうよ。%D$vl2;どうして答えはわかりきってるのに、%D$vl3;無駄なあがきをしようとするの？」	"That's more like it. Why even attempt to struggle when you already know the outcome?"
+215	景次	「…………」	"..."
+216		答えずに、バールを持って操縦席を飛び出す。	I keep silent, grabbing a crowbar as I jump down from the pilot's seat.
+217		そのまま、魚政機の風防に取り付き、バールをねじ込みこじ開けた。	I walk over to Mr. Uomasa's VORKS, and use the crowbar to pry the canopy open.
+218		ぐったりとしてる茱萸子を操縦席から引きずり下ろす。	Kumiko looks exhausted as I half-drag her out of the cockpit.
+219	茱萸子	「はぁ、はぁ……%D$vl1;ありがと、景次」	"Huff, huff... Thanks, Keiji."
+220	景次	「ああ……落ち着くまで休んでろ」	"Sure... Rest for a bit until you calm down."
+221	茱萸子	「でも――」	"But..."
+222	景次	「いいから」	"It's fine."
+223	奏	「ああ。%D$vl1;そうだ%D$vl2;――%D$vl3;ふんっ」	"Oh, yeah... Hmph!"
+224		奏さんが差し出していた腕に少し力を込める。	Ms. Kanade focuses some of her power into her outstretched hand.
+225		たったそれだけの動作で、２台のヴォークスが吹き飛び、入り口を塞ぐように折り重なって倒れてしまう。	With one small gesture, she sends the two VORKS flying. They land in a heap, blocking the entrance.
+226	景次	「…………」	"..."
+227	奏	「言っておくけど、%D$vl1;増援が来るまで時間稼ぎをしようとしても無駄よ」	"I'll have you know that it's useless to try and buy time until reinforcements arrive."
+228		言って、彼女は宇宙船のコンパネにあるスイッチを押し――。	Saying that, she flips a switch on the ship's control panel...
+229	奏	≪外にいる人達、%D$vl1;聞こえているかしら？%D$vl2;　景次くんたちは捕らえたわ。%D$vl3;妙な動きをしたら、%D$vl4;どうなるか……%D$vl5;わかるわよね？≫	<<Folks outside, can you hear me? I've captured Keiji. You know what'll happen to him if you make any suspicious moves, right?>>
+230	奏	「――さて、%D$vl1;こうして釘を刺しておけば、%D$vl2;そうそう馬鹿なことをされて手を煩わされることもないでしょう」	"...All right, that should do the trick. They shouldn't be stupid enough to give us any more trouble now."
+231	景次	「…………」	"..."
+232	奏	「ふふ、どうだった？%D$vl1;　囚われのお姫様を助けに来た騎士ごっこは。%D$vl2;楽しめたかしら？」	"Hehe, what's wrong? Did you have fun playing at being the white knight, come here to save your damsel in distress?"
+233	景次	「ごっこ？　奏さん、あんた、ワザと俺たちが来るのを待っていたのか」	"...'Playing'? Ms. Kanade, were you waiting for us to come here right from the start?"
+234	奏	「ええ、%D$vl1;あなたたちを制圧するなんて、%D$vl2;私のチカラを使えば造作もないことよ」	"Of course. If I wanted to, I could easily have wiped you guys out with my powers."
+235	景次	「なら、どうしてこんなまだろっこしいことを――」	"Then why did you bother with this whole charade!?"
+236	奏	「人類を愛しているからよ」	"Because I love the human race so."
+237	景次	「――？」	"...?"
+238	奏	「可愛くも愚かな人類は、%D$vl1;悲しいかな、%D$vl2;可能性という悪魔に弱いわ」	"You're utterly adorable, but quite pitifully foolish. So easily tempted by Chance."
+239	奏	「もしかしたら、%D$vl1;ひょっとしたら、%D$vl2;うまくいけば……%D$vl3;そんな盲信にも似た希望に縋ってすぐに無謀を冒す」	"'Just maybe...' 'What if I could...?' 'If this goes well...' You cling on to the most delusional hopes, and keep throwing yourselves into the most reckless of situations."
+240	奏	「そういうのに縋る子ほど、%D$vl1;心を折らねば学ばないの」	"The more a child clings to hope like that, the harsher the lesson they need to learn."
+241	奏	「でも、%D$vl1;そうして痛みを伴なってすら、%D$vl2;人はなかなか学ばない。%D$vl3;可能性という悪魔にすぐ唆されてしまう」	"But some humans never learn, no matter how badly they're hurt. The seductive promise offered them by Chance keeps drawing them back in."
+242	景次	「――だからわざわざ、俺がアルネを助けにくるのを待ってたってコトか？」	"...Is that why you waited for me to come and save R-ne?"
+243	奏	「ええ。%D$vl1;面白いぐらい、%D$vl2;全て私の思惑どおりにコトが運んだわ」	"Yes. It's so interesting to see things turn out exactly like I predicted."
+244	茱萸子	「……そのわりには、%D$vl1;乗り込んだとき、%D$vl2;けっこう焦ってた気がするんだけど」	"You say that now, but you were panicking pretty badly when we boarded the ship, y'know."
+245	奏	「…………」	"..."
+246	茱萸子	「――はい。%D$vl1;黙っとくってば」	"...All right, I'll shut up now."
+247	奏	「ほら、%D$vl1;こんな風に人類はウカツで、%D$vl2;バカで、%D$vl3;どうしようもないじゃない？」	"See? You humans are so foolish, so reckless. Is there any hope for you?"
+248	景次	「でも、そんな人類を支配しようとしてるんですよね？」	"But however hopeless the human race may be, you're still determined to subjugate us, aren't you?"
+249	奏	「支配？%D$vl1;　人聞きの悪い。%D$vl2;未熟な子を躾けるのは、%D$vl3;親として当然でしょう？」	"Subjugate? You make me sound like the villain here. Ill-behaved children need the hand of a strict mother, don't they?"
+250	茱萸子	「あなたの娘になった覚えはないんだけど」	"I think I'd remember if you were my mom."
+251	奏	「ここでいう親とは“主”のコトよ、%D$vl1;くだらないことを言わせないで。%D$vl2;黙るということもできないの？」	"I mean 'mother' in the sense of 'matriarch.' Don't make me explain every little thing. You really can't just shut up?"
+252	茱萸子	「…………」	"..."
+253	奏	「でも、%D$vl1;これだけ抵抗すればようやく分かったでしょう？%D$vl2;　私に刃向かっても無駄だということが」	"After all this struggling, though, you understand that resistance is futile, right? You just can't stand up to me."
+254	奏	「さあ、%D$vl1;お勉強の時間はお終い。%D$vl2;船長を渡してくれるかしら？」	"All right, time to bring this study session to a close. Will you hand over the captain now?"
+255	景次	「俺が投降して、リリを引き渡したとして、どーするんですか？」	"What do you plan to do if I surrender and let you have Lily?"
+256	奏	「彼女から起動キーを聞き出して、%D$vl1;後はこの件に関わった%D$vl2;全員の記憶を消してお終い」	"I'll get the ship's ignition key from her, and then I'll erase the memories of everybody involved in this incident. That's all."
+257	奏	「あなたたちは、%D$vl1;次に気付いたころには、%D$vl2;新しい世界を体験することになるわ」	"When you come to your senses, you'll be able to experience a whole new world."
+258	景次	「全員の記憶を消すって……本気ですか？　またあのクスリですか？　それも、あの不可視のチカラでですか？」	"Erase everyone's memories...? Are you serious? You plan to use that drug again? Or can you do it with that invisible power of yours?"
+259	奏	「……不可視のチカラ……」	"...My 'invisible power'?"
+260	景次	「……？？」	"...??"
+261	奏	「あは、%D$vl1;あははははは？%D$vl2;　あははは、%D$vl3;不可視のチカラだなんて、%D$vl4;人類らしい低次元な解釈だわ」	"Haha, ahahahahaha? Ahahaha! 'Invisible power'? That's hilarious! What a moronic interpretation. Only you humans could come up with something that idiotic."
+262	景次	「――違うのか？」	"...That's not what they are?"
+263	奏	「我々天使が、%D$vl1;そんなまがい物の力を使うはずないで%D$vl2;しょう？」	"Do you really think that we angels would use trickery like that?"
+264	景次	「天使――？」	"Angels...?"
+265	奏	「ええ、%D$vl1;私たちは人類を正しく導くために使わされた存在。%D$vl2;人類が進化するためなら、%D$vl3;どんなことだって厭わないわ」	"Yes. We've been dispatched here to lead humanity onto the right path. We're ready to do anything to help the human race to evolve."
+266	茱萸子	「なにそれ……%D$vl1;天使って、%D$vl2;もっと良いことをする存在じゃないの？」	"What the heck...? Aren't angels supposed to be good?"
+267	奏	「してるじゃない。%D$vl1;こうして、%D$vl2;愚かな人類を我慢強く教導して、%D$vl3;正しい世界へと誘っているじゃない」	"We are. Look, we're patiently guiding you foolish humans, and inviting you to live with us in a perfect world."
+268	景次	「正しいって――そんな、アルネを利用して、テクノロジーを無理矢理進歩させることがか？！」	"Perfect-!? That's really how you'd describe exploiting R-ne to force our technological development forward!?"
+269	奏	「ええ。%D$vl1;いつの時代も、%D$vl2;人類はそうして進化してきた。%D$vl3;影で我々の手助けを得てね」	"Yes. That's how humans have managed to evolve through the ages. They've been receiving help from us behind the scenes all along."
+270	景次	「そんな――奏さんが、天使？　研究所の人間じゃなかったのか……？」	"No way... Ms. Kanade, you're claiming you're an angel? Don't you just work for the laboratory...?"
+271	奏	「勘違いしてるようだけど、%D$vl1;研究所は我々天使が培ってきた、%D$vl2;人類を正しい道へと導くための組織」	"It seems like you've misunderstood. The laboratory was developed by us angels to help guide humanity onto the right evolutionary path."
+272	奏	「そう、%D$vl1;人類は、進化するの。%D$vl2;この私の手によってね」	"The human race is going evolve, and I will be the catalyst."
+273	奏	「他のどの天使でもない、%D$vl1;この私の手で、%D$vl2;ハハ、%D$vl3;ハハハハハハ、%D$vl4;ハハハハハハハハッ！！」	"Not any of the other angels, but me! Haha, ahahahahahaha, ahahahahahahahaha!!"
+274	景次	「…………」	"..."
+275	茱萸子	「…………全然、理解出来ない」	"...I just don't understand."
+276	奏	「仕方ないわ。%D$vl1;私たち天使はあなたたちの上位者。%D$vl2;見ている景色が違うんだもの」	"That's only natural. We angels are your superiors. We're able to see things that you can't."
+277	奏	「それこそ、%D$vl1;この身体の持ち主である、%D$vl2;日置奏本人にすら理解し得ないわ」	"Even Kanade Hioki, the owner of this body I'm in, would never be able to comprehend these things."
+278	景次	「――――」	"..."
+279	景次	「――今、なんて言った？」	"...What did you just say?"
+280		この身体の持ち主である日置奏――。	Kanade Hioki, the owner of this body...
+281	奏	「景次くん。%D$vl1;あなたの言葉はある部分では正しかった。%D$vl2;『おまえは奏さんじゃない』という言葉は」	"Keiji, when you claimed that I wasn't really Ms. Kanade, you were right, in a certain sense."
+282	奏	「私は天使ベルティエル。%D$vl1;日置奏を使い、%D$vl2;ゆくゆくは人類を導く存在」	"I am the angel Beltiel. It is I who will lead the human race forward, taking the body of Kanade Hioki as my vessel."
+283	景次	「――――じゃあ、奏さんは――俺が知ってる奏さんは――」	"Then where is the Ms. Kanade that I know...?"
+284	奏	「目の前にいる私よ。%D$vl1;日置奏であり、%D$vl2;ベルティエルであり、%D$vl3;人類の神となる存在！！」	"I'm right here. I'm Kanade Hioki, and I'm Beltiel, and I'm going to become your god - humanity's god!!"
+285		天を仰ぐ奏さん――いや、彼女の皮を被った自称天使を見て、揺らいでいた確信が再び芯を持つ。	Ms. Kanade stares up at the heavens. When I look over at her - or rather, the self-proclaimed angel inhabiting her body - my wavering conviction strengthens once more.
+286	景次	「――いや、違う！　やっぱり思ったとおりだ、おまえは奏さんなんかじゃない！！」	"...No, you're wrong! I was right all along - you're not Ms. Kanade!!"
+287	奏	「――――まあ、%D$vl1;仕方ないわね。%D$vl2;上位者の考えを理解しろというのは酷な話だもの」	"...Oh well. I suppose there's no use reasoning with you. You're never going to understand our way of thinking - we're too far removed from you."
+288	奏	「だから――%D$vl1;もういいでしょう？%D$vl2;　これ以上問答を続けても、%D$vl3;それこそ無意味だわ」	"So... are we done now? It would be meaningless to continue this conversation."
+289	奏	「景次くん、%D$vl1;あの海賊の船長を呼んでくれる%D$vl2;かしら？」	"Keiji, will you call that pirate captain for me?"
+290	景次	「……そうか、そういうことか」	"...I see, so that's what you're after."
+291	奏	「？」	"...?"
+292	景次	「リリが居ないとフェリダエのメインシステムは動かない――」	"Without Lily, the S.S. Felidae's main system won't turn back on..."
+293	景次	「当然、あの“装置”も動かない。アルネを安全に閉じ込められるあの装置も」	"And, of course, the device that would enable you to lock R-ne safely away won't work either."
+294	景次	「それはつまり、このままだと、アルネを安全に研究所まで運ぶことが出来ないってことで……」	"In other words, you're unable to transport R-ne to the laboratory securely right now..."
+295	景次	「……なるほど、だからそこまでリリに拘ってるのか」	"...I see, so that's why you want to capture Lily so badly."
+296	奏	「ふん、%D$vl1;調子に乗って勘違いしないで。%D$vl2;別にあの船長の記憶を消して、%D$vl3;従わせたって構わないの」	"Hmph, don't get ahead of yourself. I actually wouldn't mind erasing the captain's memories, and making her work for me instead."
+297	奏	「私はただ、%D$vl1;人類にとって被害が少ない、%D$vl2;１番効率のいい方法を提示しているだけ」	"I'm merely suggesting that we proceed in the most efficient way possible - that which is least likely to bring harm to the human race."
+298	景次	「そう、それがあんたにとって、１番効率がいいんだよな」	"Right. To you, that's what the 'most efficient' way of doing things must be."
+299	奏	「――どういう意味かしら？」	"...What are you trying to say?"
+300	景次	「研究所は人類のためにアルネを必要としてる。そう言ってたよな？」	"The lab needs R-ne for the sake of humanity. That's what you're saying, right?"
+301	景次	「じゃあ、なんで誰も援護に来ないんだ？」	"Then why isn't anybody coming to help you?"
+302	奏	「――――不要だからよ」	"...Because I don't need help."
+303	景次	「そう、アンタにとって不要なだけだ」	"Right - for you, any help is unnecessary."
+304	景次	「さっき、アンタは言ったよな？　『私が神になる』って」	"You just said that you'd be a god to us, right?"
+305	奏	「――――」	"..."
+306	茱萸子	「あ、%D$vl1;そっか。%D$vl2;あんたはこの成功を独り占めしたい。%D$vl3;そのためには、%D$vl4;他の天使を出し抜いて、%D$vl5;自分がアルネを独占する必要がある」	"Oh, I see. You just want to claim this success as your own. You need to keep R-ne to yourself, in order to remain a step ahead of the other angels."
+307	景次	「そのためには、秘密裏に、かつ確実にアルネを運ぶためにこの船が必要だった」	"That's why you need this ship - to secretly and securely bring R-ne in through the back door."
+308	リリ	「だから、%D$vl1;フェリダエの起動キーであるアタシに粘着してるってことか」	"That explains why you're so desperate to catch me - this ship's ignition key."
+309	景次	「――リリ？！」	"...Lily!?"
+310	茱萸子	「ちょっと、%D$vl1;なんで来てんのよ！！」	"Hey, what are you doing here!!?"
+311		ヴォークスの隙間から、這い出るようにリリが中に入ってくる。	Lily crawls into the room through a narrow gap between the VORKS mechs and the door.
+312	リリ	「あんな意味深な放送聞かされたら、%D$vl1;そりゃ来るしかねーだろ！」	"I just had to come, after hearin' that suspicious announcement over the speakers!"
+313	ユニィ	「その通りです。%D$vl1;未来の旦那様の危機とあらば、%D$vl2;可及的速やかに馳せ参じるのが嫁の務めです」	"Exactly. It's a bride's duty to come running immediately if her future husband's in danger."
+314	奏	「はは――っ！%D$vl1;　これはいい！%D$vl2;　宇宙人といえど下位！%D$vl3;　本当に愚かな存在だわ！%D$vl4;　忠告を無視し、%D$vl5;わずかな可能性に誘われて寄ってくる！！」	"Haha! That's brilliant! You may be aliens, but you're still such lowbrows! Such fools! You ignored my warning and came straight to me, tempted by the very slight chance that you might be able to do something!!"
+315	奏	「なんて可愛くも愚かな存在なの――ッ！！%D$vl1;　私が、導いてあげないと――っ！！」	"Such cute, idiotic bumbling...!! I must guide you-!!"
+316	リリ	「――%D$vl1;んぐっ？！」	"...Nhgh!?"
+317	景次	「リリッ！！」	"Lily!!"
+318	リリ	「きゅ、急に……首が、絞……っ！」	"I-it's like... I'm being... strangled...!"
+319	奏	「おっと、%D$vl1;無理に話さない方が良いわよ。%D$vl2;首がポッキリいっちゃうから。%D$vl3;景次くんもその物騒なバールのようなものを%D$vl4;置いてくれるかしら？」	"Whoa there, I wouldn't recommend talking. Your neck'll snap like a twig. Keiji, would you mind putting down that dangerous-looking crowbar?"
+320	景次	「ぐ…………っ」	"Kh...!"
+321		天使のあのチカラが、リリの首をギリギリと絞めあげていく。	The angel is using her powers to squeeze Lily's neck tighter and tighter.
+322	リリ	「おうおう、%D$vl1;ひと思いにやらないってコトは、%D$vl2;……どうやって起動させていいかわかんねーからだろ？」	"Hey, now you're just bluffing... Ya don't know how to start the engine without me, do ya?"
+323	奏	「バカ言わないで。%D$vl1;効率のためよ……っ！%D$vl2;　さあ、早く素直に従いなさい？」	"Don't talk nonsense. This is the most efficient way...! Come on, hurry up and surrender, OK?"
+324	リリ	「――うぐっ！！%D$vl1;　んぐぐ……！」	"...Ugh!! Nghgh...!"
+325	景次	「リリっ！！」	"Lily!!"
+326	ユニィ	「リリ様！」	"Lady Lily!"
+327	奏	「はははは！%D$vl1;　安心しなさい、%D$vl2;命までは取らないわ――」	"Hahahaha! Don't worry, I won't go so far as to take her life..."
+328	奏	「でも、%D$vl1;私をコケにした償いとして、%D$vl2;その可愛らしくて耳障りな声が２度と出ないようにしてあげる」	"She needs to pay for mocking me, though. That's why I'll make sure I never have to hear that childish, grating voice of hers ever again."
+329	リリ	「んぐぐ……ユ、%D$vl1;ユニィ……」	"Nghgh... Y-Yunie..."
+330	ユニィ	「ニャン・ニャー！」	"Mew meoooow!"
+331		いつもの返事と共に、ユニさんが放り投げたのは――。	With her typical response, Yunie throws something at Ms. Kanade...
+332	茱萸子	「げ、%D$vl1;あれは――！！」	"Gah! That's-!!"
+333	奏	「はん、%D$vl1;悪あがきを！」	"Hmph, it's useless!"
+334	茱萸子	「――――！！」	"...!!"
+335	景次	「――――！！」	"...!!"
+336		首のいましめが解かれ、代わりにボールが破裂する音が響いた。	The chokehold on Lily's neck is released, as the projectile bursts with a pop that echoes through the room.
+337	奏	「な――なによ、これっ！！！」	"W-what %i1is%id this!!?"
+338	茱萸子	「ひああああああああ！　ちょ、またぁあああああああああっ！！」	"Ahhhhhhhhhhhhhhh! Not again!!"
+339		爆発したカプセルから、粘菌が思いきり飛び出しふたりに降り注いだ。	Slime suddenly pours out of the exploding capsule, covering them.
+340	ユニィ	「訳も分からずに攻撃するからそうなるのです。さあ、リリ様！　今のウチです！」	"That's what you get for assaulting us without knowing anything of our capabilities. Well then, Lady Lily! Now's your chance to escape!"
+341	奏	「な――こんなもの、今すぐ引き剥がして――」	"Wha-!? I'll just have to peel this stuff off, and then-"
+342	景次	「あ――マズイ！」	"Ah-! Watch out!"
+343		また、あのチカラを使われる――！	She might use her powers again!
+344		そう思って止めに入ろうとしたが、いつまで経っても粘菌がふたりの身体を這い回るだけで、特別なにも起こらない。	I move in to try and stop her, but the slime just keeps creeping all over their bodies, and nothing happens.
+345	奏	「――――！？　え、なに、どうして――チカラがっ？！」	"...!? Huh? What? Why-!? Why can't I use my powers!?"
+346	リリ	「――はぁっ。ようやく息が、できるように……はぁ……」	"...Phew. I can finally... breathe again... Huff..."
+347	リリ	「よくやった、ユニィ。この粘菌、コイツのチカラを封じるように改造したんだな？」	"Nice job, Yunie. Did you somehow enhance the space slime so that it would seal in her powers?"
+348	ユニィ	「いえ、いつもの身体洗浄用の粘菌です」	"No, this is simply the same slime we always use to cleanse ourselves."
+349	リリ	「え、そなの？　アタシァてっきり、アンタのことだから秘密兵器かなんか持ってるもんだと……じゃあ、なんでこいつのチカラがいきなり消えたんだ？」	"Huh, really? I was sure it was some kinda secret weapon you'd developed... But then why'd her powers suddenly go 'poof' like that?"
+350	ユニィ	「さぁ？　私は、少しでも意表を突いて隙を作ろうとしただけなのですが……予想以上に効いてますね」	"I haven't the slightest idea... I was merely trying to surprise her, and create an opening for an attack... Though it seems to have been much more effective than I'd anticipated."
+351	リリ	「マジかよ……何が役に立つかわかんねーもんだな」	"Seriously...? You never know when this stuff'll come in handy, huh..."
+352	奏	「くそ、くそ――っ！　やめろ、あああ、苦しいっ！　なんだこれは、チカラが、うまく、使えな――あああああっ！！」	"Shit, shit-! Stop that! Ahhh! It hurts! What the hell is this!? I can't... use my powers at all! Ahhhhh!!"
+353	茱萸子	「いやああ、またネバネバがぁー！　うひゃひゃひゃひゃっ！！」	"Nooooo! Not that gooey stuff again-! Ewewewewew!!"
+354	奏	「ハンッ！　こんなバカみたいな生物に、この私の、天使のチカラが負けるわけ――っ！」	"Hmph! As if this absurd organism could best my angelic powers-!"
+355	奏	「ふん――ふん、ふんっ……！！」	"Hmph-! Hngh, hngh...!!"
+356		うねうねうねうね……！！	*wriggle* *wriggle* *wriggle*...!!
+357	茱萸子	「ちょっとあんた、最近いつお風呂入った？」	"Hey, when's the last time you took a bath?"
+358	奏	「ハァッ？！　突然なにをわけのわからないことを――」	"Huh!? What are you talking about, all of a sudden-!?"
+359	茱萸子	「あのね、この粘菌は汚れてれば汚れてるほど、活性化する厄介なヤツなの！」	"Y'know, this 'space myxomycete' stuff gets more active the dirtier you are. Annoying, isn't it!?"
+360	奏	「なに？　か、活性……化……」	"What? Myxo... my...?"
+361		うねうねうねうね……うねうねうねうねうねうね……！！	*wriggle* *wriggle* *wriggle* *wriggle*... *wriggle* *wriggle* *wriggle* *wriggle* *wriggle* *wriggle*...!!
+362	奏	「うわあああああっ？！　いや、いやいやいやいや、苦しいっ！　どんどん、ネバネバになって――はぁぅ！」	"Uwaaahhhh!? No, no no no no, it hurts! It's getting stickier and stickier-! Aaah!"
+363	茱萸子	「ほら、なんか元気になって――ひゃんっ？！　ていうか、なんでまたあたしまでっ！！！」	"See? They're getting more and more lively- Eek!? Wait, why is it on me, too!!?"
+364	ユニィ	「それは、たまたま立ち位置が不運だったとしか……」	"That would only be because you happened to have the misfortune of standing next to her..."
+365	茱萸子	「ったくもぉ――！　ツイてなさ過ぎでしょ――」	"Ah, dammit-! This is the worst!"
+366	茱萸子	「――って、ちょっと待って！　粘菌ってことは、もしかしてまた――」	"...Hey, wait a minute! Is this slime gonna..."
+367	ユニィ	「ええ、汚れた服も食べます」	"Yes. I'm afraid it will also consume your dirty clothing."
+368	茱萸子	「いやぁあああああああああああああああああっ！！！」	"Nooooooooooooooooooo!!!"
+369	奏	「あぁぁぁぁあ、ねばねば！　ねば、ねばねばぁ――あああ、離れろ！　離れろ離れろっ！！」	"Ahhhhhhhhh, it's all gooey! Gooey and sticky-! Ahhhh, get it off! Get it off me!!"
+370	茱萸子	「ねえ、いつ？　最近いつお風呂に入ったのー？！　――ああ、や、ん、はぁあああっ？！」	"So? When %i1did%id you last have a bath!? ...Ahhhh, no! Nh! Hahhhhh!?"
+371	奏	「し、知らないわっ！　いや、いや、いやぁあああああ！！　あああ、いやあああああああああああああ！！！」	"I-I don't know! No, no, nooooooo!! Ahhhhhh! Noooooooooooooo!!!"
+372	茱萸子	「ちょぉ、誰か、早くこれ、なんとか――ふひゃははははっ！　――んふぁっ！！」	"Hey - someone, anyone! Hurry up and do something about this-! Hyahahaha! Nhff!!"
+373	リリ	「おい、ユニィ、いくらなんでもこりゃ、暴れすぎじゃねーか？」	"Hey, Yunie, I know that's what it's supposed to do, but isn't this a little overboard?"
+374	ユニィ	「このようなケースは初めてですね……相当、天使は汚れてるのでしょうか？」	"I've never witnessed a case this bad before... That 'angel' must be really filthy."
+375	奏	「あ――ん、んふぁ――っ！　け、景次、くんっ」	"Ahhhhn! Nfahhhhh! K-Keiji!"
+376	景次	「――？　奏、さん？」	"...? Ms. Kanade?"
+377	奏	「天使は――ベルティエルは、粘性のある物が、弱点なのっ！」	"The angel - Beltiel - she can't stand sticky things! It's her one weakness!"
+378	景次	「え――か、奏さん？　奏さんかっ？！」	"Huh-!? M-Ms. Kanade? Is that you!?"
+379	奏	「くそ、奏め、余計なことを――っ！　あ、あああああっ、ネバネバはやめろ――んんっ！」	"Dammit, Kanade, that was uncalled for-! Ah, ah, ahhhhh! Stop it-! Nnh!"
+380	景次	「奏さんっ！　くそ、出せ！　もう一度奏さんを出せっ！」	"Ms. Kanade! Dammit, let her out! Let me talk to her again!"
+381	奏	「う、うるさい、誰が――あ、ああああ、ひゃあああっ！！　ひぃぃぃぃっ」	"S-shut up! I'll never- Ah, ahhhhh! Hyahhhhh!! Eeeeeeeep!"
+382	景次	「くそ、奏さん……奏、さんっ……！」	"Dammit, Ms. Kanade... Ms... Kanade...!"
+383		ダメだ、やっぱり出てこないか！	(It's no good. She's not coming back!)
+384		でも――でもでもでも、やっぱり奏さんは、奏さんだった！！	(But... But... this at least proves that Ms. Kanade is still herself!!)
+385	景次	「良かった……」	"What a relief..."
+386	茱萸子	「よかないっ！　ぜーんぜんっよかない！　早く助けてよっ！」	"What do you mean it's 'a relief'? Things are still KIND OF sticky over here! Hurry up and save me!"
+387	茱萸子	「あたし、たしかに早く終わらせてお風呂に入りたいとは言ったけど、こういうことじゃなぁーい！」	"I did say I wanted to go home and take a bath, but this wasn't what I meant!"
+388	景次	「ああ、そ、そうだな。えと、お湯をかけたら消えるんだっけか？」	"Oh, y-yeah... Um, this stuff disappears if you pour hot water on it, right?"
+389	ユニィ	「たしかにそうですが、活性化したせいか、なにもせずとも間もなく粘菌が死滅して剥がれ落ちてしまいそうですね」	"That's correct. Though as the slime is more active than usual, I suspect that it'll die out and fall off on its own, soon enough."
+390	茱萸子	「え、ちょ――早くない？！　効果が切れるって！　じゃあ、あたし裸なの？　もうすぐ裸なの？！」	"Huh? Wait-! Isn’t that way too fast for the effect to be wearing off? Am I gonna be standing here naked soon!?"
+391	リリ	「グミ子、別に変な乳してねーんだし、そんなに恥ずかしがることねーだろ」	"Gumiko, it's not as if your tits look weird or anything. No need to be embarrassed."
+392	茱萸子	「あんたらといっしょにするなー！　景次！　なんか、なんか持ってきてー！」	"I'm not like you! Keiji! Bring me something to cover up with!"
+393	景次	「あー、悪い。今は奏さん――いや、天使をこうして無力化しておく方が優先だ」	"Ah, sorry. I need to deal with Ms. Kanade - no, the angel - first."
+394	茱萸子	「ぐ――わ、わかったよぉ！」	"Ugh-! I-I know!"
+395	奏	「はぁ――はぁ――……はぁ――っ……！！」	"Huff... Huff... Huff...!!"
+396		相当嫌なのか、息も絶え絶えと言う感じで、今にも気絶しそうだ。	She must %i1really%id hate sticky stuff. She's taking short, jagged breaths, like she could faint at any moment.
+397	景次	「さて、とりあえず粘菌が死滅する前に縛っておくべきか？」	"Anyway, shall I just tie her up before the slime dies off?"
+398	ユニィ	「いえ、それよりもこの船には彼女に相応しい場所があります」	"No. I believe there's a more suitable place for her on board this ship."
+399	景次	「？」	"...?"
+400	ユニィ	「金属生命体ですら閉じ込めておける、宇宙最高品質の入れ物が」	"A container made from the strongest materials in the universe, capable of holding even metallic lifeforms."
+401	景次	「あ――」	"Ah..."
+402	アルネ	「…………ケージ」	"...Kayjee."
+403		思わず振り向いた先、涙目の家族と目が合った……。	I instinctively turn around, and meet the teary gaze of our newest family member...
+404	アルネ	「ケージッ！！！」	"Kayjee!!!"
+405		容器から解放されたと同時、アルネが抱きついてきた。	R-ne flings herself into my arms as soon as she's released from the container.
+406	アルネ	「なんで来たのバカ！%D$vl1;　バカケージ！%D$vl2;　逃がしたのに、危ないのに、なんで来たの！%D$vl3;　バカ、バカだよ、ケージは！　バカ！」	"Why did you come here, idiot! Stupid Kayjee! R-ne let you get away, and it's dangerous, so why come!? Stupid! Kayjee, stupid!"
+407	アルネ	「バカ、バカ……バカぁ――%D$vl1;あああああああああっ」	"Stupid! Stupid... Stupid!!!"
+408	アルネ	「でも、%D$vl1;ありがとぉ――%D$vl2;けーじぃぃぃいいいいっ！！！」	"But thank you... Kayjee!!!"
+409	景次	「アルネ――」	"R-ne..."
+410		俺の胸に追いすがり、泣きじゃくるアルネ。	She clings to my chest, and continues sobbing.
+411		正直、安堵よりも驚きが大きかった。	To be honest, I think she's more surprised than relieved.
+412		以前、リリ達にさらわれたときにも助け出したが、こんなには取り乱していなかった。	When she was kidnapped by Lily and her crew before, it didn't affect her nearly this much.
+413		それだけ、不安だったんだよな……。	That just goes to show how scared she must've been this time around...
+414	アルネ	「ケージ、%D$vl1;なんで笑ってるの！%D$vl2;　アルネ、怒ってるんだよ！？」	"Why is Kayjee smiling? R-ne is angry, you know!?"
+415	景次	「んじゃ、どうしてアルネも笑ってるんだよ」	"Then why are you smiling too?"
+416	アルネ	「それは――」	"Because..."
+417		アルネは一瞬キョトンとして。	R-ne looks perplexed for a moment.
+418		けれど、すぐにこちらを抱きしめる腕に力を込めて――。	She recovers quickly though, and tightens her hold on me.
+419	アルネ	「またこうして、%D$vl1;会えたからっ」	"Because I can see you again."
+420	景次	「――ああ、そうだな」	"...Yeah, that's right."
+421	アルネ	「ケージ、もう、%D$vl1;離さないでね」	"Kayjee... Don't let go anymore."
+422	景次	「あー、それは難しいな」	"Ah, that's going to be a little tricky."
+423	アルネ	「え――%D$vl1;なんで……？」	"Huh? Why...?"
+424	景次	「だって、離さないと、故郷に帰れないだろ？」	"Because if I don't let go of you, you won't be able to go back home."
+425	アルネ	「あ――――%D$vl1;うんっ！」	"Oh... yeah!"
+426		ぎゅううううっ。	*squeeeeeze*
+427	アルネ	「じゃあ、%D$vl1;もうちょっとだけ、%D$vl2;こうしてて？」	"Then, stay like this just a little longer?"
+428	景次	「もうちょっとって、どれぐらい？」	"A little? How long is that exactly?"
+429	アルネ	「ケージのいじわる……%D$vl1;もーちょっとは、%D$vl2;もーちょっと」	"Kayjee, you meanie... A little longer is a little longer."
+430	アルネ	「アルネの心が、落ち着くまで」	"Until R-ne's heart settles down."
+431	景次	「心……」	"Your heart...?"
+432	アルネ	「ん？」	"Hm?"
+433	景次	「いや、なんでもない――」	"Never mind, it's nothing."
+434		首を振って、ちっちゃな肩を抱きしめ返し――。	I shake my head, and wrap my arms around her narrow shoulders in return.
+435	景次	「そうだな、もうしばらくこうしていよう」	"You're right. Let's stay like this a little longer."
+436		俺も、胸のざわめきを落ち着けるように、その身体を抱きしめ返した……。	I warmly return her hug, hoping that the unease I still carry in the pit of my stomach will go away...

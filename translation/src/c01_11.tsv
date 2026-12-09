@@ -1,0 +1,308 @@
+0	茱萸子	≪っしゃああああああああああああああ！！　おるぁああ！！≫	<<All riiiiiiiiiiiiiiiiiiiiiiiiight!! Take this!!!>>
+1	魚政	「いいぞ、グミ！　もっとやったれ！　ウチのぼーくすの底力を見せてやれ！！」	"Good job, Gumi! Let 'em have it! Show 'em what that VORKS of mine is made of!!"
+2	電気屋	「魚政くん！　よそ見してないで、シールド設置するの手伝って！　じゃないと、マスドライバーが壊されちまう！」	"Uomasa! Stop lookin' the other way and help us set up the shield! If we don't hurry, the mass driver's gonna be destroyed!"
+3	魚政	「あいよ！　でもー、煙突部分は壊れねーんじゃねえの？　さっきから当たってもびくともしてねえじゃねぇか」	"Got it! But I don't reckon those chimneys are gonna break any time soon! Didn't show a crack when they got hit a while back!"
+4	電気屋	「ああ、砲身は平気だよ。フラクタシル化してると強くなるそうだ。問題は射出装置のほうだよ。こっちは繊細なんだ」	"Yeah, the barrel itself will be fine - seems this 'fractacilization' makes metals stronger. The problem's the accelerator. That's the delicate part."
+5	魚政	「なるほどなぁ――って、%D$vl1;うぉ？！　近ぇ？！　ででででやがったなコンチキショウメ？！」	"I see... Wait - whoa!? What in the-!? Th-th-th-those bastards are already here!"
+6	茱萸子	≪あ、すみません、%D$vl1;１匹そっちに――！！！≫	<<Ah, I'm sorry. One of them got away from me-!!>>
+7	子分黒	「障害発見、排除！　排除！　ニャン・ニョー！」	"OBSTACLE DETECTED. ELIMINATE! ELIMINATE! MEW NYO!"
+8	電気屋	「危ない魚政く――」	"Watch out, Uomasa-!"
+9	魚政	「――――！！」	"...!!"
+10		光線銃から一撃が放たれる瞬間、子分めがけて軽トラが突っ込んできた。	The moment the plasma gun goes off, a small truck crashes into the underling.
+11	魚政	「は、はは……あ、あぶねぇ……！」	"Ha... Haha... That was close...!"
+12	乾湯主人	「おう、待たせたな！　魚政！　へたり込んで休憩中カァ？！」	"Hey there, sorry for takin' so long! Uomasa, ya takin' a break or somethin'!?"
+13	魚政	「うおおおお、あ、あぶねえじゃねぇか！　もう少しで轢かれるところだったじゃネェか！！」	"Hey, th-that was dangerous! Ya were about to run us over!!"
+14	志乃パパ	≪うるせぇ魚政！　いいからテメェはシールド張ってけ！　ロボ共はオレが相手してやる！≫	<<Oh, shut it, Uomasa! Just keep workin' on the shield! We'll take care of the robots!>>
+15	茱萸子	「叔父さん！　巽のオヤジさんも！！！%D$vl1;　来てくれたんだっ！」	"Pops! And Mr. Tatsumi!!! You're here to help!?"
+16	志乃パパ	≪おう、遅くなったな！　魚政の腰抜けの悲鳴みたいな電話で、酔いも覚めちまったぜ！≫	<<Yeah. Sorry we're late! But I'm all sobered up now, thanks to Uomasa's screamin' over the phone!>>
+17	乾湯主人	「まったくだ、おちおち酔っ払って寝てもいらんねーぞ！」	"Seriously - we ain't got the time to sleep off the booze!"
+18	魚政	「うるせぇ！　いいから乾の旦那もシールド運ぶの手伝え！！」	"Shaddup, Inui! Just help us carry the shield!!"
+19	茱萸子	「よし、んじゃ、%D$vl1;このまま形勢逆転といきま%D$vl2;――%D$vl3;ぎゃん？！」	"All right, let's turn the tables- Gyah!?"
+20	洗脳子分Ｂ	「ニャン・ニョー！　対象、青ト白ノ機体！　ニャン・ニョー！」	"MEOW NYO! TARGET LOCKED: THE BLUE AND WHITE VORKS! MEOW NYO!"
+21	茱萸子	「あ、んぐ――%D$vl1;ちょ、キッツゥ。%D$vl2;コーティングしてるとはいえ、%D$vl3;やっぱ、衝撃がすご……っ」	"Ah, nhgh... Hey man, that hurts! This baby may have a protective coating, but the shockwaves still-!"
+22	茱萸子	「あ、ヤバ、%D$vl1;関節に直撃――%D$vl2;腕がもげそう――！」	"Oh, crap! They've hit the joint-! The arm's about to fall off-!"
+23	志乃パパ	≪グミ、一旦下がって機体を換えろ！≫	<<Gumi, pull back for a minute, and go climb in another VORKS!>>
+24	茱萸子	「換えるってどうやって――」	"How am I supposed to-!?"
+25	鉄次	≪フーーーーン！！≫	<<Hmmmph!!>>
+26	洗脳子分Ｃ	「ヌガアアアアアア？！！！」	"NGAHHHHHHH!!?"
+27	茱萸子	「親方！」	"Boss!"
+28	八百屋	≪またせたなグミ、俺の機体を使え！≫	<<Sorry I'm late, Gumi. 'Ere, use my VORKS!>>
+29	茱萸子	「え、いいんですか？%D$vl1;　ぶっ壊しちゃうかもしれま%D$vl2;せんよ？」	"Huh? Is that really OK? I might end up breaking it, y'know?"
+30	八百屋	≪え？！　あ、えと、それは――≫	<<Huh!? Ah, um, in that case...>>
+31	鉄次	≪構わん、ウチで直せばいいだけだ。四の五の言わずやれ。できるだろう、茱萸子≫	<<It's fine. We'll just patch it up again afterwards - don't grumble. You can do it, right, Kumiko?>>
+32	茱萸子	「――！%D$vl1;　うっす、親方！！！%D$vl2;　大崎鉄工所の一員として、%D$vl3;意地を見せてやりますよ！！！」	"...! Yes, sir!!! As a good employee of Osaki Ironworks, I'll show 'em what we're made of!!!"
+33	志乃パパ	≪おし、大崎のジイさん、イクぜ！！！≫	<<All right, let's go, Osaki!!!>>
+34	鉄次	≪おう。蹴散らすぞ≫	<<Yeah. Let's mess them up.>>
+35	茱萸子	≪景次、聞こえる？！%D$vl1;　今どの辺？！%D$vl2;　早くぅ！！≫	<<Keiji, can you hear me!? Where are you now!? You've got to hurry!!>>
+36	景次	「――わかってる！！　今はまだ海だ、急いで向かう！」	"I know!! We're still out at sea, but we're on our way now!"
+37	景次	「リリ、まだ出発できないのか！」	"Lily, can we get moving yet!?"
+38	リリ	「はぁ、はぁ……%D$vl1;無茶言うんじゃねぇよ……%D$vl2;こっちも全力でやってるけど、%D$vl3;エンジンが点かねーんだよぉ……」	"Huff... Huff... Don't ask for the impossible... I'm workin' as hard as I can, but the engine just won't turn on..."
+39		エクササイズバイクみたいな発電装置から降りながらリリが言う。	Lily steps down from the generator - which really does look like an exercise bike.
+40		ペダルを必死に漕いでいたせいで、その膝はガクガクとしている。	She's shaking at the knees, after pedaling with all her might.
+41		フェリダエで行くのが一番早いと思ったが、裏目になってしまったか……。	We thought that the S.S. Felidae would be our fastest means of getting to the drawbridge, but the plan's completely backfired on us.
+42		まさか、エンジン始動だけで燃料のほとんどを消費して、すぐ停まるとは……。	The fuel reserves were barely enough to start the engine - which ended up stalling right from the get-go...
+43	景次	「ユニさん、むこうの状況はどうですか？」	"Yunie, how are things going over there?"
+44	ユニィ	「現状、%D$vl1;レーダーを見る限り相手は橋には侵入していません。%D$vl2;グミ子達が食い止めています」	"Judging by the radar, it doesn't look like the enemy's reached the bridge yet. Gumiko and the others are holding them back."
+45	ユニィ	「ですが、%D$vl1;マスドライバーは橋の上にあります、%D$vl2;橋へと侵入されれば、%D$vl3;妨害行為は容易に行われるでしょう」	"The mass driver's on the bridge, though. If they do make it there, it'll be easy for them to put a spanner in the works."
+46	リリ	「……マズいな、%D$vl1;こりゃあ」	"...This doesn't look good."
+47		モニタを見ていたリリがぼそりと呟く。	Searching the monitor, Lily mutters to herself.
+48	景次	「いや、そんなのはわかってる！　あのままじゃジリ貧だ、マスドライバーがぶっ壊されちまう！」	"Yeah, I know. Worst case scenario, they could entirely destroy the mass driver."
+49	景次	「他になにか燃料はないのか？」	"Don't you have any more fuel?"
+50	ユニィ	「各種機関を動かすためのものはありますが、%D$vl1;それは僅かですし。%D$vl2;集めている時間もありません」	"There's a little in the other machines on board, but it's not much, and we don't have time to gather it up."
+51	リリ	「ならユニィ、%D$vl1;ミニョンのコアは？！%D$vl2;　アレならいけるだろ」	"Yunie, how about Mignon's core? That should do the trick, don't ya think?"
+52	ユニィ	「――！%D$vl1;　リリ様、%D$vl2;それは――！」	"...! But Lady Lily, that's...!"
+53	景次	「？　どういうことだ？　なにか船を動かす方法があるのか？」	"...? What's wrong? There's some other way of getting the ship moving?"
+54	リリ	「ミニョンを動かしているコアは、%D$vl1;それだけで莫大なエネルギーを持っている。%D$vl2;それを使えば、%D$vl3;橋まで余裕で持つはずだ」	"Mignon's core - the thing that actually powers the engine - contains a pretty massive amount of energy. It should be easy to reach the drawbridge if we use that."
+55	ユニィ	「ですが、%D$vl1;それは自爆で進むようなものです。%D$vl2;そんなことをしたら、%D$vl3;我々はエンジンを――%D$vl4;ミニョンを失います。%D$vl5;宇宙に戻れなくなってもいいのですか？！」	"But it would be inordinately self-destructive. If we were to do that, Mignon would never run again. We'd never be able to return to space again. Is that OK with you!?"
+56	リリ	「だが、よぉ！%D$vl1;　他に方法あんのか？！」	"You got any other ideas!?"
+57	景次	「――わかった。ミニョンはいいから、どこまで行けるかを教えてくれ。そこからどうするかは考える」	"...I get it. Never mind Mignon, just tell me how far we'd be able to go. We can think about what to do after that."
+58	景次	「最悪、俺たちだけでも、現場に向かう」	"If we absolutely have to, Shino and I can head over there by ourselves."
+59	リリ	「おい、ケージ？%D$vl1;　なに言ってんだ？%D$vl2;　アタシたちの戦力無しで、%D$vl3;どう対抗しようってんだ？」	"Hey, Keiji! What are you talkin' about? How do ya plan on fightin' 'em without our help?"
+60	景次	「わかってる。でも、もうリリ達には十分世話になってる」	"I don't know, but you guys have already helped us more than enough."
+61	リリ	「なら、%D$vl1;乗りかかった船だ。%D$vl2;最後まで付き合うってのが、%D$vl3;船乗りの礼儀だろうが！」	"No, we're already on board with the plan, so it's sink or swim at this point. As pirates, we have to see this through to the very end!"
+62	景次	「でも、それでおまえたちが帰る手段を失わせるわけにはいかない」	"But we can't have you lose your only means of getting home."
+63	リリ	「ケージ……」	"Keiji..."
+64	ユニィ	「……すみません。%D$vl1;景次様」	"...I'm sorry, Master Keiji."
+65	景次	「謝らないでください。ここまで来られたのも、リリやユニさんたちのお陰なんですから」	"Don't apologize. It's only thanks to you two that we've been able to get this far."
+66	景次	「それに、最後までおんぶにだっこじゃ、格好悪いじゃないですか。これぐらい、自分たちでなんとかしないと」	"And it looks pathetic, riding your coat-tails the whole time. This time, we'll try solving our problems ourselves."
+67	景次	「それに、幸い、子分対策はしてあるんですから――あとは、任せてください」	"Thankfully, we know how to deal with the underlings... So please, leave it to us."
+68	ユニィ	「……ご武運を」	"...Good luck."
+69	景次	「ええ。リリ、俺と志乃さんは船を下りる」	"Thanks. Lily, could you let Shino and me off the ship?"
+70	リリ	「待ちな。%D$vl1;とりあえず、%D$vl2;この船じゃなくて、%D$vl3;おまえたちがあの橋に辿り着ければいいんだよな？」	"Wait a minute. You guys just have to get to the drawbridge, right? You don't need to use the ship?"
+71	景次	「ああ……何か方法があるのか？」	"Yeah... Is there another way?"
+72	志乃	「なんでもいいから、%D$vl1;教えてリリちゃん！%D$vl2;　早くアルネちゃんの元に行かないと！」	"Please, tell us, whatever it is! We have to hurry over to R-ne!"
+73	リリ	「――わかった。%D$vl1;教えよう。%D$vl2;アンタらにその覚悟があるなら、%D$vl3;だが」	"...All right, I'll tell you. But only if you guys are ready for it."
+74	景次	「――――」	"..."
+75	志乃	「――――」	"..."
+76		志乃さんの手を握れば、それだけで意思疎通する。	I grab Shino's hand, and she squeezes mine in response.
+77	景次	「ああ！！」	"Sure!!"
+78	志乃	「うん！！」	"Yeah!!"
+79		リリの“提案”を受け入れた俺と志乃さんは、店の縁――つまり、船のデッキの縁に連れ出されていた。	After listening to Lily's plan, Shino and I are taken to the cafe's veranda - or rather, the ship's deck.
+80	リリ	「それじゃあ間もなく接岸する、%D$vl1;ケージ！！%D$vl2;　シノ！！%D$vl3;　準備はいいか！！」	"We'll touch land soon!! Keiji, Shino - are you both ready!!?"
+81	志乃	「じゅ、準備って――」	"R-ready...!?"
+82		志乃さんが足下を覗き込み震えた。	Shino looks down, and starts quaking.
+83		海賊船はかなり大きい、しかも、今は水面に浮いている状態、海岸は足下遙か遠くに見える。	The pirate ship's pretty big. And since it's currently at sea, it's a very steep drop down to the shore.
+84	リリ	「時間がねーんだ。%D$vl1;ゴチャゴチャ言うなら無理矢理ぶっ飛ばすからな」	"There's no time. If you keep grumbling, I'll have to push you off."
+85	景次	「あああもう。わかってる――」	"Ah, all right. I get it..."
+86	景次	「いきますよ、志乃さん！！　しっかり掴まっててください！」	"Let's go, Shino!! Hold on tight!"
+87	志乃	「うん！！%D$vl1;　景くん、景くん、%D$vl2;絶対離さないでねっ！！」	"Yeah! Kei, Kei - please don't let go!!"
+88		志乃さんは、不安定な姿勢のまま手を取り合い、ぎゅっと握りしめた。	Still unsteady on her feet, Shino grabs hold of my hand, and squeezes it tightly.
+89	リリ	「んーなにビビんな、%D$vl1;ちょっとヤンチャな牛でやるロデオだと思えば平気だ」	"What? Don't be a scaredy-cat. Just think of it as a rodeo - with a kinda 'playful' bull."
+90	景次	「軽く言ってくれるぜ……」	"Easy for you to say..."
+91	ユニィ	「間もなく接岸。%D$vl1;発射します――３、２、１――」	"We're almost at the shore. Launching in three... two... one-!"
+92	景次	「…………」	"..."
+93	志乃	「――ひぃっ」	"...Eep!"
+94	ユニィ	「今！」	"Now!"
+95	リリ	「いけぇ――！！」	"GO!!"
+96	子分Ｂ	「ニャン・ニャー！！！」	"MEW MEOOOOW!!!"
+97	景次	「うわあああああああああああああああああああああああああああああ？！！」	"UWAAAAAAAAAHHHHHHHHHHHHHHHH!!?"
+98	志乃	「きゃあああああああああああああああああああああああああああああ？！！」	"EEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEK!!?"
+99		――こうして、子分に乗った俺と志乃さんは、他の子分達によってそのまま宙へと放り出された。	Shino and I, both riding on top of a single underling, are launched into the air by some of the other underling robots.
+100	景次	「やっぱ無理があるだろこれーーー！！」	"This was NOT a good idea-!!"
+101	志乃	「本当に、ちゃんと着地できるのーーー？！」	"Is he really going to put us down safely-!?"
+102	ユニィ	≪大丈夫です。%D$vl1;リリ様の子分という過酷な労働環境に耐えうるように、%D$vl2;この子たちの耐久性は最高です！%D$vl3;　万が一着地に失敗しても、%D$vl4;壊れません！≫	<<Don't worry. These guys have been able to withstand some pretty gruesome working conditions under Lady Lily - they're extremely durable! Even if he doesn't stick the landing perfectly, he's not going to fall apart any time soon!>>
+103	景次	「ああもう、頼むぞブチ！」	"Oh, man! I'm counting on you, Butch!"
+104	子分Ｂ	「マカセロ！　コノ身ヲ挺シテ、シノたんハ守ッテミセル！！」	"LEAVE IT TO ME. I'LL PROTECT SHINOTAN WITH MY LIFE!!"
+105	景次	「俺もお願いしますううううう！！」	"PROTECT ME TOO, PLEASE!!"
+106	茱萸子	「ああもう、%D$vl1;子分多いなぁ！！%D$vl2;　リリ達、%D$vl3;どんだけ予備積んでたのぉっ！」	"Seriously, there's no end to them!! Just how many spare underlings does Lily have!?"
+107	鉄次	≪ぐぅ――≫	<<Gh...!>>
+108	茱萸子	「親方、大丈夫ですかっ？！　弾がっ！」	<<Are you OK, boss!? You've been hit!>>
+109	鉄次	≪平気だ。ちょっとシールドが切れて、２、３発もらっちまっただけだ。すぐに張り直す≫	<<I'm fine. The shield's developing a few cracks, though, now it's taken some direct hits. I'll fix it up right away.>>
+110	鉄次	≪それより、景次はまだか≫	<<Anyway, where's Keiji?>>
+111	茱萸子	「まだですけど――」	"He's not here yet."
+112	鉄次	≪ぐぉおおおおおお？！！≫	<<Whooooa!!?>>
+113	茱萸子	「親方ァッ！」	"Boss!"
+114	鉄次	≪平気だ、ヴォークスの片腕が持ってかれただけだ。が……なんだ今のは？≫	<<It's fine. My VORKS lost an arm, that's all. But... What was that?>>
+115	志乃パパ	≪おいおい、ひでぇなこりゃ、まるで雷でも落ちたみてーな……≫	<<Hey - this is awful! It's like we got struck by lightnin', or somethin'...>>
+116	茱萸子	「一体なにが――」	"What the heck-!?"
+117	奏	≪はははははは、お待たせアルネ。イケナイじゃない、私に無断で帰る準備をしてるなんて……≫	<<Hahahahaha, I'm here for you, R-ne. You're such a bad girl, getting ready to go home without my permission...>>
+118	茱萸子	「――ベル、ティエル？！　なに、その、黒いヴォークスは……！！」	"...B-Beltiel!? What's with that black VORKS...!!?"
+119	奏	「アハハハハ、対海賊用に一応準備しておいたモノだけれど――まさか、こんな風に出番が来るとは」	"Ahahahaha, it's something I prepared as a countermeasure against those pirates... Though I never would've imagined that I'd end up using it like this."
+120	奏	「さあ、そんな人類の未来を脅かすイケナイ装置は、今すぐ私が壊してあげ――%D$vl1;」	"Now, I'll do you all a favor and get rid of that evil device. It's a real threat to the future of humanity-"
+121	奏	「――――ッ？」	"...!?"
+122	鉄次	「やはり、こんな光線銃では無駄か」	"Seems like these puny little plasma guns have no effect on 'er."
+123	茱萸子	≪親方、ちょ、危ないですよ！　なに生身で撃ってんですか！　操縦席に戻ってください！≫	<<Hold on, Boss, that's super dangerous! Why did you get out of your VORKS to shoot!? Please, return to the cockpit!>>
+124	志乃パパ	≪つーか、大崎のジイさん、いつの間に敵からかっぱらってたんだよ……≫	<<When'd you manage to snatch that thing from the enemy, ol' Osaki...?>>
+125	奏	「そんなチャチな兵器で、私の特別製のヴォークスに傷を付けられるはずないじゃない」	"There's no way those cheap toys are going to put a dent in this specially-manufactured VORKS of mine."
+126	鉄次	「チッ、大将を叩けばケリが着くと思ったが、無駄か」	"Tch - thought I'd take down the boss and put an end to this, but it's no use."
+127	鉄次	≪茱萸子、こちらには有効な武器がない。やはり、このまま海賊を待たねばならんようだ≫	<<Kumiko, we don't have anything that'll work against her. We've got no choice but to wait for the pirates.>>
+128	茱萸子	「ああもう、それがわかったのは有り難いですけど、無茶しすぎですよ親方」	<<Aw, man. I'm glad you figured that out for us, but please don't overdo it, sir.>>
+129	鉄次	≪こんなもの、宇宙人娘のしたことに比べたら屁でもない≫	<<This is a piece of cake compared to what the alien girl did.>>
+130	茱萸子	「へ――それって、どういう――？」	"A piece of cake-!? What do you mean...?"
+131	ユニィ	≪グミ子、無事ですか！≫	<<Gumiko, is everything all right!?>>
+132	茱萸子	「ユニィ！！　ぶ、無事だけど……！　なんかヤバそう！」	"Yunie!! I-I'm fine, but... Things are looking pretty bad over here!"
+133	ユニィ	≪グミ子のことではありません。私が聞いてるのはマスドライバーの無事です≫	<<I wasn't asking how you were - is the mass driver all right?>>
+134	茱萸子	「へいへい。無事ですよ、無事――！　%D$vl1;でも、なんかすごい兵器で撃たれたんだけど！」	"Sure, sure. It's fine - totally fine! But we just got hit by some kind of heavy artillery!"
+135	ユニィ	≪アレは、コイルガン――我々のマスドライバーと同じ原理の物です。携行版と思っていただければ≫	<<It's a coil gun - it functions in the same way as the mass driver. Think of it as a portable version of that.>>
+136	茱萸子	「それ、相当ヤバイじゃない――」	"Hey, that sounds pretty scary-!"
+137	景次	≪ああ、ヤバイなんてもんじゃない。アレが当たれば、間違いなく、発射装置は壊れる≫	<<Yeah, that thing is bad news. It could probably take out the mass driver in just one hit.>>
+138	茱萸子	「景次！　やっと着いたの？！」	"Keiji! You're finally here!?"
+139	景次	≪何度かヤバかったけどな――≫	<<Yeah - we almost didn't make it.>>
+140	子分Ｂ	「到着！%D$vl1;　……ググゥ、バッテリー切レ……」	"WE'VE ARRIVED! ...GUH GUH... MY BATTERY IS DEAD..."
+141	景次	「ありがとな、子分。ヘッドセットは借りてくぞ」	"Thanks, little underling. I'll be borrowing your headset."
+142		ドライブモードの子分から降りて、ペシペシと叩く。	I climb down from the underling, who's now set in Drive Mode, and pat it on the back.
+143	志乃	「お疲れさま、%D$vl1;ブチちゃん。着地の時、%D$vl2;庇ってくれてありがとね」	"Good job, Butch. Thanks for taking the hit for us when we landed."
+144	子分Ｂ	「当然ノコトデスヨ、シノたん。%D$vl1;ナデナデ、シテクレテモ、イイデスヨ」	"NO PROBLEM, SHINOTAN. YOU ARE PERMITTED TO PET ME NOW."
+145	志乃	「うん、ありがとう。%D$vl1;ちょっとヘコんだけど、%D$vl2;後で直してもらってね」	"Yeah, thanks. You've got a little dent there, so make sure to have that fixed, OK?"
+146	電気屋	「景次くん、やっときたね。待ってたよ！　さっきのはなんだい？」	"Keiji, you're finally here. We've been waitin' for ya! What was that?"
+147	景次	「すみません、説明はあとでユニさんがっ！　ところでアルネは？」	"Sorry - Yunie will explain later. Where's R-ne?"
+148		と、視線を泳がせると――。	I take a look around, and...
+149	アルネ	「ケージ！！%D$vl1;　シノ！！」	"Kayjee!! Sheeno!!"
+150	景次	「アルネ！」	"R-ne!"
+151	志乃	「アルネちゃんっ%D$vl1;……！！」	"R-ne...!!"
+152		志乃さんとアルネが抱き合う。それに安堵を覚えながら――。	Shino and R-ne hug each other. After making sure they're OK, I turn to Yunie.
+153	景次	「ユニさん、どんな感じですか？」	"Yunie, how's it looking?"
+154	ユニィ	≪先ほどのはやはり、実弾を撃ち出していますね≫	<<It looks like they're using live ammunition after all.>>
+155	景次	「実弾？　ということは、設置式のシールドは……無意味、ということですか？」	"Live ammunition? Then what about the shield...? Is it completely useless now?"
+156	ユニィ	≪ええ、%D$vl1;アレは子分対策として光線銃に特化したものですから――%D$vl2;実弾兵器には無力です≫	<<Yes. It was specifically built to protect the mass driver from the underlings and their plasma guns, but it's ineffective against live rounds.>>
+157	景次	「つまり、直撃したらマスドライバーはオシャカってことですよね……」	"So the mass driver'll fall to pieces if it takes a direct hit...?"
+158	リリ	≪ああ。%D$vl1;だが、%D$vl2;ヤツには欠点がある。%D$vl3;充電時間だ≫	<<Yeah. But that thing she's carrying has got one big weakness: it takes ages to charge.>>
+159	茱萸子	≪充電……%D$vl1;あ、%D$vl2;そういえば次のを全然撃ってこないね≫	<<...Ah, now that you mention it, she's stopped shooting.>>
+160	ユニィ	≪ええ、%D$vl1;我々の技術を流用したのなら、%D$vl2;少なくともマスドライバーを破壊する程の出力を得るのに最低２０分はかかります≫	<<Right. If she's using our technology, it should take her at least 20 minutes to gather the kind of energy she'd need to destroy the mass driver.>>
+161	ユニィ	≪幸い、%D$vl1;命中率はさほど高くないようですが、%D$vl2;……２発目は修正してくるでしょう≫	<<And luckily, that gun's not very accurate either. Though she'll probably have corrected the trajectory the second time around.>>
+162	リリ	≪今のが当たらなかったのも、%D$vl1;正直、%D$vl2;距離があったお陰だ。%D$vl3;グミ子、%D$vl4;テメーらが粘って橋を守ったお陰だ≫	<<It also helps that she's still pretty far away. Gumiko, we owe a lot to your efforts to keep her off the bridge.>>
+163	茱萸子	≪とはいえ、%D$vl1;てりゃあ！%D$vl2;　こっちも、%D$vl3;子分の反抗期が終わった訳じゃないんだけどねっ！！≫	<<But still... Hyah! The underlings just won't stop rebelling against us!!>>
+164		回りでは、所々、ヴォークスとの小競り合いや、集中砲火が続いてるのがわかる。	All around us, the underling robots are skirmishing with the larger VORKS mechs.
+165	景次	「――――仕方ない、アルネ」	"...Let's do this, R-ne."
+166	アルネ	「うん、%D$vl1;なに？」	"Hm? What?"
+167	景次	「アルネ、今からオマエを打ち上げる。いいな？」	"R-ne, we're going to launch you right now, OK?"
+168	アルネ	「……今から？」	"...Right now?"
+169	景次	「ああ。――ユニさん、どーですか？」	"Yeah... Yunie, do you think it'll work?"
+170	ユニィ	≪ええ、%D$vl1;念のため用意していた、%D$vl2;緊急時の打ち上げマニュアルに則って、%D$vl3;既に準備は進めてもらっています≫	<<Yes. I've already begun making preparations in accordance with the emergency launch manual, which I'd kept ready for times just like this.>>
+171	電気屋	「ああ、白猫嬢ちゃんから連絡をもらって、急ピッチで打ち上げ体勢は整えてあるよ」	"Yeah, ol' White Kitty called us a while ago. We're ready to launch this thing any time."
+172	景次	「――ということだ、アルネ。このままだとマスドライバーが壊されてしまう。その前に、おまえを打ち上げる」	"You heard them, R-ne. At this rate, the mass driver could get smashed to pieces. We've got to launch you before that happens."
+173	アルネ	「…………うん、%D$vl1;わかった」	"...OK. I understand."
+174	志乃パパ	「おい、急げ急げ急げ。なんでか知らねーが、相手の攻撃が緩い今がチャンスだ！」	"Come on, get crackin' already! I dunno why, but the enemy's stopped shootin', so now's our chance!"
+175	電気屋	「急いでるよ！　子分くん達、早くっ！！」	"I'm doin' all I can! Underlings, let's go!"
+176	子分Ｂ	「ヌゥ！　コノロボ使イノ荒サ、モハヤ安心感スラアルノダ！」	"HMPH! YOU ROBOT SLAVE-DRIVER! THIS ALL FEELS SOMEHOW FAMILIAR!"
+177	景次	「――ユニさん、次撃たれるまでどれぐらい時間ありますか？」	"...Yunie, how much time do we have left until the next blast?"
+178	ユニィ	≪おそらく、%D$vl1;冷却と、%D$vl2;充分なエネルギーの充填の為には１０分ほどかと――%D$vl3;ですが、%D$vl4;こちらの準備には１５分はかかります≫	<<It'll take ten minutes for the gun to cool down and recharge, by my estimate. But we'll need 15 minutes to get ready.>>
+179	景次	「わかりました。引き続きそのまま、船から指示をお願いします」	"Got it. It would be great if you could direct us from inside the ship."
+180	景次	「聞いてました？　そーゆーことで、おじさんたち、悪いけどもう１発です。凌いでください」	"Did you guys hear that? Sorry, folks, but you'll have to deal with one more blast from that thing. Hang on in there."
+181	志乃パパ	≪おう、任せろ。発射装置さえ壊されなきゃいいんだろ？　発射するまで、ヴォークスの全身を使って守ってやる≫	<<Sure, we've got this. It's fine as long as the mass driver doesn't break, right? Let's just use our mechs to shield it.>>
+182	景次	「はい、頼りにしてます」	"Great - I'll leave it to you."
+183	景次	「――というわけだ、聞こえてたな、アルネ。もうすぐおまえは打ち上がる」	"...Anyway, you heard, R-ne. It's almost time for the launch."
+184	アルネ	「――うん」	"...Yeah."
+185		脱出ポッドに座ったアルネに声をかける。流石の金属娘も緊張してるように見える。	R-ne's sitting in the escape pod. Despite being made of metal, she looks pretty nervous.
+186		頬に着いたゴミを取るついでに、丸い頬を撫で――。	I wipe a speck of dirt off her face, then caress her cheek.
+187	景次	「悪いな。慌ただしくて」	"I'm sorry for rushing this."
+188	アルネ	「んーん、ケージのせいじゃない。だから、そんな顔しないで」	"Nn-nn. It's not Kayjee's fault. Don't look at me like that."
+189	景次	「いや、これはその……もうちょっとおまえと一緒にいられると思ってたから、ちょっと面食らってさ」	"Nah, it's just... I'm a bit shaken - I thought we'd be together a little longer."
+190	アルネ	「――ん。アルネも」	"...Nn. R-ne too."
+191		その笑顔に、照れくさくなって、脱出ポッドのセッティングを進めていく。	Her smile makes me blush a little, and I shift my focus to the escape pod's settings.
+192	景次	「やっぱ繋がってるからかな、考えることは似てるな」	"We must still be thinking the same thing because of our connection."
+193	アルネ	「あれ……ケージ、気付いてなかったの？」	"Huh...? Kayjee, you didn't realize?"
+194	景次	「？　なにが？」	"...? What?"
+195	アルネ	「アルネと、ケージ、もうとっくに繋がってないよ？」	"R-ne and Kayjee haven't been connected for a long time now."
+196	景次	「――――え？　あ、あれ、そうなのか？」	"...Huh? W-what, really?"
+197	アルネ	「うん。シノが風邪で寝込んだときにはもう――繋がってなかったと思う」	"Yeah. I think we lost it around the time Sheeno went down with a cold."
+198	景次	「そうなのか？　え、でも、俺、何度かおまえの気持ちを感じたことがあるんだけど……」	"Really? I think your feelings have gotten through to me quite a few times since then..."
+199	アルネ	「あ――――」	"Ah..."
+200	景次	「どうした？」	"What's wrong?"
+201	アルネ	「えへへ、それって、家族になってるって証だよね」	"Ehehe, that means we really have become family, doesn't it?"
+202	アルネ	「気持ちが、一緒のところにある」	"We feel the same way."
+203	景次	「……ああ、そうだな」	"...Yeah, that's true."
+204	アルネ	「んふふ――ケージ」	"Heh heh... Kayjee."
+205	景次	「なんだ？」	"What?"
+206	アルネ	「今まで、ありがと」	"Thanks for everything."
+207	景次	「……礼を言うのは早すぎないか？」	"...Isn't it a little too soon for that?"
+208	アルネ	「別に今のが最後じゃないから、また隙を見て言うよ」	"That wasn't my final thank you. I'll say it again, when I get the chance."
+209	景次	「あんまり言い過ぎると、ありがたみがなくなるぞ」	"If you say it too often, it'll lose its meaning."
+210	アルネ	「いーよ。たくさん言って無意味になる言葉じゃないから」	"No, it won't. You can't say thanks too often."
+211	景次	「…………ったく、ホント生意気になりやがって」	"...Man, you really have turned into a cheeky brat."
+212		ほっぺたを掴んで、グニグニしてやる。	I squeeze her cheek lovingly.
+213		けど、アルネは笑顔のままで――。	But R-ne just keeps smiling, and says...
+214	アルネ	「ねえ、ケージ」	"Hey, Kayjee."
+215	景次	「なんだ？」	"What?"
+216	アルネ	「……色々言いたいことはあるの。だけどね……」	"There are lots of things I wanna say. But you know..."
+217	景次	「うん」	"Yeah?"
+218	アルネ	「言葉って、あんまり万能じゃないね」	"Not everything can be expressed in words."
+219	景次	「…………おいおいおいおい、止めてくれよ」	"...Hey, come on. Stop it now."
+220	アルネ	「ケージ？」	"Kayjee?"
+221	景次	「……おまえ、本当に俺とリンク切れてるのか？　ウソだろ？」	"...Are you sure that the link between us has been broken? That was a lie, wasn't it?"
+222	アルネ	「な、なんで？」	"W-why?"
+223	景次	「俺も、少し前に、まるっきり同じことを言ったんだよ」	"I said exactly the same thing a while ago, you know?"
+224	アルネ	「んふ、やっぱり繋がってるね」	"Heh, maybe we're still connected after all."
+225	景次	「ちょっと怖いぐらいにな」	"It's a little scary, isn't it?"
+226	アルネ	「…………えへへ」	"...Ehehe."
+227	景次	「はは……」	"Haha..."
+228	アルネ	「……ケージ」	"...Kayjee."
+229	景次	「……ん？」	"...Hm?"
+230	アルネ	「悲しいこととか、言い足りないこと、たくさんある」	"There's a lot I still need to say - including some pretty sad things."
+231	アルネ	「けど、全部“棚上げ”するね」	"But I'll put all that on the back burner."
+232	景次	「――ああ。棚上げだ」	"Right. Let's leave it on the back burner."
+233		――やるべきコトのために。	...Because there's something else we've got to do first.
+234		棚上げしたものは、あとで、時々見返せばいい。	There'll be plenty of time to look back on all that stuff later - to revisit everything we've left 'on the back burner.'
+235	ユニィ	≪景次様。そろそろ加速機構を動かします。脱出ポッドを閉めてください≫	<<Master Keiji. It's time to start the accelerator. Please close the door of the pod.>>
+236	景次	「あ――わかりました」	"Ah... Got it."
+237		その通信に、アルネはじっと俺を見つめ――。	After receiving Yunie's message, I stare fixedly at R-ne for a moment...
+238	アルネ	「ケージ、ん」	"Kayjee! Nn."
+239		手を伸ばしてきたので、そのままハグをした。	She reaches out and gives me a hug.
+240	アルネ	「行ってくるね」	"I'm off."
+241	景次	「ああ。行ってらっしゃい。気をつけてな」	"Yeah. Have a good trip. And be careful."
+242	アルネ	「あはは、それはそっちだよー。アルネは全部お任せだもん」	"Ahaha, that's my line. R-ne's leaving you to deal with this mess."
+243	景次	「そうだな」	"I guess so."
+244	ユニィ	≪景次様≫	<<Master Keiji.>>
+245	景次	「ああ。じゃあ――」	"Yeah. All right..."
+246	アルネ	「うん」	"Yeah."
+247		頬を寄せ合い、すりあわせ、そのまま離れ――。	I rub my cheek against hers one last time, before letting go...
+248	アルネ	「――ッ？！！」	"...!!?"
+249	景次	「な、なんだッ？！　ユニさんっ？！」	"W-what!? Yunie!?"
+250	ユニィ	≪ベルティエルのコイルガンです！！≫	<<It's Beltiel's coil gun!!>>
+251	景次	「な――早くないかっ？！」	"Wha-!? Isn't it still way too soon!?"
+252		思わず、脱出ポッドから顔を出して、黒いヴォークスを見た。	I peek out from the escape pod, and see the black VORKS.
+253	景次	「――――」	"..."
+254	奏	≪あら、惜しい、砲身に当たっちゃったわ……まだ調整が必要みたいね≫	<<Aw, too bad. I only hit the cannon barrel... Seems like it still needs a few more adjustments.>>
+255		――本当に、撃ってるじゃないか。	...She really is shooting at us.
+256	景次	「被害は？！　みんな無事か？！」	"What's the damage!? Is everyone OK!?"
+257	茱萸子	≪みんなだいじょーぶー！！≫	<<Everyone's fine!!>>
+258	志乃パパ	≪けどよ、砲身に当たッちまってちょっと欠けたぞ！≫	<<But she hit the cannon! A piece broke off!>>
+259	ユニィ	≪射出には影響ありません。作業を続けてください≫	<<It shouldn't affect the launch though. Please carry on working.>>
+260	志乃パパ	≪本当カァ？　オレの身長くらいでけぇ欠片だぞ？≫	<<Really? That chunk's about as big as I am!>>
+261	景次	「どういうことだ、まだ５分もたってないのに――！」	"How could this be? It hasn't even been five minutes...!"
+262	ユニィ	≪わかりません。急冷はともかく、どうやって莫大なエネルギーをそんなに――≫	<<I don't know. There %i1are%id ways of cooling the gun quickly, but I have no idea how she managed to generate such an immense amount of energy->>
+263	ユニィ	≪――――あああ、あれ、は――！！　そんな――≫	<<...Ahhh, look - over there-!! It can't be-!>>
+264	景次	「どうしたんですか、ユニさんっ！！」	"What's wrong, Yunie!!?"
+265	ユニィ	≪ヴォークスの、足下を……足下、に――≫	<<Look down... Beneath the VORKS...>>
+266	景次	「――――足下？」	"...Down?"
+267	景次	「あれは……子分、たち、か？」	"You mean... those underlings?"
+268		その目から光が消えている。	The light's disappeared from their eyes.
+269		――ということは、バッテリー切れ………………。	Meaning that their batteries are dead...
+270	景次	「まさか――」	"She couldn't have..."
+271	リリ	≪ああ、%D$vl1;そうだ、%D$vl2;あの野郎。%D$vl3;ウチの子分のエネルギーを奪いやがったんだ！≫	<<Yeah - you've got it. That bitch. She drained all the energy from our underlings!>>
+272	ユニィ	≪そんな、%D$vl1;あれだけのエネルギーをこんな短時間で得るには、%D$vl2;相当数の……！！≫	<<Impossible. It would take an awful lot of them to gather such a massive amount of energy in such a short time...!!>>
+273	奏	≪あはははっ！　そうやって、いつまでも守りを固めていなさい。お陰でこちらは狙いを定めやすくなるもの――≫	<<Ahahaha! Feel free to carry on 'bolstering' your defenses. It only makes it easier for me to take aim-!>>
+274	ユニィ	≪なんということを、%D$vl1;私の、%D$vl2;私の子分達をっ！！≫	<<How could you do this to my underlings!!?>>
+275	リリ	≪あのクソ野郎……許せねぇ！≫	<<You bitch... You're not getting away with this!>>
+276	奏	≪さあ、こっちは弾にまだまだ余裕があるの。じっくり、やっていきましょうか≫	<<I've got plenty of ammo left here, so let's take it nice and slow.>>
+277	ユニィ	≪――ッ！！　許せ、ない――ッ≫	<<...!! I won't... let you-!>>
+278	リリ	≪ユニィ、落ち着け、%D$vl1;おまえが行っても何にもなんねーよ！≫	<<Yunie, calm down. You can't do anything by yourself!>>
+279	ユニィ	≪ですが――、このままでは――！≫	<<But, at this rate-!>>
+280		そんな悲痛な叫びが聞こえた、その瞬間――。	The moment I hear Yunie's desperate cry...
+281	志乃パパ	≪うがぁああああ？！≫	<<Gahhhhhh!?>>
+282	志乃	「おとーさんっ！！」	"Dad!!"
+283	奏	「邪魔者がひとつ消えた……これで、また一歩近づいたわ。%D$vl1;人類救済への、ミチが」	"Good riddance... I'm now one step closer to my ultimate goal: humanity's salvation."
+284	魚政	≪おいおいおいおい、マズイマズイぞ！　大丈夫か、巽のぉ！≫	<<Hey, hey, hey! This ain't good! You OK, Tatsumi!?>>
+285	志乃パパ	≪おう、オレァへーきだ……が、ヴォークスは――≫	<<Yeah, I'm fine... But the VORKS...>>
+286	景次	「くそ――」	"Dammit-!"
+287	奏	「さぁ、これでお終いよ」	"All right. This should do it."
+288		ゴゴゴゴと、砲身の中で弾が急加速する音がする。	A deep rumbling emerges from the barrel as the round inside accelerates.
+289		限界まで回転数を上げ、そのまま打ち出すコイルガン――。	It rifles around and around inside the coil gun.
+290		その轟音は、圧倒的な破壊を約束するモノだった。	The noise is so deafening that it seems certain to forebode mass destruction.
+291	鉄次	≪景次、早くポッドをセットしろ！　行くぞ、茱萸子！≫	<<Keiji, hurry up and get the pod ready! Let's go, Kumiko!>>
+292	茱萸子	≪ええ、わかりました！！　このヴォークスを盾にしてでも――！！≫	<<Yes, sir!! I'll use this VORKS as a shield!!>>
+293	奏	「なら、全部粉みじんに吹き飛ばすまでね」	"Then I'll just have to blow it to smithereens."
+294	茱萸子	≪できるものならやってみなさいよっ！！≫	<<I'd like to see you try!!>>
+295	鉄次	≪待て、茱萸子。それは俺が――≫	<<Wait, Kumiko. I'll->>
+296		発射直前の砲口。	The coil gun's about to go off...
+297		その線上に、赤いヴォークスが躍り出た。	...when a red VORKS suddenly appears in the line of fire.
+298	奏	「悪あがきをッ！！」	"It's useless!!"
+299	茱萸子	≪大崎鉄工所の装甲技術を舐めんなぁ――ッ！！≫	<<Don't underestimate Osaki Ironworks' plating technology-!!>>
+300	アルネ	「グミッ、%D$vl1;だめえええええええええええええええええええええええ！！！」	"Gumi, nooooooooooooooooooooooooo!!!"
+301	茱萸子	≪え――≫	<<Huh-!?>>
+302		虹色の光が溢れ、赤いヴォークスが、吹き飛ばされた。	An iridescent beam of light appears to hit the red VORKS, blowing it out of the way.
+303	景次	（――あの、光は――）	(That light...!)
+304		アルネの、あのチカラだ。	It's R-ne's power.
+305		アルネを削るあのチカラで、アルネは茱萸子のヴォークスを弾き飛ばしたのだ。	R-ne's sacrificing part of her body to shove Kumiko's VORKS out of the way.
+306		それはつまり、射線を遮る物が消えたことを意味し――。	And that means there's nothing blocking the coil gun's line of fire anymore.
+307		弾は、マスドライバーに、直撃した。	This time, the bullet smashes straight into the mass driver.

@@ -1,0 +1,224 @@
+0	奏	「ありがとう、景次くん。あなたのお陰で、世界は進化のための無駄な時間を数百年単位でスキップできるわ」	"I'm grateful, Keiji. Thanks to you, the world can skip hundreds of years of progress."
+1	奏	「幼いあなたが願った不治の病の根治、そしてそれを宇宙人が受け入れたこと、アルネを助けたこと――すべてあなたの功績よ」	"You've achieved so much. You've found a cure for every previously untreatable illness - just as you wished for when you were younger. You even gained the cooperation of these aliens, and saved R-ne from them..."
+2	奏	「心の底から褒めてあげるわ。“よくできました”」	"Let me praise you from the bottom of my heart. Well done."
+3		――微笑み。	She smiles.
+4		そう、その顔は俺がよく知る顔だった。	It's a smile I know all too well.
+5		忘れるはずもない、見まがうはずもない、何度も救われてきた微笑みだ。見まがうはずが無い。	There's no mistaking it. I'd never forget that smile - it's saved me so many times. It really %i1is%id her.
+6	景次	「……奏さん」	"...Ms. Kanade."
+7	奏	「ん？」	"Hm?"
+8	景次	「初めて会ってから、今日まで……全部が全部、嘘だったんですか？」	"From the day we met, till just now... Has everything been a lie?"
+9	奏	「まさか。全てが嘘なはずないじゃない」	"Don't be silly. I couldn't have been lying that whole time."
+10	景次	「え――」	"Huh...?"
+11	奏	「誠心誠意、日置奏は働いてきたわ」	"In all sincerity, I, Kanade Hioki, put everything I had into my job."
+12	奏	「人類のために」	"For the sake of humanity."
+13	景次	「――――」	"..."
+14		――ああ、違う。違う違う違う。	...Wait, no. Something's different.
+15		この微笑みは、たしかに俺の知っている奏さんのものだ。	That is the smile of the Kanade Hioki I know.
+16		しかし、瞳が違う。こんな、得体の知れないものじゃなかった。目の前の俺を映すだけの瞳じゃなかった。	Her eyes look different, though. She's never seemed so... unknowable. Right now, she's just staring at me blankly.
+17		あの人の目は、もっと目の前の存在を慈しむような、そんな瞳だった。	There used to be more tenderness to them.
+18	景次	「……どうしちゃったんだよ……奏さん」	"...What happened to you, Ms. Kanade?"
+19	奏	「あなたも理解できないのね。ああ、残念だわ。言葉を重ねれば理解に到達するでしょうけれど、それも無駄な時間よね」	"So you don't understand. Ah, that's such a shame. We might eventually be able to reach an understanding if we keep talking, but that would only be a waste of time."
+20	奏	「まさかここまで懐かれるとは意外だったけれど、それはスパイとしていい仕事ができたという証みたいなものよね」	"I never expected you to get this attached to me, but I guess that proves I did a good job as a spy."
+21	景次	「なにを、ふざけたことを……」	"What the hell are you talking about...?"
+22	奏	「さあ、あなたたち、アルネを連れて行きなさい」	"Come on, guys. Take R-ne away."
+23	子分Ａ	「リョーカイ！」	"ROGER!"
+24	景次	「――奏さんっ！」	"...Ms. Kanade!"
+25	子分Ｂ	「動クナ！　光線銃ガオマエヲ狙ッテイルゾ！」	"DON'T MOVE. YOU'RE WITHIN GUNSHOT!"
+26	景次	「くっ……」	"Kh...!"
+27	志乃	「景くん、ダメ！」	"No, Kei!"
+28	奏	「そうそう、じっとしていてね。愛しい人類に危害を加えたくないけれど――“障害物”なら、容赦はしないわ」	"Good. Stay still, just like that. I don't want to hurt any members of my beloved human race. Any obstacles to my plan, however, must be eliminated."
+29		またあの目だ。やめてくれ、その顔で、そんな目をしないでくれ……。	It's that look again. Stop it. Don't look at me with those cold eyes...
+30		志乃さんがぎゅっと俺の服を掴んでいる。それはまるで彼女の胸の痛みのようで、震えを伴っていた。	Shino is grasping my shirt tight, and shaking so badly I can practically feel the anguish radiating off her.
+31		――無茶をすれば、志乃さんにまで被害が及ぶかもしれない。	If I act recklessly, I might cause harm to Shino as well.
+32		くそ、だからって、アルネが連れて行かれるのを黙って見ていろというのか……っ！	But I can't just stand here and watch while they take R-ne away either, dammit...!
+33	リリ	「――おい、酔っ払い！%D$vl1;　いきなり黒幕気取りで調子に乗ってんじゃねー%D$vl2;ぞ！」	"Hey, ya drunk! Stop pretending that you're some kinda evil mastermind!"
+34	景次	「リリ……？」	"Lily...?"
+35	奏	「黒幕？%D$vl1;　人聞きが悪いわね。%D$vl2;私は人類を正しく導くただの介添人に過ぎないわ」	"Evil mastermind? There's no reason to cast me as the villain. I'm merely guiding humanity onto the right path."
+36	リリ	「うっせぇ、%D$vl1;黙りな。%D$vl2;そんな言葉遊びをしてんじゃねーんだ」	"Shut it. We're not playin' around here."
+37		リリは近くに転がっていたデッキブラシを器用に足で起こし、パシリと手に取った。	Placing her foot on a deck brush lying nearby, Lily skillfully flicks it upright and snatches it.
+38	リリ	「アルネはアタシが%D$vl1;先に狙った獲物だ。%D$vl2;手ぇ出すんじゃねーよ」	"R-ne is %i1my%id prey. I found her first, so you'd better keep your paws off her."
+39	奏	「あらあら、%D$vl1;宇宙海賊が諦めた獲物に未練タラタラね。%D$vl2;で、%D$vl3;そんなデッキブラシひとつでどうするつもりかしら」	"Oh my. I thought you'd given up on that - you're still keeping up the whole 'space pirate' malarkey? And just what do you plan on doing with that brush?"
+40	リリ	「ただのデッキブラシだって思ってるなら、%D$vl1;怪我ぁするぜ？」	"If you think this is just a regular ol' deck brush, you're in for a world of trouble."
+41		リリが手首を捻ると、デッキブラシからロックが外れるような音がして、その柄が３つに分かれた。	With a snap of her wrist, the handle of Lily's brush clicks open, and it splits into three sections.
+42	子分Ａ	「奏サマ、アレハ、[プラズマ,1]光撃三節棍ニモナル防犯用デッキブラシデス！」	"LADY KANADE, THAT DECK BRUSH TRANSFORMS INTO A SELF-DEFENSE WEAPON - IT'S A PLASMA TRIPLE STAFF!"
+43	奏	「はぁ――ほんと、%D$vl1;あなたたちはせっかくのテクノロジーを変なことばかりに使って……」	"Huh!? You guys use all this advanced technology for the weirdest things."
+44	リリ	「そうかい？%D$vl1;　――%D$vl2;ふぅ！」	"Ya think so? ...Hyah!"
+45	子分Ｃ	「アギャ！？」	"ACK!?"
+46		リリがデッキブラシを振り回し、近くの子分を遠慮なく吹っ飛ばした。	Lily swings the deck brush around, sending one of the underlings flying.
+47	リリ	「見たか？%D$vl1;　今、こうして掃除の役に立ってんだろ。%D$vl2;次はテメーだ、%D$vl3;このクソ乳がぁッ！」	"Ya see that? This thing's mighty useful for gettin' rid of garbage. You're next, Blubber Tits!"
+48	奏	「やってしまいなさい」	"Deal with her."
+49	子分Ａ	「リョーカイ！」	"ROGER!"
+50	リリ	「に゛ゃぁっ？！」	"Meow!?"
+51	景次	「リリッ！」	"Lily!"
+52	ユニィ	「リリ様っ！？」	"Lady Lily!?"
+53		ユニさんと俺はリリに駆け寄り、そっとその身体を抱き起こした。	Yunie and I rush to Lily's side, and help her sit up.
+54	リリ	「うぅ……」	"Ugh..."
+55	ユニィ	「リリ様……よかった、%D$vl1;気を失ってるだけで、%D$vl2;心臓は動いてますね」	"Lady Lily... Oh, good. She's lost consciousness, but it appears that she's still got a pulse."
+56	景次	「そっか……」	"I see..."
+57	奏	「安心しなさい。今のは警告よ、%D$vl1;命までは奪わないわ。%D$vl2;でも、%D$vl3;次は手加減なしで撃たせるわよ？」	"Don't worry. That was just a warning - I'm not going to snuff her out just like that. If you try any more funny business, though, I won't hold back - you hear?"
+58	奏	「だから茱萸子ちゃんも、%D$vl1;拾ったデッキブラシで変な気を起こそうと思わないことね」	"So, Kumiko, dear - put down that brush, and don't go getting any silly ideas."
+59	茱萸子	「はぁ……%D$vl1;ハイハイ、%D$vl2;降参降参」	"...*sigh* All right, all right. I surrender."
+60		拾い上げた三節棍デッキブラシを捨て、茱萸子が手をあげる。	Kumiko throws the triple staff brush on the floor, and raises her hands.
+61	奏	「そうそう、%D$vl1;結局は無駄な抵抗なのだから、%D$vl2;最初から素直にしたがっておくべきよ」	"Right, right. Resistance is futile, so just sit back and listen to me. It's for your own good."
+62	ユニィ	「これは、どういうことですか。%D$vl1;子分達は絶対に主人であるリリ様を撃てないようプログラムされていて、%D$vl2;プロテクトも相当厳重に施されています」	"What is the meaning of this? The underlings were programmed never to harm Lady Lily, their master - and I installed some rather powerful anti-virus software, too."
+63	ユニィ	「突破するのは地球人の技術レベルでは到底無理なはずで――。%D$vl1;……まさか！」	"It should have been impossible to crack into them using Earth technology... Wait!"
+64	奏	「そう、%D$vl1;ララが撃ち墜とした宇宙警察――%D$vl2;『[シャーク,1]赦悪』の使っていた技術の流用よ」	"Right. I borrowed this tech from the space police - that SHARKS agent Lala shot down."
+65	ユニィ	「あなたたちがそこまで我々の技術を使いこなしていたとは%D$vl1;……正直、%D$vl2;予想外でした」	"I can't believe you've acquired such an astonishing command of our technology... This is truly unexpected."
+66	奏	「我々人類は応用力に優れているの。%D$vl1;フラクタリウムを始めとする、%D$vl2;数々の有用な資源に頼って技術を積み上げてきただけのあなたたちとは違ってね」	"You're entirely reliant on natural resources such as fractalium to sustain your technology. But, unlike you, we humans are practical creatures."
+67	奏	「けれど、%D$vl1;こうしてフラクタリウムの塊を入手できたことにより、%D$vl2;人類は一気にステップアップするわ」	"With just one little nugget of fractalium, humanity will be able to make a giant leap forward."
+68	奏	「あらゆる病を克服し、%D$vl1;寿命を消し去り、%D$vl2;ゆくゆくは宇宙に版図を広げる――%D$vl3;アルネはその大事な大事な足がかり……%D$vl4;ふふふっ」	"We'll overcome sickness and death, and expand into space - and R-ne is a crucial foothold on the ladder to success. Heh heh heh."
+69	景次	「宇宙へ……？」	"Into space...?"
+70	奏	「ええ、%D$vl1;赦悪のもたらした技術解明は進んだものの、%D$vl2;どうしてもこの星にある物質では、%D$vl3;その装置を動かす燃料となり得なかったの」	"Yes. The SHARKS may have delivered us technological enlightenment, but the resources available on this planet aren't quite sufficient to fuel their technologies."
+71		もたらした……？　墜ちた宇宙船から勝手に引き上げたものを“もたらした”だって？	"Delivered us"...? Didn't she just %i1plunder%id the spaceship that crashed here?
+72		どこまで自分本位な考え方なんだ……。	What a self-centered way of thinking...
+73	奏	「やはり、%D$vl1;フラクタリウムを前提とした装置だもの、%D$vl2;代替物では思ったような結果は得られなかったわ」	"Everything was designed to run on fractalium. Our experiments with substitute materials didn't yield any results."
+74	奏	「だからこそ、%D$vl1;私は喜びに震えている。%D$vl2;この１０年以上、求めていた物質が、%D$vl3;生きている燃料が手に入ったのだから！！」	"That's why I'm positively shaking with excitement. The fractalium I've been craving for over a decade - this incredible, living fuel - has finally fallen into my hands!!"
+75	景次	「生きている――燃料」	"Living... fuel."
+76	奏	「そう、%D$vl1;フラクタシルなどという出涸らしではない、%D$vl2;純粋な生きている燃料」	"Right. This is no second-rate fractacil - this is the real deal."
+77	奏	「自己増殖を繰り返す、終わりなきエネルギー資源！%D$vl1;　フラクタリウムの[シンギュラリティ,2]特異点――%D$vl2;アルネ！」	"Through self-replication, it can become an endless source of energy! The fractalium singularity: R-ne!"
+78	奏	「最高、最高よ――あああ、%D$vl1;堪らない！%D$vl2;　なんて美しい存在なの！」	"This is the best. Ahh, I just can't get enough of it! It's so beautiful!"
+79	ユニィ	「自己増殖……？%D$vl1;　フラクタシルではなく、%D$vl2;フラクタリウムを……？」	"Self-replication? Generating more fractalium, not fractacil?"
+80	奏	「ふふふ、%D$vl1;馬鹿で間抜けな宇宙海賊。%D$vl2;彼女が“意志”を持っている時点で、%D$vl3;その可能性に気付くべきだったのよ」	"Heh heh heh. You silly, little, half-witted space pirate. You should've become aware of that possibility the moment you learned that she has a 'will' of her own."
+81	ユニィ	「先入観による、%D$vl1;見落とし……%D$vl2;私としたことが……」	"That was an oversight on my part. It speaks of my own... preconceptions..."
+82	茱萸子	「つまり、%D$vl1;研究所とやらは、%D$vl2;アルネを自分たちの目的のために犠牲に%D$vl3;しようとしてるんだよね？」	"In other words, you people at the lab plan on sacrificing R-ne in pursuit of your own goals?"
+83	景次	「ああ、アルネを食い物にする気だ」	"Yeah, they really want to suck her dry."
+84	奏	「ふふふ、%D$vl1;食い物――言い得て妙ね、%D$vl2;景次くん」	"Heh heh heh. 'Suck her dry'...? That's a good way of putting it, Keiji."
+85		彼女は動かないアルネの頬をひと撫でして――。	R-ne lies motionless as Ms. Kanade caresses her cheek.
+86	奏	「この子ひとりの犠牲で人類は進化するの。%D$vl1;安い代償と思わない？」	"This one girl's sacrifice will bring about the next step in humanity's evolution. Not a bad deal, don't you think?"
+87	景次	「……あんた、本気か？　ふざけるなっ！」	"As if! Are you for real?"
+88	奏	「おっと、%D$vl1;動かないでね。%D$vl2;せっかく長い年月をかけて助けてあげた景次くんを、%D$vl3;撃ちたくないの」	"Whoa there. Don't move a muscle. I don't want to end up shooting you, having cared for you all these years."
+89	奏	「自分の作品を壊すような芸術家でもないんだから、%D$vl1;少し気に入らない言動をしたぐらいで傑作を砕きたくはないわ」	"Don't try anything funny. No artist wants to destroy their own work - and I certainly don't intend on trashing my greatest masterpiece."
+90	景次	「このぉ――黙れッ！」	"You... Shut up!"
+91	リリ	「ハン、%D$vl1;よく言うぜこの盗人共が、%D$vl2;どうせ誰ひとり無事に帰すつもりは%D$vl3;ないんだろ」	"Hmph! That's rich, you thief! You were never planning on lettin' us go unharmed, were you?"
+92	景次	「リリ、気がついたのか。大丈夫か？」	"Lily, you're awake. Are you OK?"
+93	リリ	「ああ……%D$vl1;テメェの手下に噛まれてザマァないけどね。%D$vl2;アレぐらい、%D$vl3;どうって事ないさ」	"Yeah. I must look real pathetic, gettin' myself bit by her lackeys like that, but it's nothing really."
+94	ユニィ	「リリ様、%D$vl1;どうぞ掴まってください」	"Lady Lily, please hold on to me."
+95		足がフラついてるリリを、ユニさんが支える。	Yunie props Lily up, as she's a little shaky on her feet.
+96		それを眺めていた白衣の彼女は、肩を大きく落として――。	Having watched this scene unfold, the woman in the white lab coat shrugs.
+97	奏	「はぁ……%D$vl1;海賊と一緒にしないで。%D$vl2;私たちはあくまで人類のために頑張っているの。%D$vl3;あなたたちは、%D$vl4;あとでちゃんと全員五体満足で帰してあげるわ」	"...*sigh* Don't lump me in with you and your pirate comrades. We're working hard for the sake of humanity here. I'll let all of you go later, safe and sound."
+98	景次	「……どういう意味だ？」	"...What do you mean?"
+99	奏	「彼を押さえて。%D$vl1;あと、アレ、%D$vl2;貸してくれる？」	"Keep him under control - and pass me that."
+100	子分Ａ	「リョウカイ。ソノガキヲ、拘束ダ！」	"ROGER. RESTRAIN THE KID!"
+101	子分Ｂ	「拘束！　拘束！」	"RESTRAIN HIM! RESTRAIN HIM!"
+102	景次	「やめろ、触るなっ！」	"Stop! Don't touch me!"
+103	子分Ｃ	「動クナ！　消シ炭ニナリタイノカ！？」	"DON'T MOVE! OR DO YOU WANT TO BE BURNED TO A CINDER!?"
+104	景次	「――――」	"..."
+105		銃を突きつけられ、大人しくロボのアームで四肢を拘束される。	With their plasma guns pointed at me, I have no choice but to stay still while the underling robots bind my hands and feet together.
+106		こう見えてもさすがはロボ、身動き１つ出来ないほどがっちりと固定されてしまう。	Those little guys are stronger than they look; they're tying me up so tight I can hardly move a muscle.
+107	志乃	「ちょっと、無事に帰すって言ったじゃないですかっ！！」	"Hey, didn't you say you'd let us go!!?"
+108	奏	「そうよ。%D$vl1;そのための準備をしてるだけよ――アレ、%D$vl2;貸して」	"I will. I'm just making the necessary preparations. Give me that."
+109	子分Ａ	「――コチラデス」	"HERE YOU GO."
+110		子分ロボが箱を差し出した。白衣の彼女はそれを受け取り、中身を取り出して見せた。	The underling holds out a box. The woman in the lab coat takes it, and opens it to show us the contents.
+111	志乃	「――――っ」	"...!"
+112	景次	「――注射器？」	"...Syringes?"
+113	奏	「そう、%D$vl1;景次くんはよく知ってるでしょう？」	"Right. You know what this means, don't you, Keiji?"
+114	景次	「知っている……？　なんのことだ？」	"Know... what? What are you talking about?"
+115	茱萸子	「ちょっと、%D$vl1;景次に何する気っ？！」	"Hey, what're you gonna do to Keiji!?"
+116	子分Ａ	「動クナ！　変ナ動キヲ見セレバ、撃ツゾ？」	"DON'T MOVE. ANY SUDDEN MOVEMENTS, AND I'LL SHOOT."
+117	茱萸子	「このぉ――っ！」	"You little...!"
+118		子分ロボたちに銃を突きつけられ、苛立つ茱萸子に志乃さんが寄り添う。	Shino slowly shifts across to sit next to Kumiko, who's getting increasingly annoyed with the underlings pointing their guns at her.
+119	奏	「安心しなさい。%D$vl1;命に関わるような薬ではないわ。%D$vl2;成分はパタロテオトキシンよ」	"Don't worry. This drug isn't life-threatening. It just contains a little pataloteotoxin."
+120	茱萸子	「……ユニィ、%D$vl1;知ってる？」	"...Yunie, any idea what that is?"
+121	ユニィ	「ニャーニャー剤の原料――%D$vl1;マタタビェクサから採れる成分です」	"It's the active ingredient in the Meow Meow Drug, extracted from plants of the Nepetaxa genus."
+122	リリ	「つまり、%D$vl1;あの注射器の中身は、%D$vl2;記憶を消す薬ってワケだ……」	"That drug'll erase your memories, in other words..."
+123	志乃	「記憶を、%D$vl1;消す？%D$vl2;　そんな薬を、%D$vl3;ララさんは景くんに使ったってコト？」	"It erases your memories? Is it similar to the thing that Lala used on Kei?"
+124	景次	「――――記憶を、消す――」	"It erases... memories..."
+125	奏	「ええ、%D$vl1;記憶を全部消させてもらうわ。%D$vl2;ここ半年ほどの記憶、全てをね」	"Yes. I'll have to get rid of all your memories of the past half-year."
+126	奏	「ごめんなさい、%D$vl1;本当はもうちょっと期間を決められればいいのだけれど、%D$vl2;悔しいことに今の私たちの技術じゃ、%D$vl3;ララの使った技術を使いこなせないわ」	"I'm sorry - to be honest, I'd prefer to erase a more specific time period. Unfortunately, though, we don't have sufficiently advanced technology to do what Lala did to you."
+127		カツカツ、と注射器を指で弾きながら空気を抜きつつ――。	She takes firm hold of a syringe, and starts expelling the air from it as she speaks.
+128	奏	「記憶は人を人たらしめる最も大事な聖域の１つ。%D$vl1;コントロールするのは相当に難しい」	"Our memories are such sacred things - one of the few things that really makes us human. They're incredibly difficult to control."
+129	奏	「でも安心して、%D$vl1;アルネが手に入ったし、%D$vl2;こうしてたくさんの宇宙海賊のロボットという、%D$vl3;未知のテクノロジーも手に入った」	"No need to worry, though. I've successfully obtained R-ne, and with it I've acquired plenty of previously unheard-of technology - like these little robots the space pirates use."
+130	奏	「きっと薬もすぐに改良されて、%D$vl1;全人類がその恩恵を受け、%D$vl2;心安らかに記憶を消せる――」	"I'll be able to refine this drug in no time too, I'm sure. And then all of humanity can benefit from it, and people will be able to erase their memories quite safely whenever they wish."
+131	奏	「――光栄なことに、%D$vl1;景次くん達はその礎になれるの」	"Keiji, you should feel honored that you're able to help lay the foundations for this new world."
+132	景次	「俺を、モルモットにする気か」	"You're using me as a guinea pig?"
+133	奏	「まさか、%D$vl1;臨床実験は既に済んでるわ。%D$vl2;大事な人類を、%D$vl3;無闇に減らしたりするものですか」	"Of course not. The clinical trials are already completed. You really think I'd risk the life of any human being - any of my precious humans?"
+134		臨床実験は済んでいる――なぜ、そんなことを普通の顔で言えるんだこの人はっ。	She's conducted clinical trials... How can she say something like that with such a neutral expression?
+135		だってそれはもう、実際にその薬を打たれた人間がいるということだろう？	That means that some people have already been administered the drug, right?
+136		なのになぜ、そんな普通の顔で――。	How can she be so calm about this...?
+137	奏	「“なぜ？”って、%D$vl1;不思議そうな顔ね。%D$vl2;でもね、至極単純なこと。%D$vl3;記憶こそが人を蝕むの。心を病ませるの」	"You're wondering why, aren't you? Why I'm doing this. You look so puzzled, but it's actually rather simple. Memories gnaw away at people - and they can end up bringing you to ruin."
+138	奏	「だから景次くん、%D$vl1;いっそのこと、貴方の記憶を全て消してあげましょうか？%D$vl2;　アルネだけじゃなくて、ご両親を失った記憶に関すること全て」	"Keiji, don't you think it'd be better if you could just delete all those troublesome memories? Not just your memories of R-ne, but also of losing your parents."
+139	景次	「やめろ――」	"No..."
+140		彼女が過去の告白を利用する。	She's using the things I've confessed to her in the past.
+141	奏	「そうすれば、%D$vl1;あなたのトラウマは解消されるかもしれない。%D$vl2;機械に触れる度に気持ちが悪くなる人生なんて嫌でしょう？」	"If that were to happen, you'd be free of all your trauma. You don't want to feel nauseous whenever you touch a machine for the rest of your life, do you?"
+142	景次	「やめてくれ――」	"Please, don't..."
+143		あのときと同じ、本気で俺を救おうとする、あの笑顔で。	The smile on her face is exactly the same as the one she wore when she first reached out to me.
+144	奏	「そう、楽にしてあげる。%D$vl1;あなたを、新品にしてあげる。%D$vl2;ちゃんとした人間に戻してあげる」	"Yes, I'll make you feel better. I'll make you as good as new. I'll turn you back into a perfectly healthy human being."
+145	奏	「人類として進化しましょう？」	"Don't you want to evolve alongside the rest of the human race?"
+146	景次	「うるさい、黙れ！　やめろ、やめろって言ってんだろ！！」	"Shut up! Shut up! Please - don't do it!!"
+147		奏さんが俺の腕をアルコールで消毒し、針の先を腕にあてがった。	Ms. Kanade disinfects my arm with some rubbing alcohol, and lightly presses the tip of the needle against my skin.
+148		――冷たい。	It's cold.
+149	景次	「やめろ、やめてくれ、奏さんっ！」	"No, stop! Please, Ms. Kanade!"
+150	奏	「そうね……この注射のあと、半月ほど行方不明になってもらうわね」	"Let's see... After I give you this shot, you'll go missing for about half a month."
+151	奏	「ストーリーとしては、アルネのお迎えが来て、その宇宙人にアルネを連れ去られてしまった」	"The cover-up story will be that you were abducted by aliens, here to retrieve R-ne."
+152	奏	「その時に景次くん達は記憶を全部消された。私自身は記憶を消される前にみんなを連れて逃げ出した――」	"They also erased all of your memories, but I managed to rescue you all and escape before they could erase mine."
+153	奏	「――こんなかんじかしら。まあ、適切に私が証言するわ」	"...Or something like that? Anyway, I'll come up with a suitable testimony."
+154	志乃	「そんなふうにわたしたち全員の記憶を消して、%D$vl1;自分だけ助かったなんて――%D$vl2;そんな都合のいい話、%D$vl3;町のみんなは誰も信じない！」	"So we all got our memories wiped, and you were the only one to escape safely? There's no way the people in town will believe such a fishy story!"
+155	奏	「そうかしら？%D$vl1;　ぽっと出の宇宙人と、%D$vl2;何年間も町に通ってひとりの青年の心を救った私――%D$vl3;どっちが信用されると思う？」	"I wonder about that. It's their word against mine - these random aliens, and me, a regular visitor to Hanma Town, and a certain young man's guardian angel. Who do you think people will believe?"
+156	志乃	「それ、%D$vl1;は――」	"Um..."
+157	景次	「奏さん。もうやめてくれ！　どうしちゃったんだよ、あの優しかった奏さんはどこに――」	"Ms. Kanade, please stop this already! Are you out of your mind? You used to be so nice-"
+158	奏	「ふふ、%D$vl1;私はずっとまともよ？%D$vl2;　昔からね」	"Heh heh, I've been this way the whole time, you know?"
+159	奏	「ああ……そっか、%D$vl1;またいつものように過去に苦しめられてるのね。%D$vl2;可哀相な景次くん」	"Oh... I see. Your past is still causing you grief. Poor Keiji."
+160		彼女は、俺の頬を撫で――。	She caresses my cheek...
+161	奏	「怖がらないで、大丈夫。怖かったことも、苦しくなる原因も全部忘れるから」	"Don't be afraid. It'll be OK. You'll forget all the frightening things you've been through - anything that's ever caused you fear."
+162	奏	「元の私たちの関係に戻りましょ？」	"Let's go back to the way we were before."
+163		――針の先が、皮膚を突き破った。	The needle pierces my skin.
+164	奏	「大丈夫、宇宙人に弄ばれた心の傷は、また私が治してあげるから」	"It's OK. I'll heal all of the wounds those nasty aliens inflicted upon your heart."
+165	景次	「――――」	"..."
+166		ああ――だめだ、この笑みは奏さんだ。	Ah, no... That smile really is Ms. Kanade's...
+167		そして、その瞳が宿す狂気は、もはや俺の言葉なんて届かないと確信する。	But the madness in her eyes tells me that my words aren't reaching her anymore.
+168		針が血管に到達する。	The needle enters my vein.
+169	奏	「じゃあね。景次くん。%D$vl1;バイバイ」	"This is it, Keiji. Bye bye."
+170	景次	「やめろ、やめてくれ、頼む、記憶を消さないでくれ、奏さんっ！」	"No, stop! Please, don't erase my memories, Ms. Kanade!"
+171		声の限り叫ぶが、彼女は撫でるように注射器の尻に指を添え――。	I scream at the top of my lungs, as she gently lays her finger on the plunger of the syringe...
+172		――突然の轟音と震動。	Suddenly, there's a thunderous roar, and a violent tremor.
+173	志乃	「きゃああああっ！！？」	"Eeeeeeeek!!?"
+174	奏	「何事っ？！」	"What's going on!?"
+175	子分Ａ	「不明、タダイマ分析中ッ！」	"IT'S UNCLEAR. ANALYZING NOW!"
+176	茱萸子	「な、なに？%D$vl1;　この音、爆発？%D$vl2;　ちょ、どっかから撃たれた？」	"W-what? What was that sound? An explosion? Are we under attack?"
+177	ユニィ	「いえ、違います、%D$vl1;これは――」	"No, you're mistaken. It's-"
+178	リリ	「――ヴォークス、か？%D$vl1;　ヴォークスが降ってきたのか？」	"...A VORKS? Did a VORKS just fall from the sky?"
+179	景次	「アルネ……か？」	"R-ne...?"
+180		この光景には覚えがある。	I remember this happening before.
+181		前に商店街で、大量の荷物を運ぶためだけにアルネがヴォークスを呼び出したことがある。	R-ne once summoned the VORKS to help us carry our bags, after we'd been out shopping.
+182		けれど――。	However...
+183	アルネ	「…………」	"..."
+184		アルネはぐったりとしたまま、子分達に担がれて身動き１つしていない。	R-ne is exhausted, and still lying motionless under the guard of the underlings.
+185		じゃあ、どうして――？	Then how...?
+186	志乃	「わわ、ちょ――？！」	"Wah! Wait-!"
+187	リリ	「ふにゃあああ？！」	"Fnyaaaaaah!?"
+188		ヴォークスが、志乃さん達を抱え、ついで子分ごと俺を捕まえる。	The VORKS picks up Shino and the others, before also grabbing me, together with the underlings who'd been restraining me.
+189	景次	「ちょ、え――？！」	"Wait, what-!?"
+190	アルネ	≪逃げて、ケージッ！！≫	<<Run away, Kayjee!!>>
+191	茱萸子	「この声は――あるねんっ？！」	"That voice... R-nen!?"
+192		スピーカーから発せられたのは、作業場で何度も聞いたあの声だった。	The voice coming from the speakers is a familiar one - we've heard it echo through the workshop countless times.
+193		同時、ヴォークスの腰に備え付けられたウィンチが巻かれる音がする。	At that moment, I hear the winch that's fitted to the rear of the VORKS winding back up.
+194		見れば、ワイヤーが外に繋がっていた。	When I take a look, it's clear that the cable's connected to something outside.
+195	奏	「どうしてアルネが？！　今、身体の自由は奪っているはず……！！」	"How can R-ne be doing this!? She shouldn't be able to move at all right now...!!"
+196	子分Ａ	「カナデ様、ゴ命令ヲ」	"LADY KANADE, YOUR ORDERS PLEASE."
+197	奏	「そんなもの、%D$vl1;全員逃がさず、%D$vl2;捕らえるに決まってるでしょう！！」	"Can't you figure it out for yourselves!? Seize them, of course! Don't let a single one of them get away!!"
+198	アルネ	≪みんな、しっかり掴まって――%D$vl1;脱出する！≫	<<Everyone, hold on tight... Get out of here!>>
+199	景次	「掴まれって――待て、おまえも一緒に――」	"...'Hold on tight'? Wait, what about you-!?"
+200	志乃	「そうよ、%D$vl1;アルネちゃんも一緒じゃなきゃ――」	"Yeah, we can't leave without you, R-ne!"
+201	アルネ	≪――ッ！　わかった、%D$vl1;やってみる≫	<<...! OK! Will try.>>
+202		アルネ自身はまだ子分達に捕まったままだ。	R-ne is still in the underlings' clutches.
+203		ヴォークスがそちらに向きなおろうとすると――。	The VORKS makes to turn around and grab her, but then...
+204	奏	「そうはさせない%D$vl1;わっ」	"I can't allow that!"
+205		白衣の彼女が、手のひらをこちらに向けたかと思うと、握る仕草をした。	The woman in the lab coat reaches out toward us, and clenches her fist.
+206	奏	「――ふんッ%D$vl1;！！」	"...Hmph!!"
+207	アルネ	「？！！！」	"...!!?"
+208	茱萸子	「嘘――なに今の……ヴォークスが、%D$vl1;凹んだ？」	"No way-! What was that? There's a dent in the VORKS!"
+209	奏	「大人しく投降しなさい。%D$vl1;次は、スクラップにするわよ」	"Come on, behave yourselves and surrender, before I go ahead and reduce you to scrap."
+210	景次	「くそ、なんだ――なんなんだよ、今のはっ！　あんた本当にどうしちまったんだ！」	"Dammit-! What the hell is this!? Seriously, what's wrong with you!?"
+211	奏	「警告を無視しないで。%D$vl1;行くわよ？」	"I warned you - I'll really do it. Prepare yourselves!"
+212		と、再び腕を掲げる奏さん。	Ms. Kanade raises her hand again.
+213	アルネ	≪――ダメ。%D$vl1;やっぱりもう逃げてっ！≫	"...I can't. Quickly, hurry up and escape!"
+214	景次	「なんだと？　待て、よせ、アルネ――！」	"What? Wait! Stop! R-ne-!"
+215	アルネ	（じゃあね、ケージ。ぼーくす、%D$vl1;頼んだよっ！）	(Bye bye, Kayjee. VORKS, please!)
+216	景次	「――――！」	"...!"
+217		アルネと目が合った。	My eyes meet R-ne's.
+218		決意をたたえたその輝きを見た、その瞬間――。	I notice a steely spark in her eyes...
+219		――ぐい、と身体が引っ張られる感触。	...and, in the same moment, I'm hauled suddenly away.
+220		ワイヤーが高速で巻き取られていく。	The cable begins winding up at full speed.
+221		風切りの音と共に、視界が引っ張られていく――。	With a big 'whoosh,' we soar up into the air, and the world is torn out of sight.
+222	景次	「アルネェェェェェェェェェェェェェッ！」	"R-neeeeeeeeeeeeee!"
+223		遠ざかるその姿に、俺は思わず大声で叫んでいた。	I let out an inadvertent scream, as I watch her disappear into the distance.

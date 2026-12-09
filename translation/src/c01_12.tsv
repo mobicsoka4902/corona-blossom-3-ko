@@ -1,0 +1,321 @@
+0		轟音が去り、残ったのは静寂だった。	The noise dies down; silence is all that remains.
+1		その中を、一筋の煙が立ち上っていく。	A plume of smoke rises from amid the chaos.
+2		破壊の証明を立てるような、絶望ののろしが。	It's a signal of destruction - of despair.
+3		その場に居る誰もが、呆然とソレを見上げていた。	Everybody witnessing the scene just stands there, dumbfounded.
+4	景次	「…………」	"..."
+5	アルネ	「…………」	"..."
+6	志乃	「そん、な……」	"This... can't be..."
+7	茱萸子	「うそ……」	"No way..."
+8		マスドライバーの、射出装置。	The mass driver's launch mechanism.
+9		脱出ポッドを第一宇宙速度まで加速させるための、装置。	The device that's supposed to help the pod accelerate, and allow it to reach escape velocity.
+10		アルネを、宇宙へと送る、唯一の装置。	The only device %i1on Earth%id that could have sent R-ne back to space.
+11		それが、壊れた。	And it's broken now.
+12	奏	「うふふふ、ふふふふっ、ふははははは！！！　%D$vl1;やった、やったわ！　壊れた！　忌まわしい空への架け橋はここに崩れ去ったわ！」	"Heh heh heh, heh heh heh heh! Bwahahahaha!!! I did it, I actually did it! I broke it! That abominable gateway to space has finally crumbled!"
+13	奏	「これで、アルネは帰れなくなった。そう、アレはこの[ほし,1]惑星のために――人類のための、礎となるのは決まっていたことなのよ」	"R-ne can't leave now! She's going to be the foundation of this planet's future - of humanity's future."
+14	奏	≪さあ、%D$vl1;アルネ、%D$vl2;観念してこちらにおいでなさい。%D$vl3;そうすれば、%D$vl4;ここにいる全員を助けてあげるわ≫	<<Come, R-ne. Surrender - come to me. If you do, I'll spare the lives of everyone here.>>
+15	景次	「…………」	"..."
+16		勝ち誇った声が、呆然とする誰しもの間をすり抜けていく。	Ms. Kanade's voice, elated with success, cuts through the crowd.
+17	アルネ	「ケージ……%D$vl1;アルネ、アルネ……%D$vl2;ごめん、%D$vl3;チカラを、使った……」	"Kayjee... R-ne's... R-ne's sorry. I used my powers..."
+18	景次	「記憶は――？」	"Your memories...?"
+19	アルネ	「え？」	"Huh?"
+20	景次	「記憶は使ったのか？」	"Did you use up any memories?"
+21	アルネ	「……ううん、%D$vl1;それはヘーキ」	"...No, they're fine."
+22	景次	「じゃあ、もう二度と使うな。約束だ」	"OK, then don't use your powers again. Promise?"
+23	アルネ	「…………でも、%D$vl1;ケージ、もう、%D$vl2;アルネは帰れない」	"...But Kayjee, R-ne can't go home anymore."
+24	景次	「――――それでも、だ。使うな」	"...Just don't use them. No matter what."
+25	アルネ	「……うん」	"...OK."
+26	志乃	「アルネちゃんっ……！！」	"R-ne...!!"
+27	アルネ	「シノ……」	"Sheeno..."
+28	志乃	「大丈夫、アルネちゃん？」	"R-ne, are you all right?"
+29	アルネ	「Ｊａ．%D$vl1;アルネは無事だけど……」	"Ja. R-ne is fine, but..."
+30		その視線は、破壊されたマスドライバーに注がれる。	She turns to look at the broken mass driver.
+31		手折られた宇宙への翼。	She might've flown to space on those wings, but they've been clipped.
+32	景次	「……………………あっけなさ過ぎるだろう」	"...It can't just end like this."
+33	奏	≪さあ、%D$vl1;もうすこししんみりする時間をあげたいところだけれど、%D$vl2;私にも時間が無いの≫	<<I'd like to give you some more time to mourn, but sadly, I don't have all day.>>
+34	奏	≪もうすぐ――%D$vl1;半時もすれば、%D$vl2;ここに研究所の回収部隊が来るわ。%D$vl3;それまでに私に投降しなさい≫	<<Soon - in about half an hour - the laboratory's recovery crew are going to arrive. I recommend that you surrender before they get here.>>
+35	奏	≪そうすれば、%D$vl1;アルネ、%D$vl2;この町のみんなの命を保証するわ。%D$vl3;そして、%D$vl4;記憶も消しはしない≫	<<If you behave yourself, R-ne, I guarantee that the people of this town will go unharmed. I won't erase their memories either.>>
+36	アルネ	「…………%D$vl1;断ると？」	"...What if I refuse?"
+37	景次	「アルネ、耳を貸すな」	"R-ne, don't listen to her."
+38	奏	≪ふふ、%D$vl1;回収部隊はその名の通り痕跡も残さずに全てを回収するわ。%D$vl2;そう、%D$vl3;全員の記憶すらね――≫	<<Heh heh. As the name implies, the recovery crew will 'recover' any traces of what happened here - including everyone's memories...>>
+39	アルネ	「記憶を――全部……」	"All their... memories..."
+40	景次	「アルネ、聞くんじゃない！」	"R-ne, just ignore her!"
+41	アルネ	「でも、ケージ！%D$vl1;　ここでアルネが投降すれば――%D$vl2;みんな、助かる」	"But Kayjee! If R-ne surrenders, everyone will be safe!"
+42	景次	「そんな保証はどこにもない！！」	"There's no guarantee that she'll keep her word!!"
+43	アルネ	「でも――」	"But-!"
+44	リリ	≪ケージの言うとおりだぜ、金属娘≫	<<Keiji's right, Little Miss Metal.>>
+45	景次	「リリ――？」	"Lily...?"
+46		ヘッドセットから聞こえたその声の主を探すと――。	I look around for the owner of the voice that just sounded through my headset.
+47	奏	「――？！！」	"...!!?"
+48		べっちょりと、白衣の彼女の顔に付着したソレは――。	Something sticky hits the woman in the white lab coat in the face, with a loud 'splat.'
+49	奏	「――あああ、いやぁああああ、ベトベト――！！」	"...Ahhhh! Noooooooo! It's all sticky-!!"
+50	リリ	≪よくも子分達を利用してくれたな、%D$vl1;それはお返しだクソ天使≫	<<That's what you get for abusing our underlings, you angel bitch.>>
+51	奏	「くそ、%D$vl1;この粘菌――！%D$vl2;　あの宇宙海賊か！%D$vl3;　あの忌々しい――%D$vl4;あああああああああっ、%D$vl5;苦しい――」	"Shit, that slime-! It's the space pirates! You disgusting-! Ahhhhhhhhh! It burns-!"
+52	景次	「リリが……狙撃したのか？」	"Lily... Did you snipe her?"
+53	リリ	≪ったく、%D$vl1;調子に乗って顔出して演説してんだぜ？%D$vl2;　狙えって言ってるようなもんだろ≫	<<Heh, as soon as she left the VORKS to perform her little piece, she was a sitting duck.>>
+54	景次	「良くやったリリ！」	"Good job, Lily!"
+55	リリ	≪おい、%D$vl1;野郎共、%D$vl2;そのクソ天使をふん縛れ！！≫	<<C'mon guys, tie 'er up!!>>
+56	子分Ｃ	「ニャン・ニャー！%D$vl1;　粘菌マミレニ、シテヤル！」	"MEW MEOOOOW! LET'S COVER HER IN SLIME!"
+57	奏	「いや、%D$vl1;やめ、%D$vl2;やめ――%D$vl3;あああああっ！！%D$vl4;　とけ、%D$vl5;溶けるっ！！%D$vl6;　ああああっ！！」	"No, stop, stop-! Ahhhhh!! M-my clothes are melting!! Ahhhhh!!"
+58		苦しんでいるベルティエルが、子分達によって取り押さえられる。	Some underlings hold the struggling Beltiel back.
+59		それを見届けた俺たちには、次の問題が待っていた。	As we look on, the next problem dawns on us.
+60	茱萸子	≪でも、景次……%D$vl1;どーすんの？%D$vl2;　マスドライバーがこれじゃあ、%D$vl3;あるねんは……≫	<<But Keiji... What're we gonna do? With the mass driver in this state, R-nen can't...>>
+61	アルネ	「…………」	"..."
+62	景次	「…………そうだな……」	"Let's see..."
+63		どうすればいい？　いや、そもそも、なにができるって言うんだ？	What should we do? %i1Can%id we even do anything?
+64	ユニィ	≪景次様！%D$vl1;　リリ様！%D$vl2;　レーダーに無数の反応がっ！%D$vl3;　天使が言っていた援軍は本当です！≫	<<Master Keiji! Lady Lily! The radar's picking up an awful lot of pings here! The angel wasn't lying about those reinforcements!>>
+65	景次	「！！」	"...!!"
+66	リリ	≪ったく、%D$vl1;本当になりふり構ってられないってことか、%D$vl2;どうする、%D$vl3;ケージ！≫	<<Sheesh, looks like we're gonna have to pull everything outta the closet. What's the plan, Keiji!?>>
+67	景次	「どうするって――」	"Don't ask me-!"
+68		援軍が来る？　そんなのがわかったところで、もう、マスドライバーは……。	The lab's people are on their way? So what? That doesn't change the fact that the mass driver is...
+69	景次	「…………」	"..."
+70	志乃	「景くん」	"Kei."
+71	景次	「志乃さん……？」	"Shino...?"
+72		彼女は呆然としている俺の手を握りしめ――。	I'm still dumbstruck, but Shino squeezes my hand tight.
+73	志乃	「景くん。%D$vl1;アルネちゃんに初めて会う前に、%D$vl2;茱萸子ちゃんがした話%D$vl3;覚えてる？」	"Kei, do you remember what Kumiko said before we met R-ne?"
+74	景次	「――時計の針は、止まっていない」	"The hand of the watch hasn't stopped."
+75		――脳は、止まっているものを認知から外そうとする。	The brain tries to erase blurred information.
+76		現実が止まって見える。	That's why it sometimes looks as if the world has come to a standstill.
+77		でも、実際には俺がそう認識しているだけで、時間は流れている。	It's all just a trick of the mind. In reality, time's still flowing.
+78	景次	「止まっていると、そう脳が勘違いしているだけ」	"Your brain just makes you think it's stopped."
+79	志乃	「そう。%D$vl1;解決策はなにもないかもしれないけど、%D$vl2;時間は動いてる」	"Right. We may not have a plan yet, but time is still ticking."
+80	志乃	「無駄だと思う前に、%D$vl1;考えられることはあるはずだよ。%D$vl2;まずはそれをしよう」	"So don't give up. We should be able to come up with something, if we just try."
+81	志乃	「だって――景くんは、%D$vl1;やると決めたらやり遂げる人でしょ？」	"I mean... You always manage to find a way to make things work, don't you, Kei?"
+82	志乃	「お母さんとの約束――%D$vl1;守らなきゃ」	"And you have to keep that promise to your mom."
+83		――困ってる人を、助けてあげられる大人になってね。	%i1If someone needs help, you help them. That's the kind of man your mommy wants you to become.
+84	景次	「……………………」	"..."
+85	志乃	「景くん。%D$vl1;大丈夫、%D$vl2;わたしが傍に居るから、%D$vl3;不安も戸惑いも全部棚上げして」	"It'll be all right, Kei. I'm with you, so you can leave all your uncertainties on the back burner."
+86	志乃	「今、あなたがすべきことに、%D$vl1;集中して」	"You need to concentrate on what you need to do right now."
+87	景次	「――――はい」	"...Yeah."
+88		――そう、棚上げだ。	...She's right. I need to put everything else on the back burner.
+89		考えろ。考えるんだ。アルネを帰すんだ。	Think. I have to think. I'm going to send R-ne home.
+90		砲身は無事だ。発射は充分にできるはずだ。	The cannon barrel's fine. It should still be functional enough at launch.
+91		壊されたのはぱっと見た感じでは加速装置の発電機――だよな？	When I took a quick glance earlier, it looked as though the accelerator's power generator got totally destroyed... Did it?
+92	景次	「ユニさん。マスドライバーのなにが壊れたか、わかりますか？」	"Yunie, do you know which parts of the mass driver got hit?"
+93	ユニィ	≪ええ。%D$vl1;まず、砲身は無事です。%D$vl2;次いで、脱出ポッドも、一部破損だけで、%D$vl3;使用には問題ありません≫	<<Yes. First of all, the barrel's still mostly intact. The escape pod is slightly damaged, but still serviceable.>>
+94	ユニィ	≪致命的なダメージを受けているのは、%D$vl1;まず加速装置。動かすことはできますが、%D$vl2;第２宇宙速度には届きません。%D$vl3;打ち出せても、%D$vl4;第１宇宙速度程度です≫	<<The part that took the heaviest damage is the accelerator. It'll still run, but it won't reach escape velocity - it won't get anywhere past first cosmic velocity.>>
+95	ユニィ	≪次に、%D$vl1;電力を供給する発電装置。%D$vl2;こちらは、%D$vl3;蓄電は可能ですが、%D$vl4;発電機構がダメになっています≫	<<Next up is the power generator. It should still be able to store electricity, but the dynamo is broken.>>
+96	景次	「…………その２つ以外は？」	"...Anything else?"
+97	ユニィ	≪問題ありません……%D$vl1;むしろ、%D$vl2;この２つが機能するなら、%D$vl3;現状のマスドライバーでも打ち出すことは可能です≫	<<Everything else is fine... If we can restore the functionality of those two components, we should still be able to carry out the launch using this mass driver.>>
+98	景次	「…………」	"..."
+99		加速させるには、エネルギーが必要。しかし、電気は使えない。	We need energy to make the pod accelerate. But there's no electricity.
+100		なら、電気に変わるエネルギーがあれば？	Is there anything else we could use instead?
+101		フラクタシルは腐るほどある――砲身自体がそうだからだ。	We have as much fractacil as we'll ever need - the barrel itself is made entirely of it.
+102		しかし、加速装置は半壊、エネルギーが確保できても――充分な加速は得られない。	The accelerator's running at half-power, though, and even if we are able to secure the energy we need, we won't reach the minimum speed we have to hit.
+103		それでは、宇宙に届かない。重力を振り切れない――。	R-ne's pod won't reach space that way. It won't be able to escape the planet's gravity.
+104		アルネのフラクタリウムを使えば――いや、莫大なエネルギーが生まれても、エンジンが重くなるから意味が――。	If we were to use the fractalium R-ne's body is made up of... No, even if that %i1would%id generate a large amount of energy, it'd make the engine a lot heavier, so there's no point...
+105		――――――――。	......
+106	景次	「…………そう、か」	"...Oh, I see."
+107	志乃	「景くん、%D$vl1;なにか思いついたの？」	"Did you come up with something, Kei?"
+108	景次	「ユニさん、前に、大砲の移設作業の時に、煙突同士がぶつかって爆発が起きたんですよね？」	"Yunie, do you remember that explosion that happened when the two chimneys hit each other, when they were being moved here?"
+109	ユニィ	≪ええ……%D$vl1;フラクタシルは固体です。激しい勢いでぶつけると、莫大なエネルギーが発生しますが……%D$vl2;どうして今そんなことを？≫	<<Yes... Fractacil's a solid fuel. When it's hit with great force, it releases a large amount of energy... Why do you bring that up now, though?>>
+110	景次	「なるほど……なら、やってみるか」	"I see... It might be worth a shot."
+111	景次	「アルネ、おまえを宇宙に帰せるかもしれない」	"R-ne, we may still be able to return you to space."
+112	アルネ	「…………ケージ？%D$vl1;　どういうこと？」	"...Kayjee? What do you mean?"
+113	景次	「説明してる暇はない。リリ、ユニさん、お願いがあるんだ」	"There's no time to explain. Lily, Yunie, can I ask you for a big favor?"
+114	ユニィ	「なんでしょうか？」	"What would that be?"
+115	景次	≪ミニョンのコアを、使わせてくれませんか？≫	<<Will you let me use Mignon's core?>>
+116	ユニィ	「な――そ、%D$vl1;それは――」	"Wha-!? U-um..."
+117	リリ	「ああ、使え」	"Yeah, go ahead."
+118	ユニィ	「リリ様、%D$vl1;ですからそんなことをしたら、%D$vl2;フェリダエが動かなくなってしまいます」	"But Lady Lily, if he uses it, the S.S. Felidae will be grounded forever."
+119	リリ	「それがどうした。%D$vl1;アタシはかの宇宙大海賊、%D$vl2;ニャゴヤ・コーチンⅡ世の子孫、%D$vl3;リリ・ルカルサ・シャモーニだ！」	"Who cares. I'm the descendant of the great space pirate, Nyagoya Cochin II - Lily Lucalusa Shamony!"
+120	リリ	「そのアタシが、%D$vl1;アルネを宇宙に戻すと言ったその約束を、%D$vl2;反故に出来るわけねーだろっ！」	"I promised to help return R-ne to space - there's no way I'm going back on my word now!"
+121	ユニィ	「リリ様……………………%D$vl1;わかりました」	"...Understood, Lady Lily."
+122	リリ	「その代わり、%D$vl1;ケージ、%D$vl2;失敗したらただじゃおかねーからな！！」	"If you fail, Keiji, I'll never forgive you!!"
+123	景次	≪ああ――わかってる≫	<<Yeah - I know.>>
+124	ユニィ	「ですが景次様、%D$vl1;コアはエネルギー体です。%D$vl2;莫大なエネルギーは生みますが、%D$vl3;加速装置の代わりにはなりません」	"However, Master Keiji, while the core will provide us with a large amount of energy, it can't replace the accelerator."
+125	ユニィ	「今の半壊の加速装置を使えても、%D$vl1;到底宇宙には届きません」	"So even if we use up what's left of it, I'm afraid we won't be able to reach space."
+126	景次	≪ええ、ですから。ミニョンはあくまでエネルギーとして使います≫	<<Yes, that's why I'm planning to use Mignon for the energy it can provide - nothing more.>>
+127	ユニィ	「――？？？」	"...???"
+128	景次	≪すみません、説明は作業をしながら行います。今は時間が惜しい≫	<<Sorry, can I explain it while we work? We don't have much time.>>
+129	ユニィ	「――そうですね。%D$vl1;わかりました。%D$vl2;景次様を信じます」	"...You're right. Understood. I'll trust you, Master Keiji."
+130	景次	「じゃあ、みんな早速準備を始める！　協力してくれ！！」	"All right, everyone, let's start getting ready! I'm counting on you guys!!"
+131		その後、急ピッチで作業は進んでいった――。	It's going to be a bit of a rush-job, so we immediately get down to it...
+132	奏	「はぁ……%D$vl1;はぁ……%D$vl2;あの子達、なんということを、%D$vl3;本当に、アルネを、%D$vl4;あの奇蹟の金属を宇宙に帰す気……？」	"Huff... Huff... Those brats... How dare they!? Are they seriously still planning to fling R-ne, that extraordinarily precious little lump of metal, back into space...?"
+133	奏	「させない――%D$vl1;させな――ッ！」	"I won't let them... Never-!"
+134	子分Ａ	「待テ、アバレルナ、%D$vl1;縄ヲ結ベナイダロウ！%D$vl2;　粘菌ヲ、モットブッカケラレタイノカ！」	"HEY, STOP STRUGGLING. I CAN'T TIE YOU UP LIKE THIS. DO YOU WANT SOME MORE SLIME!?"
+135	奏	「くぅ――――！%D$vl1;　それ、はぁ――この、卑怯者よっ！」	"Ugh...! No, not that-! You cowards!"
+136	子分Ａ	「卑怯ハ重々承知、デモ、%D$vl1;俺タチハ宇宙海賊、卑怯ハ褒メ言葉」	"WE'RE WELL AWARE THAT WE'RE COWARDS. BUT WE'RE SPACE PIRATES, SO THAT'S KIND OF A COMPLIMENT."
+137	子分Ａ	「オイ、コッチニ、%D$vl1;モット太イロープヲ、%D$vl2;持ッテキテクレ！」	"HEY, CAN SOMEONE BRING OVER SOME THICKER ROPE!?"
+138	奏	「……くぅ、%D$vl1;どうして。私はただ、%D$vl2;人類を救いたかっただけなのに……っ」	"Ugh, why? I just wanted to save humanity, you know..."
+139	奏	≪――ベルティエル、聞こえる？≫	<<...Beltiel, can you hear me?>>
+140	ベル	（奏……？%D$vl1;　くそ、%D$vl2;直接話しかけてくるなんて……、%D$vl3;私のチカラが相当弱まってるの……？）	(Kanade... Dammit, you can talk to me directly now...? Have my powers deteriorated that much...?)
+141	奏	≪ええ、%D$vl1;そうよ。%D$vl2;あなたのチカラは相当弱体化してるわ。%D$vl3;でも、%D$vl4;私ならあなたを助けられる≫	<<Yes, they have. There's really not much left of them now. But I can save you.>>
+142	ベル	（まさか……%D$vl1;主導権を渡せというの？）	(No way... You're not suggesting that I give you back control of this body?)
+143	奏	≪ええ、%D$vl1;そのとおりよ。%D$vl2;私なら粘菌の影響を受けずに動ける。%D$vl3;だから、%D$vl4;完全に縛られる前に早く！≫	<<Yes, that's right. This space slime doesn't affect me, so I'll be able to move. Hurry, before they tie us up!>>
+144	ベル	（信用できない）	(I don't trust you.)
+145	奏	≪ええ。わかるわ。%D$vl1;けれど、%D$vl2;私もここで捕まるのは嫌よ≫	<<Yes, I know. But I don't want to be captured either.>>
+146	奏	≪だって、%D$vl1;考えてご覧なさいよ。%D$vl2;私はみんなを裏切ったのよ？%D$vl3;　捕まって、%D$vl4;この町で軽蔑されながら生きていくのはまっぴらゴメンだわ≫	<<Just think about it. I betrayed everybody. I don't want to keep on living in captivity, scorned by everyone in town.>>
+147	奏	≪それに私は、%D$vl1;この星の人間じゃないし≫	<<And besides, I'm not from this planet in the first place...>>
+148	ベル	（記憶が戻ったの？%D$vl1;　私のチカラがソコまで弱まっている……？）	(Have you regained your memories? Maybe I really have gotten that weak...?)
+149	奏	≪といっても、まだおぼろげだけど……%D$vl1;私は宇宙パトロール、%D$vl2;赦悪のカナデ。%D$vl3;ララの船に撃墜され、%D$vl4;瀕死の重症を負った≫	<<They're still hazy... But I remember that I used to patrol space, as a member of the SHARKS. I was badly injured, and almost lost my life, after Lala shot me down.>>
+150	ベル	（それを私が救った）	(But I saved you.)
+151	奏	≪そう、%D$vl1;その通りよ。%D$vl2;ありがとう。%D$vl3;私たちは運命共同体なのよ≫	<<Yes, that's right. Thank you. We share the same destiny now.>>
+152	ベル	（しかし、%D$vl1;主犯は天使である私だと、%D$vl2;みんな理解しているじゃない）	(Everyone understands that it's me - the angel Beltiel - who committed all these crimes, though.)
+153	奏	≪みんな？%D$vl1;　そう思う？%D$vl2;　相手は人類よ？%D$vl3;　身勝手で、%D$vl4;未熟な論理で動く、%D$vl5;感情に振り回される子羊たち≫	<<Everyone? You think so? We're up against mere humans here. They're like lost lambs, driven only by emotion, and their own pitifully flawed logic.>>
+154	奏	≪みんながみんな、%D$vl1;私を許すと思う？≫	<<Do you really think they'll forgive me?>>
+155	ベル	（そうね、%D$vl1;彼らは未熟だわ）	(You're right, they're not there yet.)
+156	奏	≪だから……%D$vl1;今はこの窮地を脱しましょう。%D$vl2;大丈夫、%D$vl3;私に主導権を渡しても、%D$vl4;あなたなら%D$vl5;すぐに取り戻せるでしょう？≫	<<That's why we need to find a way out of this predicament. Don't worry. Even if you hand over the reins to me, it should be easy for you to regain control, right?>>
+157	ベル	（…………%D$vl1;ああ、当然だ。%D$vl2;弱まったとはいえ、%D$vl3;その絶対上位性だけは揺るがない）	(...Yeah, of course. I may be weakened, but the fact remains that I'm the superior being.)
+158	ベル	（だから、%D$vl1;奏、%D$vl2;変な気は起こさないことね）	(So you'd better not try anything funny, Kanade.)
+159	奏	≪――！%D$vl1;　ええ、任せて。%D$vl2;実はね、%D$vl3;ベルティエル、%D$vl4;私も、%D$vl5;あなたと永く一緒にいることで、%D$vl6;あなたの気持ちがわかるようになってきたの≫	<<...! OK, you can count on me. You know, Beltiel... After spending so much time with you, I think I've come to understand how you feel.>>
+160	ベル	（へえ）	(Huh...)
+161	奏	≪あなたとの出会いは、%D$vl1;運命だって、%D$vl2;そう思えるようになってきたの。%D$vl3;だから――コレからは、%D$vl4;２人で頑張りましょう？≫	<<I've started to believe that my encounter with you was fated. So let's work hard together from here on out, OK?>>
+162	ベル	（私を絆そうとしても無駄よ。%D$vl1;あなたはここから脱出することだけ考えればいいの）	(No need to try and forge a bond with me. Just think about how we're going to escape.)
+163	奏	≪……そうね。%D$vl1;わかったわ。%D$vl2;で、%D$vl3;あなたがチカラを使えるようにするには、%D$vl4;どうすれば%D$vl5;いいのかしら？≫	<<...All right, understood. So, I'll need to use some of your powers. Is there any way I can do that?>>
+164	ベル	（そうね。%D$vl1;まずは全身にまとわりついているこの粘菌を取り除いてくれるかしら、%D$vl2;そうすればあとは……）	(Let's see... Can you first get rid of this slime? It's all over our body. After that...)
+165	奏	≪わかったわ……≫	<<All right...>>
+166	子分Ｃ	「オマタセ。%D$vl1;極太ロープ、持ッテキタ」	"SORRY TO KEEP YOU WAITING. I BROUGHT AN EXTRA THICK ROPE."
+167	子分Ａ	「ヨシ、縛ルゾ！　ソッチヲ持テ！」	"ALL RIGHT, LET'S TIE HER UP! HOLD THAT END!"
+168	奏	≪わかったわ。%D$vl1;ああ、%D$vl2;早く主導権を、%D$vl3;完全に縛られてしまうわ！≫	<<All right. Hurry up and let me have control, before they tie us up!>>
+169	ベル	（ええ――%D$vl1;くれぐれも、変な気は起こさない%D$vl2;でね？）	(OK... Just don't try anything funny, got it?)
+170	奏	≪わかってるわ。%D$vl1;馬鹿なことはしないわ≫	<<I know. I won't do anything stupid.>>
+171	ベル	（じゃあ――）	(All right...)
+172	奏	「んっ――――%D$vl1;あ、動く……」	"Nh... Ah, I can move..."
+173	ベル	（頼んだわよ、奏。%D$vl1;今なら、%D$vl2;まだロープから抜け出せるわ）	(I'll be counting on you, Kanade. If you hurry, you can still free us from this rope.)
+174	奏	「ええ――ッ！！%D$vl1;　ゴメンね、子分ちゃんっ！！」	"Yes-!! Sorry, little underlings!!"
+175	子分Ａ	「オワワ！！」	"WHOA!!"
+176	子分Ｃ	「ダワーーー？！」	"WHA-!?"
+177	ベル	（よし、よくやったわ。%D$vl1;あとは粘菌を取り除くだけよ！）	(All right, good job. Now, get rid of the slime!)
+178	奏	「ええ、わかってる――%D$vl1;よいしょっと」	"Yes, got it - here goes!"
+179	ベル	（そうだ、%D$vl1;そのまま全部拭って――）	(That's right, wipe it all off...)
+180	奏	「――ごめんね、ベルティエル」	"...I'm sorry, Beltiel."
+181	ベル	（え――%D$vl1;ちょっと待って、%D$vl2;奏、あなた、%D$vl3;集めた粘菌をどうするつもり――）	(Huh...? Wait a minute, Kanade. What are you going to do with that slime-!?)
+182	奏	「――ごくん」	"...*gulp*..."
+183	ベル	（奏ええええええええええええええええええええええええええええええええ！！！！！）	(KANADEEEEEEEEEEEEEEEEEEEEEEEEEEEEEEE!!!)
+184	奏	「あぁ……ッ」	"Ahh...!"
+185	子分Ａ	「ウオオ！%D$vl1;　ヨクモヤッテクレタ……ナ……？%D$vl2;　アレ、天使ガ倒レテル？　ドユコト？」	"WHOA! HOW DARE YOU... HUH? THE ANGEL'S COLLAPSED. WHAT DOES THAT MEAN?"
+186	子分Ｃ	「ワカラナイ、%D$vl1;イキナリ粘菌ヲ集メタカトオモエバ、%D$vl2;飲ミ込ンダノダ」	"NO IDEA, BUT SHE JUST SCOOPED UP SOME OF THE SLIME AND SWALLOWED IT."
+187	奏	「う、うぅ……ん――%D$vl1;あぁ……はぁ……」	"Uh, uhh... Nh-! Ahh... Hah..."
+188	子分Ａ	「苦シンデル！　ドースレバ！？」	"SHE'S IN PAIN! WHAT SHOULD WE DO!?"
+189	子分Ｃ	「ト、トリアエズ、エト……酒！%D$vl1;　酒ハ百薬ノ長ト言ワレテイルト、%D$vl2;コイツ自身ガ言ッテタ！」	"U-UM... GET SOME SAKE! SHE SAID THAT ALCOHOL WAS THE BEST MEDICINE!"
+190	子分Ａ	「ニャン・ニャー！　探シテクル！」	"MEW MEOOOOW! I'LL GO FIND SOME!"
+191	奏	「はぁ……頑張って……みんな…………」	"Hah... You can do it... everyone..."
+192	景次	「アルネ――出来るだけの準備はした。あとはもう、打ち出すだけだ」	"R-ne, we've done everything we can to prepare. All that's left is the actual launch."
+193	アルネ	「うん」	"Yeah."
+194	景次	「正直、成功するかどうかなんてわからない――」	"To be honest, I'm not entirely sure if we'll succeed..."
+195	アルネ	「大丈夫。アルネは、そう確信してる。だって、ケージは約束してくれた」	"It's fine. R-ne believes it'll be fine. Because Kayjee promised."
+196	アルネ	「そして、シノは言ってた、ケージは絶対に約束を守る人だって」	"And Sheeno said that Kayjee always keeps his promises."
+197	景次	「――ああ」	"...Yeah."
+198	ユニィ	≪景次様、アルネ、ミニョンの核を設置しました。使用の際は、そちらのスイッチを押してください≫	<<Master Keiji, R-ne. I've attached Mignon's core. Please press the button over there once you're ready to use it.>>
+199	アルネ	「Ｊａ．ありがとー、ユニィ」	"Ja. Thanks, Yunie."
+200	リリ	≪しっかりやれよ――≫	<<You'd better make this work...>>
+201	景次	「……じゃあ、これでもう、ここの準備は終わりだ。じゃあ、アルネ、俺も準備に向かう。閉めるぞ」	"Right, we're all ready on this end. R-ne, I'm going to go and help out over there, so I'll shut the door now, OK?"
+202	アルネ	「あ、待って、ケージ」	"Ah! Wait, Kayjee."
+203	景次	「すまない、時間が無い。話は無線でも出来る――」	"Sorry. There's no time. Try talking to me through the headset."
+204	アルネ	「だからなの。これだけは、直接言っておきたいの」	"But there's one thing I want to say face-to-face."
+205	景次	「なんだ？」	"What?"
+206	アルネ	「グミの傷。実は治してないの」	"Gumi's injuries - I didn't actually heal them."
+207	景次	「――え、なんで？」	"...Huh? What?"
+208	アルネ	「グミの傷はもうとっくに治ってるんだって、でもヴァロアに乗れないのは精神的なものだって、グミが電話で言ってるのを聞いたの」	"She recovered a long time ago. But she still can't ride a VALOA, for psychological reasons. I heard Gumi say so herself once, on the phone."
+209	アルネ	「だからケージ、いつかケージから教えてあげて。頼んだよ」	"So, Kayjee, I want you to tell her that one day. Please."
+210	景次	「…………わかった。たしかに承った」	"...All right. I'll keep it in mind."
+211		そりゃ、こんなこと、無線じゃ話せないな。	Yeah, this isn't really something to talk about over the radio.
+212	景次	「じゃあな、アルネ」	"See you, R-ne."
+213	アルネ	「……ん」	"...Nn."
+214		高気密ドアを閉め、スイッチを押してアルネの乗ったポッドをマスドライバーにセットする。	I close the airlock, and flip the switch to lock the escape pod in place inside the mass driver.
+215		ほんと、あっけないぐらい全自動なんだな……。	It's a little unsatisfying, having everything happen automatically.
+216	景次	（……って、しんみりしてないで、俺も準備しないと）	(...No, I should stop moping and help everyone with the preparations.)
+217	ユニィ	≪景次様、各員、準備は整いました。あとは、カウントダウンと同時に、発射シーケンスを開始します≫	<<Master Keiji, everyone's finished with their work. All that's left is the countdown before we commence the launch sequence.>>
+218	景次	「ええ、お願いします」	"OK, go ahead."
+219	ユニィ	≪了解――カウントダウンを開始します。１０――≫	<<Roger - I'll start the countdown. Ten...>>
+220	景次	「茱萸子やるぞ」	"Kumiko, let's do this."
+221	茱萸子	「あいよっ。ばーんと、打ち上げちゃおーぜぇぃ」	"Got it! Let's launch this thing!"
+222		頼もしい返事を聞きながら、ヴォークスの操縦桿を握る。	At that reassuring response, I clutch on tight to the VORKS' control lever.
+223		手に汗が滲む。	My palms are running with sweat.
+224	ユニィ	≪９――、８――、７――、６――≫	<<Nine... Eight... Seven... Six...>>
+225	ユニィ	≪５――≫	<<Five...>>
+226	ユニィ	≪４――≫	<<Four...>>
+227	ユニィ	≪３――≫	<<Three...>>
+228	ユニィ	≪２――≫	<<Two...>>
+229	ユニィ	≪１――≫	<<One...>>
+230	ユニィ	≪０――≫	<<Zero...>>
+231	ユニィ	≪点火≫	<<Ignition.>>
+232	景次	「ぐぁ――！！」	"Gahhh!!"
+233	茱萸子	「ああ――！！」	"Ahhhh-!!"
+234		ヴォークスの腕に換装したパイルバンカー。その一撃と共に、エネルギーの爆発が起きる。	An explosion of pure energy engulfs us as we hit the barrel with the makeshift pile bunkers fitted to our VORKS' arms.
+235	アルネ	≪――？！　ケージ？！　グミ？！　ちょっと、何してるの？！　今の声――≫	<<...!? Kayjee!? Gumi!? Hey, what are you doing!? Why did you scream out-!?>>
+236	景次	「ユニさん、どうだ？」	"Yunie, how's this?"
+237	ユニィ	≪必要エネルギー充填率、８％。まだまだ足りません！」	<<You've only generated eight percent of the energy we need. It's not enough!>>
+238	景次	「くっそ――思ったより低いな！　次行くぞ、茱萸子！」	"Dammit - that's even less than I expected. Let's keep going, Kumiko!"
+239	茱萸子	「あいよぉ！！」	"Got it!!"
+240		フラクタシルの欠片による急造のパイルバンカーをセットし直し、エネルギー源に繋いだフラクタシルに狙いを定める。	We take aim at the barrel again - which is now connected to the generator - with the pile bunkers we'd hurriedly fashioned out of some shards of fractacil.
+241		俺と茱萸子で二機並べたヴォークスが、同時にその腕の[パイルバンカー,3]杭打ち機を放つ。	After lining up our VORKS next to each other, Kumiko and I fire again.
+242	景次	「――ッァ！！」	"...Ah!!"
+243	茱萸子	「くぅ――！！」	"Hngh-!!"
+244	アルネ	≪ちょっと、なんで２人が苦しんでるの？！　ねえ、ユニィ！　ねぇ！≫	<<Hey, why do you two sound like you're in pain!? Hey, Yunie! Can you hear me!?>>
+245	ユニィ	≪充填率１７％。次！！≫	<<Seventeen percent charged!! Keep going!!>>
+246	景次	「うおおおおおおお！！」	"Whoooooaaaa!!"
+247	茱萸子	「あああああああああ！！！」	"Ahhhhhhhhhh!!!"
+248	アルネ	「もういい、ケージ！　グミ！　あとはアルネの記憶を使う！　大丈夫、忘れても、写真があるから、思い出せる！」	"Stop, Kayjee, Gumi! R-ne will use her memories for the rest! Don't worry, even if I forget, everything will come back to me - I have your photos!"
+249	茱萸子	≪違う！　そんなことのために、写真を持たせたんじゃないっ！！≫	<<No! That's not why I gave those to you!!>>
+250	景次	≪そうだ、アルネ！　ふっざけんなよ！！！　今までの苦労を台無しにするつもりか！≫	<<That's right, R-ne! Stop messing around!!! Do you want all our efforts to go to waste!?>>
+251	アルネ	「だけど――！！！」	"But-!!"
+252	景次	≪いいから、任せてくれ！　約束だろ、おまえはチカラを使うな！！≫	<<Just leave it to us! You promised you wouldn't use your powers!!>>
+253	アルネ	「ああっ……でも……シャモ！　シャモはなにが起きてるか知ってるの？！」	"Yeah... But... Shamo! Do you know what's going on!?"
+254	リリ	≪エネルギーを作ってんだろ≫	<<They're generating energy.>>
+255	アルネ	「でも、なんだか苦しそうだよ！？」	"But why do they sound like they're in pain!?"
+256	リリ	≪そりゃまあエネルギーだからな。いわば、手先で小さなダイナマイトをぶっ放してるみたいなもんだから、反動もそれなりにくる≫	<<Because it's %i1a lot%id of energy - like blowing up little sticks of dynamite with your bare hands. The recoil's pretty tough on them.>>
+257	アルネ	「――――！！！」	"...!!!"
+258	ユニィ	≪充填率４２％。回転が始まりました%D$vl1;――脱出ポッド、加速開始！≫	<<Forty-two percent charged. The accelerator's been initiated-! The escape pod is moving!>>
+259	茱萸子	「だいたい半分――来たって感じかぁ！！」	"We're finally... halfway there!!"
+260		フラクタシル同士は、ぶつかればエネルギーが生まれる。	A collision between two fractacil objects creates an explosion.
+261		だから砲塔の欠片を使ってこんな方法を思いついた。	That's why I came up with the idea to use the shards from the cannon barrel.
+262		――けれど、思った以上に効率が悪い。	However, it's not nearly as efficient as I'd hoped.
+263	リリ	≪おい、ケージ、マジで回収部隊ってヤツが来たみたいだぞ！！　海の方から、ヘリに、車に――大群だ！！≫	<<Hey, Keiji. Seems like the recovery crew's here!! There are ships, cars and helicopters approachin' from every direction - there are a lot of 'em!!>>
+264	景次	「――急ぐぞ、茱萸子！」	"...Let's hurry, Kumiko!"
+265	茱萸子	「合点！！！　行くよ――！！」	"Got it!!! Let's do this-!!"
+266	アルネ	≪待って！！　もういい、ケージ、グミ！　もういい！！　やめて！！≫	<<Wait!! Enough, Kayjee, Gumi! Enough!! Stop it!!>>
+267	ユニィ	≪６２％！　もう少しで――！　%D$vl1;ああああ！！≫	<<Sixty-two percent! Just a little more-! Ahhhh!!>>
+268	景次	「どうしました？！」	"What happened!?"
+269	志乃	≪け、景くんっ！　ワイヤーが切れて橋が倒れてきてる！！　さっき撃たれたときに脆くなってたのかも！≫	<<K-Kei! The suspension cables have snapped - the bridge is collapsing!! It looks like it was weakened by that hit earlier!>>
+270	ユニィ	≪橋が――マスドライバーがどんどん傾斜しています。このままでは、角度が保てません≫	<<The bridge - the mass driver is starting to tilt. At this rate, we won't be able to maintain the right angle for launch.>>
+271	景次	「くそ――茱萸子、頼む！　俺が充電を続けるから――」	"Dammit - Kumiko, go! I'll keep charging this thing, you-!"
+272	志乃パパ	≪待て、景次、グミ、おまえらは続けてろっ！　橋は、オレたちに任せろっ！！≫	<<Wait, Keiji, Gumi. You two carry on. We'll hold up the bridge!!>>
+273	鉄次	≪非効率極まりないが――仕方あるまい≫	<<This is so inefficient - but it's not like we've got any choice.>>
+274	景次	「おじさん！　じいちゃん！！」	"Pops! Gramps!"
+275	志乃パパ	≪うおおお――って、くそぉ！　全然ダメだ！≫	<<Whooooaaaa! Dammit! It's no good!>>
+276	ユニィ	≪充填率７７％もう少しです。耐えてください！≫	<<Seventy-seven percent charged. Just a little more. Please hang in there!>>
+277	志乃パパ	≪そうは言ってもヨォ……この、大砲、震えすぎだろぉーーーー！！！≫	<<You say that, but... The cannon's shakin' like crazy...!!!>>
+278	鉄次	≪ぐぉ――？！≫	<<Hngh...!?>>
+279	景次	「じいちゃん！！」	"Gramps!!"
+280	鉄次	≪構うな！　おまえはおまえの仕事をしろっ！≫	<<Don't mind me! Do what you have to do!>>
+281	景次	「ああ――！！！」	"Yeah-!!!"
+282	ユニィ	≪８６％！　もう少しです、がんばって――%D$vl1;ああッ！！　ワイヤーが――！≫	<<Eighty-six percent! Keep going, just a little more-! Ah!! The cables-!>>
+283		残りのワイヤーが切れ、支えがなくなったような浮遊感が来る。	The remaining cables snap, and I feel the bridge shift beneath my feet, completely unsupported.
+284	茱萸子	「ウソ、ちょ――ここまで来てっ？！」	"No way-! Why now!? We're almost there!"
+285	景次	「ああ。倒れる――！！」	"Ahhh! It's collapsing-!!"
+286	リリ	≪ふにゃあああああああああおおおおおおおおおおお！！！！≫	<<Fnyaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaah!!!>>
+287		そんな悲鳴と地鳴りのような音と共に近づいてきたのは――。	A loud scream mingles with a low, rumbling sound...
+288	アルネ	「シャモの、海賊船――！！！？」	"Shamo's pirate ship!!?"
+289	リリ	「クソが、ああもう、最後の最後だ！　こっちは船内の燃料ありったけ集めて気合いで動かしてんだから、テメーらも気合い入れろよ！！」	"Dammit, this is it! We've gathered every last drop of fuel on the ship - it's runnin' on sheer willpower now! You guys had damn well better give it all you've got too!!"
+290	子分Ｃ	「リリ様！　モット漕イデ！　自家発電シテ！　俺タチノ、バッテリーモ、使用スル！」	"LADY LILY! PEDAL HARDER! WE NEED MORE POWER! USE OUR BATTERIES TOO!"
+291	茱萸子	「ナイス！　リリ！！」	"Nice one, Lily!!"
+292	ユニィ	「ああもう、ララ様から受け継いだ船がどうなってもしりませんよ！！」	"Ahhh, don't go blaming me if something happens to Lady Lala's ship!!"
+293	リリ	「上等だぁ！！　姉貴が怖くて宇宙海賊やってられっかぁ！！！」	"I don't care!! I wouldn't make much of a space pirate if I was scared of my sis!!!"
+294	ユニィ	「９４％まもなく、臨界です。いきますよ、アルネ！！」	"Ninety-four percent. We're almost there. Let's go, R-ne!!"
+295	リリ	「おいおい、研究所のヤツら、来やがったぞ！　もう目視出来る距離だ！！」	"Hey, quick - the guys from the lab are here! I can already see 'em!!"
+296	景次	「うおおおお、行くぞ、茱萸子！！」	"Whooooaa! Keep it going, Kumiko!!"
+297	茱萸子	「あいよう、景次！！！」	"Got it, Keiji!!!"
+298	ユニィ	≪１００％到達、いつでもいけます！！！≫	<<We've reached a hundred percent! We're ready for takeoff!!!>>
+299	アルネ	≪ああ――っ！！≫	<<Yeah-!!>>
+300	景次	「アルネ、行くぞっ！！」	"R-ne, this is it!!"
+301	アルネ	「――うんっ！！　わかった！」	"...Yeah!! Got it!"
+302	リリ	≪じゃあな、アルネ！　達者でな！！≫	<<All right, R-ne! Have a safe trip!>>
+303	アルネ	「みんなは家族だから、バイバイは言わない――！！」	"You're all family, so I won't say goodbye-!!"
+304	アルネ	「行ってきます！！！」	"See you later!!!"
+305	景次	≪ああ！！　往け、アルネ！≫	<<Yeah!! Go, R-ne!>>
+306	志乃	≪いってらっしゃーーーーーい！！≫	<<SEE YOU-!!>>
+307		アルネを載せたポッドが空に打ち上がった。	R-ne's pod shoots up into the sky.
+308		それは、暗闇の空に虹色の軌跡を残し、宇宙を目指す。	It leaves a rainbow-colored trail in its wake, as it heads up towards space.
+309		が、その勢いは徐々に消え、虹色の軌跡が間もなく途絶えそうになり――。	But it gradually seems to lose momentum, and the iridescent trail begins fading away...
+310	ユニィ	≪今です。ミニョンを！≫	<< Now. Use Mignon!>>
+311	景次＆志乃＆茱萸子	『「「いっけぇえええええええええええええええええええ！！！！」」』	"Goooooooooooooooooooooo!!!"
+312		その叫びに後押しされるように、虹色の光が爆発し――加速。	With a dazzling flash, the pod speeds up, as if spurred on by our cries of encouragement.
+313		重力のしがらみが弱まったところで、ミニョンの核をエネルギーとして、第２宇宙速度を目指す。	Having broken free of gravity's clutches, it accelerates beyond escape velocity.
+314		光が、一気に収束し――。	The brilliant light seems to narrow to a point...
+315		――虹色の爆発。	...before bursting outwards into all the colors of the rainbow.
+316		そして、星の瞬きほどの時間で、ポッドは見えなくなった。	In the blink of an eye, the pod disappears from sight.
+317		暗闇の中の１点として、消えた。	It vanishes into the dark, among the twinkling stars.
+318		後に残されたのは、まるで粉雪のように降り注ぐ虹色の燐光。	All that remains is that iridescent light, fluttering down on us like powder snow.
+319		絶え間なく舞うその欠片を一身に受けながら、俺たちはいつまでも彼女が消えた星空を見つめた。	Showered with dancing fragments of light, we continue staring up at the patch of sky where she vanished.
+320		――こうして、アルネのいた夏が終わった。	...Our summer with R-ne has come to an end.

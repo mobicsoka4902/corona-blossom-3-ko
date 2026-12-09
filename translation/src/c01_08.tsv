@@ -1,0 +1,521 @@
+0		腹の奥を、直接叩かれたような衝撃が、残響と共にゆっくりと抜けていく。	The shock hits me deep in my gut - the echo dissipates gradually, along with the shockwaves.
+1		今日は朝から、マスドライバーの発射実験を行っていた。	Since early this morning we've been testing the mass driver.
+2		その、最初の１発目が今しがた終わったばかりなのだが――。	We fired the first shot just a moment ago, but...
+3	志乃	「はぁ……%D$vl1;す、%D$vl2;すごい音だったね。%D$vl3;建物に隠れてたのに、%D$vl4;揺れたの分かったし」	"Phew... Th-that was %i1so%id loud. I could feel everything shaking, even though we were taking cover behind a building."
+4	景次	「ですね」	"Yeah."
+5	志乃	「今のって、%D$vl1;弾はなんだったの？」	"What did you just launch?"
+6	景次	「本番で使うのと同じ、[フェリダエ,4]宇宙海賊船の脱出ポッドですね。自動帰還装置があるんで、しばらくしたら戻ってくるそうですよ」	"It's the S.S. Felidae's escape pod, which we intend to use for the actual launch as well. It's able to return on autopilot, so if we wait a bit, it'll boomerang back."
+7	志乃	「あぁ、%D$vl1;前に言ってたアルネちゃんを乗せる“ポッド”だっけ。%D$vl2;結構高くまで飛んでいったよね……%D$vl3;ユニちゃん、%D$vl4;成功なの？」	"Ah, so that's R-ne's 'pod' - the one you were talking about earlier? It flew up pretty high... Yunie, did the test go well?"
+8	ユニィ	「…………」	"..."
+9	志乃	「その顔だと、%D$vl1;あんまり芳しくないみたいだね」	"You don't seem too happy with the results, judging from your expression."
+10	ユニィ	「え――%D$vl1;ああ、%D$vl2;失礼いたしました。%D$vl3;少し考え込んでいました」	"Huh-!? Oh, excuse me. I was just thinking about something."
+11	志乃	「それで、%D$vl1;どんな感じなの？」	"So, how did it go?"
+12	ユニィ	「そうですね……%D$vl1;本番の出力の１０分の１で行いましたが……%D$vl2;問題は山積みですね」	"Let me see... We launched it with just one tenth of the power we'll use for the real launch, but it does appear that many problems still remain."
+13	景次	「ああ、やっぱりそうですか……」	"Yeah, I figured so..."
+14	志乃	「わたしが見た限り、%D$vl1;うまく飛んだと思うんだけどなぁ……%D$vl2;何が問題なの？」	"It looked like it flew up pretty smoothly to me... What's the problem?"
+15	ユニィ	「角度です」	"The angle, mainly."
+16	志乃	「角度……って、%D$vl1;９０度とか、%D$vl2;１８０度とかの？」	"The angle...? You mean, like, '90 degrees,' or '180 degrees'?"
+17	ユニィ	「ええ。%D$vl1;今回、%D$vl2;限られた条件下で宇宙へ届かせるには角度が重要です。%D$vl3;少しズレれば、%D$vl4;それだけ重力圏を突破するまでの距離が伸びます」	"Indeed. The angle of launch is crucial to actually reaching space, given our limited means. The slightest error may keep the pod from escaping the planet's gravitational field."
+18	ユニィ	「しかし、%D$vl1;今回作製した台座では、%D$vl2;発射の衝撃で大きくズレてしまうことが分かりました」	"This test, however, showed that the shockwaves from the blast-off will likely have considerable impact on the launch pad we made, and greatly affect the angle of launch."
+19	志乃	「あー……%D$vl1;そうなんだ……」	"Oh... I see..."
+20	ユニィ	「景次様、%D$vl1;皆さんを呼んでこの点に関して急ぎ改善策を話し合いたいと思います」	"Master Keiji, I'd like to gather everybody together now, so we can quickly run through ways of preventing that from happening."
+21	景次	「そうですね。連絡入れておきます」	"You're right. I'll contact them."
+22	ユニィ	「では、%D$vl1;本部に戻りましょう」	"All right. Let's return to headquarters."
+23		返事も聞かず、ユニさんは急いで向かってしまった。	Yunie doesn't even wait for a response before leaving.
+24	景次	「……それじゃ、志乃さん、俺も行ってきます」	"...Bye, Shino. I'll be heading off too."
+25	志乃	「景くん。ユニちゃんのこと、%D$vl1;よろしくね？%D$vl2;　最近、%D$vl3;ずっと根を詰めてるから……」	"Kei, please look after Yunie, OK? She's been working way too hard recently..."
+26	景次	「ええ、分かってます」	"Yeah, I know."
+27		ユニさんも、俺たちより宇宙関係の知識があるとはいえ、こんな状況での打ち上げなんて初めてだろう。	Even though Yunie is a lot more knowledgeable about rocket science than us, it's probably still her first time launching a spacecraft in conditions like these.
+28		当然のように問題は続出し、そのつど対応に追われている。	The problems just keep piling up, and she can barely keep up with them all.
+29		正直、負担をかなりかけてしまっているよなぁ……うん。	To be honest, I wonder whether we're placing too much of a burden on her...
+30	志乃	「わたしにできることなら何でもするから、%D$vl1;遠慮なく言ってね？」	"Let me know if there's anything I can do to help, OK?"
+31	景次	「はは、言われなくてもいつも頼ってますよ。また、お願いします」	"Haha, of course. I'm always relying on you, y'know? Please keep up the support!"
+32	志乃	「あ……%D$vl1;うんっ、%D$vl2;任せて」	"Ah... Yeah, leave it to me."
+33	景次	「それじゃあ、行ってきます」	"All right, I'm off then."
+34	志乃	「うん、%D$vl1;おいしい晩ご飯つくって待ってるね！」	"OK. I'll have a delicious supper waiting for you when you get back!"
+35	景次	「ええ、楽しみにしてます」	"Oh, I can't wait."
+36		――それを聞いただけで、俺は充分がんばれそうだ。	And that gives me the energy to keep going for the rest of the day.
+37		――翌日。	The next day.
+38	景次	「――やっぱ、ネットじゃダメかぁ」	"The internet's no help, after all."
+39		事務所での調べ物に区切りを付けた俺は、外に出ながらついぼやいてしまった。	I finish up my research in the office, and mutter to myself in frustration as I head out.
+40		ネットに色々な情報があるとはいえ――	There may be plenty of information online, but...
+41		“フラクタシル化した煙突を砲身に利用したコイルガンの反動を殺す方法”	...a search for "how to kill the recoil on a cannon made from a pair of fractacilized chimneys"...
+42		なんてのはどこにも転がってない。	...gives you absolutely zero results.
+43		まあ、どこで研究所ってのが見てるかもしれないから、“フラクタリウム”とか“フラクタシル化”なんて迂闊な単語は検索しないようにしてるんだけどさ。	Well, the laboratory could be spying on me from somewhere, so I usually try to avoid using terms like "fractalium" and "fractacilization."
+44	景次	（……研究所、か）	(...The laboratory, huh.)
+45		父さんと母さんが働いていた宇宙エネルギーについての研究所。	The lab where my mom and dad worked %i1was%id researching space energy.
+46		それは、奏さんが――あの天使・ベルティエルが所属している場所でもある。	Ms. Kanade - the angel, Beltiel - is also affiliated with them.
+47		あの天使に、両親の事故のことを聞くべきかどうか……。	Should I try asking the angel about my parents' accident...?
+48		あの場では、聞くべきではないという結論に達したが……気にならないといえば真っ赤な嘘だ。	When we confronted her earlier, I came to the conclusion that it'd be better not to ask her. But I'd be lying if I said I wasn't curious.
+49	景次	（――いやいや、今はアルネを帰すことに集中だ。そのあとでもちゃんと時間はある）	(...No. Right now, I need to focus on returning R-ne to space. There'll be plenty of time for other things afterwards.)
+50	茱萸子	「～♪」	"♪"
+51	景次	（？　……鼻歌？　また、茱萸子のヤツか？）	(...? Someone's humming. Is it Kumiko again?)
+52		作業中に鼻歌が聞こえてくることはたまにあるが、休憩中にとは珍しい。	I often hear Kumiko humming to herself while we're working, but it's unusual for her to do it during her break.
+53		そう思って鼻歌の出所を辿っていると……。	Intrigued, I look around for the source of the sound...
+54	茱萸子	「～～♪　～～～♪」	"...♪ ...♪"
+55	景次	（茱萸子のヤツ、ヤケに上機嫌だと思ったらそういうことか……）	(Kumiko already seemed in an unusually good mood today. So %i1this%id is what she was up to...)
+56		もはや、怒りや呆れなんかは素通りして、感心すら覚える。	I'm not going to bother getting angry, or even annoyed. I'm actually kind of impressed.
+57		思いつきか、計画的かは知らないが、ここまでの行動力は素直に感心する。	I'm not sure if she's doing this on a whim, or if she planned it out, but that inventiveness of hers can be genuinely impressive at times.
+58		それにしても、子供用ビニールプールなんて、どこから持ってきたんだ？	I wonder where she got that kiddie pool from, though?
+59		というか……。	And also...
+60		……なんという雑な入り方をしてるんだコイツは……。	Couldn't she bathe a little more... decently?
+61	茱萸子	「はぁ～、天国だぁ～♪」	"...*sigh*... This is heaven. ♪"
+62	景次	「おい、茱萸子」	"Hey, Kumiko."
+63	茱萸子	「～～～♪」	"...♪"
+64		全くこちらに気付いてない様子の茱萸子。	Apparently she hasn't noticed me at all.
+65		はあ、こうなったら仕方ない……。	*sigh*... I guess that leaves me no choice.
+66		俺は彼女のヘッドフォンの片方を、引っ張り上げ――。	I pull up one side of her headphones.
+67	景次	「茱萸子」	"Kumiko."
+68	茱萸子	「おわぁっ……！　あ、あぁ、なんだ景次か。いきなりビックリしたぁ……」	"Whoa...! A-ahhh, oh, it's just you, Keiji. You scared me..."
+69	景次	「いつもの如く、何度も声をかけたぞ」	"I've been calling for you, Kumiko, you know."
+70	茱萸子	「あ、そーなんだ、ごめんごめん」	"Ah, I see. Sorry about that."
+71		仕事中にも（もちろん許可制だが）、こうしてヘッドフォンを付けていることはある。	She often wears her headphones during work as well. (I did give her permission for that, though.)
+72		その時にも、こんな風に耳から外して声をかけたりしてるので、茱萸子もいつもはそうそう驚いたりはしないのだが――。	I regularly have to rip the headphones right off her head in order to talk to her. It rarely surprises her anymore, but...
+73		……見たとおり、よっぽどリラックスしていたみたいだ。	...It looks like she really was off in her own little world this time.
+74	景次	「涼しそうだな」	"Well, that certainly looks refreshing."
+75	茱萸子	「でしょー？」	"I know, right?"
+76	景次	「皮肉だぞ」	"I'm being sarcastic."
+77	茱萸子	「分かってるよ。景次が呆れてることぐらいね。でも、この前せっかく水着買ったしね、着ないのも勿体ないじゃん？」	"Yeah, I know. I can tell when you're fed up with me, at least. But y'know, I bought this swimsuit just the other day, so I thought it'd be a waste not to wear it."
+78	茱萸子	「どうせ、この夏もあるねんを無事に送り届けたら、仕事仕事で終わるんだろうし、着てあげなきゃ」	"The summer'll probably be over by the time we manage to send R-nen off, and when I'm not working on that, I'm hard at work here. I gotta find %i1some%id time to wear this."
+79	景次	「そりゃそうだけど……わざわざ短い昼休みに無理矢理入らなくてもいいだろ」	"I get what you're saying - is it really worth it, though, changing outfits for your short lunch break?"
+80	茱萸子	「むしろ、昼からあるねんの方にかかりっきりになるんだから、そのために英気を養ってるのだと思いたまえ」	"We'll be working on R-nen's launch for the rest of the afternoon, so I gotta recharge my batteries."
+81	景次	「ほんっと、口が達者だなおまえは……まあ、今は俺しかいないからいいけどさ」	"You already seem pretty fired-up to me... Oh well, I'm the only one around here today, so I guess it's fine."
+82	茱萸子	「んふふー♪　そういう景次の物わかりの良いところ、好きだよ♪」	"Heh heh. ♪ I love how understanding you can be, Keiji. ♪"
+83	景次	「舐められてる感じしかしねーけどな」	"Nah, I've just given up on you, that's all."
+84	茱萸子	「そう拗ねないの。ほーら、女子の水着姿を独占ですぞ。当然、お触り禁止だけど、見るのはいーよん？」	"Don't be a grouch. There's a girl in a swimsuit right here in front of you - for your eyes only! No touching - but looking's fine, y'know?"
+85		脚をブンブンと振り、謎のアピールをしてくる。	She wiggles her legs, in a strange effort to demonstrate her sex appeal.
+86	茱萸子	「ほれほれ、好きなだけ観賞して癒やされなさいな。特別に、妄想でならなにをしても良し！」	"C'mon, Keiji - ogle me all you want! I'll give you special permission to fantasize about me, as much you'd like!"
+87	景次	「妄想ねぇ……」	"Fantasize about you, huh..."
+88	茱萸子	「ちょっとは恥ずかしがるとかしなよー、あーあ、ほんっとからかい甲斐が無いなぁー」	"You could at least %i1pretend%id to be embarrassed. It's no fun teasing you otherwise."
+89	景次	「…………」	"..."
+90		つまんなさそうな茱萸子。	Kumiko seems bored.
+91		いやいや、内心じゃさっきからめっちゃ目のやり場に困ってんですけど。	But really I've been trying to avert my eyes the entire time.
+92		自分じゃ気付いてないかもしれないけど、アンナトコロやソンナトコロはかなりキワドイことになってんだぞ……。	She may not realize it herself, but she's on the verge of a pretty serious wardrobe malfunction...
+93	茱萸子	「お、なんか目つきが男のソレになってんじゃんかぁ～。なーに？　職場で水着ってシチュ、ちょっと反応しちゃいマスかぁ～？」	"Oh, that look in your eyes... Now that's more like it. What? Is it turning you on, seeing a girl in a swimsuit here at the workshop?"
+94	景次	「バカ言え、日頃からノーブラで過ごしてるくせに……むしろ、今の方がエロくないだろ」	"Don't be an idiot. You usually go bra-less at work anyway... This isn't anywhere near as sexy, actually."
+95	茱萸子	「あー、なるほど、景次はノーブラのシャツに反応するタイプでしたか。今度から気をつけないと」	"Oh, I see. It's more of a turn-on when I'm wearing a T-shirt and no bra - I'll keep that in mind, for future reference."
+96	景次	「…………」	"..."
+97		しまった、墓穴を掘ってしまったか。誘導尋問とは茱萸子らしからぬ搦め手だ。	Oops. Did I just dig my own grave? It's not like Kumiko to zero in on a weak point of mine like that...
+98	景次	「……はぁ……」	"...*sigh*..."
+99	茱萸子	「――って、その反応……マジ？　景次って、エロ関係にあんま興味ないか、ムッツリだと思ってた」	"...Hey, what's with that reaction? Are you being serious? I thought you weren't interested in naughty stuff - you're always so dull."
+100	景次	「おっぱい大好きー、太もも大好きー、お尻大好きー、二の腕大好きー、水着大好きー」	"Actually, I love boobs! I love legs! I love butts! I love girls' upper arms! Swimsuits are the best!"
+101	景次	「これでいいか？」	"Are you happy now?"
+102	茱萸子	「にゃははは、ぜんっぜん感情籠もってないじゃん。それに、そーゆーことを言う場合、本命はあえて避けるっていうよね。ということは――」	"Nyahahaha, that didn't sound very convincing. And y'know, when people come out with stuff like that, they usually don't mention the one thing that they're really into. Which means..."
+103	茱萸子	「ズバリ、耳フェチだ！」	"You have an ear fetish!"
+104	景次	「……は？」	"...Huh?"
+105	茱萸子	「そっかぁ、ゴメンね気付かなくってぇー、いつもヘッドフォンしてるから、隠れてて歯がゆい思いをさせちゃってたねぇ～、んー♪」	"I see. I'm sorry I didn't realize it sooner! I must've been acting like such a tease, keeping 'em hidden under a pair of headphones the whole time! ♪"
+106	景次	「時々、おまえのそのスラスラと出てくるからかい文句に、感動にも似た感情を覚えるよ」	"Sometimes I'm seriously impressed by how seamlessly you slip into making fun of me."
+107	茱萸子	「ちょ、そういう反応やめてよね。そこは冗談で乗ってくれないと、コッチだけがバカみたいじゃんかー！」	"Hey, that's not how you're meant to respond. You're supposed to joke around too, or else I just end up looking like an idiot!"
+108	景次	「いや、その格好でいる時点で、もうこっちは追いつけないレベルというか……別次元？」	"Well, as long as you're in that outfit, there's no way I'm gonna keep up with you - you're on a whole other level."
+109	茱萸子	「うっさい。別次元言うな、別次元って。ただの茶目っ気のレベルでしょーが」	"Shut up. You don't need to put it like that. 'A whole other level'...? I'm just being a little playful, that's all."
+110	茱萸子	「それにー、こうして涼んでるのにもちゃんと理由があるんだよ？」	"And, y'know... There's a good reason why I'm cooling myself off like this."
+111	景次	「…………あるのか？　理由が？　論理的な？」	"...Really? There's a reason? A logical one?"
+112	茱萸子	「オイコラ、そのマジで意外って顔やめなさい、流石のあたしも傷つく」	"Hey, don't look so surprised. You're gonna hurt my feelings."
+113	景次	「で、なんだよその理由って。怖い物見たさで聞いてみたいんだが」	"So, what is it? Just asking out of morbid curiosity."
+114	茱萸子	「あのね……まあいいや。こうしてるのはね、マスドライバーのため」	"Um... OK, fine. I'm doing this for the sake of the mass driver."
+115	景次	「珍説だったかー、やっぱり茱萸子だなぁー」	"What a novel idea... Only you could come up with something like that."
+116	茱萸子	「なっ……！　ちょっと待って最後まで聞いて！　この暑さで悩んでても名案なんて出ないでしょ！　だからこうして身も心もリフレッシュしてだねぇ――！」	"Wha-!? Wait a minute, hear me out! Isn't it hard coming up with any decent ideas in this heat? I'm working to refresh both my body %i1and%id my mind!"
+117	景次	「で、その名案の尻尾でも掴めたか？」	"So, %i1has%id it helped you come up with any decent ideas?"
+118	茱萸子	「…………景次、本気のＭ字開脚って見たくない？」	"...Keiji, don't you wanna see me with my legs wide open?"
+119	景次	「エロネタで誤魔化すな。なんにも思いついてねぇじゃねーか！」	"Stop distracting me with dirty jokes. You haven't thought of anything!?"
+120	茱萸子	「いやぁ……なははは、普通に楽しんじゃって……面目ない」	"Well... Hahahaha, I'm just enjoying myself over here... Sorry."
+121	景次	「ったく……まあいいけどよ。ちょっとはアイデア出そうと頑張ってたのは認めよう」	"Geez... Fine then. I'm grateful to see you applying yourself, and trying to come up with new ideas."
+122	茱萸子	「なんで上から目線ー」	"Why are you acting like my superior all of a sudden?"
+123	景次	「今日、じーちゃんがいてもコレしてたか？」	"Would you have done the same thing if Gramps had been here today?"
+124	茱萸子	「するわけないじゃん！」	"Of course not!"
+125	景次	「ほら、俺のことナメてる。そんなヤツは下に見られて当然！！」	"See? You've got no respect for my authority at all. That's precisely why you're underneath me!!"
+126	茱萸子	「ぐぬぬ……言い返せない」	"Grr... I guess that makes sense."
+127	景次	「…………」	"..."
+128	茱萸子	「――――あ！　違うって景次、コレは信頼の証。景次ならわかってくれるっていう――」	"...Ah! Actually, Keiji, this just goes to show how much I trust you! It's 'cause I know how well you understand me that-"
+129	景次	「おまえ最初に『――あ！』って言ってるからな？　完全に思いつきで喋ってるのバレバレだからな？」	"The sudden gasp of inspiration there was proof enough that you're making all of this up on the spot, you know?"
+130	茱萸子	「ですよねー！　しくじったー！」	"I know, right!? I messed up!"
+131	景次	「――ったく」	"Honestly..."
+132		バシャバシャと脚を動かす茱萸子を見て苦笑する。	I smile wearily at Kumiko, who's splashing her legs about in the kiddie pool.
+133		あらかた藻掻き終わったあと、気が済んだのか茱萸子は急に大人しくなり――。	After splashing around for a little longer, she suddenly settles down, as if she's already had enough...
+134	茱萸子	「でも、別のことだって考えてたんだよ？」	"But I was thinking about something else too, y'know?"
+135	景次	「ほう、珍説その２か。聞こうか」	"Huh, bright idea number two? Let's hear it."
+136	茱萸子	「ったく……景次、しつこいよー？」	"C'mon Keiji... Drop it already."
+137	景次	「ははっ……で、なんだよ、その考えてた事って」	"Haha... So, what were you thinking about?"
+138	茱萸子	「あるねんのこと」	"About R-nen."
+139	景次	「マスドライバーのことだってそうだろ」	"How's that any different? The mass driver's for R-ne, isn't it?"
+140	茱萸子	「そーだけど、もっとこう、あるねん自身のことというか……色々順調にいって成功したら、あるねんって故郷を目指して飛んでいくわけじゃない？」	"Right - but I've been thinking more about R-nen herself... If everything goes well, she'll be flying back home through space, won't she?"
+141	景次	「そうだな、いくつかの惑星でスイングバイを利用して、方向転換と加速を繰り返してな」	"That's right. She'll use several planets on the way for a swingby, in order to accelerate and adjust her trajectory."
+142	茱萸子	「あー……そういうのも大事だけど、そういうことじゃなくてさ」	"Ah... Yeah, that's important too, but that's not what I wanna talk about."
+143	景次	「じゃあなんだよ？」	"Then what is it?"
+144	茱萸子	「あるねんって、宇宙に出てから故郷までずっとひとりぼっちじゃない？」	"Once she's in space, R-nen will be all alone until she arrives home, right?"
+145	景次	「あ――――」	"Ah..."
+146		そういえば、そうだ。	Now that she mentions it...
+147		宇宙に連れてくことばかり考えてて、その後のことを――いや、航行中のことは考えているが――アルネの気持ちに関してはすっぽり抜けていた。	Getting R-ne into space is all I've been thinking about. Anything beyond that - no, I'd considered the mechanics of her journey home, just not her personal feelings.
+148		“故郷に帰りたいという願い”	She wants to go back to her home.
+149		――それが叶うとしても、その道中は酷く孤独なのだ。	If her wish is going to come true, however, she's got an incredibly lonely journey ahead of her.
+150		――俺だって、母さんと流星を見た時、『宇宙空間に独り取り残されたらどうなるのだろうか？』――そう思って、孤独と恐怖を感じた。	When I went to watch that meteor shower with my mom, I wondered what would happen if you were left all alone in the void of space. It made me feel terribly lonely and scared.
+151	景次	「俺も、小さい頃にそんなことを考えて、震えてたっけかなぁ……」	"When I was little, I thought about something like that once. I ended up wracked with fear..."
+152	茱萸子	「だからさ、考えたんだけど……メールとかできたらいいのになーって。でも、やっぱ無理そうでしょ？」	"Yeah, and that's why I was thinking... Wouldn't it be nice if we could e-mail her or something? I guess that might not be possible, though."
+153	景次	「あー……どうだろうなぁ……１回検討してみないと」	"Ah... I wonder... I'll try looking into it."
+154	茱萸子	「あ、いや、ただの思いつきだし、最優先は無事に打ち上げることだから、そっち優先で！」	"Ah, no, it was just a passing thought. Launching her safely into space is our number one priority, so you should focus on that first!"
+155	景次	「それでもやっぱり、大事な意見だと思うぞ」	"Yeah, but I think you brought up something really important."
+156	茱萸子	「そ、そう？　まー、やっぱりあるねんもひとりの女の子だし……ね？」	"R-really? Well, R-nen is just a little girl, after all... Y'know?"
+157	景次	「……そうだな」	"...Yeah."
+158	茱萸子	「あはは……どーよ？　珍説じゃなかったでしょ？」	"Ahaha... What d'you reckon? It really was a bright idea, huh?"
+159	景次	「ああ、そうだな」	"Yeah, it really was."
+160	茱萸子	「なんか、素直に聞かれて、ちょっと調子狂っちゃうというかなんというか……」	"It feels a little crazy to have you seriously take my ideas into consideration though..."
+161	景次	「……優しいんだな、茱萸子は」	"...You're so thoughtful, Kumiko."
+162	茱萸子	「――――！」	"...!"
+163		俺の呟きに、茱萸子は一瞬ちいさく飛び上がったかと思えば、すぐさまヘッドフォンを装着した。	Apparently startled by what I just muttered, Kumiko immediately puts her headphones back on.
+164		そしてそのまま、何事もなかったかのように平静を[・・・,2]装っている。	She's pretending to be calm, as if nothing's happened.
+165	景次	（聞こえなかったことにするつもりか……）	(Is she trying to act like she didn't hear me...?)
+166		ヘタ過ぎる。	What a dreadful actress she is.
+167		でも、そんな彼女だから、先ほどのようなことを思いついたのだろう。	Though I guess the fact that she wears her heart on her sleeve like that is what helped her come up with the idea in the first place.
+168		……有り難い話だ。	And I'm truly grateful for that.
+169	景次	「んじゃ、俺、そろそろ仕事に戻るな。おまえもテキトーに戻れよ」	"All right, I'm going back to work. You should go back soon, too."
+170	茱萸子	「了解――ッス」	"Yes sir!"
+171		……そこで即返事したら、音楽聞いてないことがバレバレだぞ。	...The immediacy of her reply makes it pretty clear that she's not actually listening to music.
+172		なんて内心苦笑しながら、ふと気付いたことが口をついた。	Smiling inwardly, I decide to bring up something that just came to mind.
+173	景次	「そういや茱萸子」	"By the way, Kumiko."
+174	茱萸子	「ん？　なーにー」	"Hm? What?"
+175	景次	「おまえ、その水着、ウチから着てきたのか？」	"Did you put that swimsuit on at home this morning?"
+176	茱萸子	「んー、そだよー？　わざわざこっちで着替えるの面倒じゃん」	"Hm? Well, yeah. It'd be a pain to get changed here."
+177	景次	「で、代えは持ってきてるのか？」	"So did you bring a change of underwear?"
+178	茱萸子	「――――」	"..."
+179	茱萸子	「ああああああああああああああああああああああああああああっ！！！！？？？」	"Ahhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh!!!"
+180		――こうして、リフレッシュどころじゃなくなった茱萸子さんでした。めでたしめでたし（？）。	My remark makes Kumiko forget all about refreshing herself, and I guess all's well that ends well (?)
+181	志乃	「ごめんねー、%D$vl1;景くん。%D$vl2;準備で忙しいのに、%D$vl3;買い物だけじゃなくて散歩にまで付き合わせちゃって」	"Sorry Kei. I know you're busy with the preparations. Thanks for taking the time to go out shopping with me - and coming along for a little walk too."
+182	景次	「いや、全然問題ないよ。この前の海でも思ったけど、やっぱり誰かと出かけるのは楽しいし」	"No problem. At the beach the other day, I realized again how much fun it is simply going out and spending time with others."
+183	志乃	「あはは、楽しかったよねー、%D$vl1;海」	"Hahaha, it was so much fun, wasn't it?"
+184		ええ、綺麗な虹も見られましたし。	Yeah. The sights were pretty spectacular, too.
+185		――とは、さすがにこの場では言わないが。	...But I'll refrain from mentioning that right now.
+186	志乃	「また、%D$vl1;行きたいね」	"I'd love to go again."
+187	景次	「……そーですね」	"...Yeah, me too."
+188		あえて、『みんなで』という言葉を使わなかった。多分、お互いに。	It was probably a conscious decision that neither of us used the words, "with everyone."
+189	志乃	「ねえ、%D$vl1;景くん」	"Hey, Kei."
+190	景次	「どうしました？」	"What's up?"
+191	志乃	「ちょっと、座っていーかな？」	"Can we sit down for a bit?"
+192	景次	「ええ、いいですけど……？」	"Yeah, sure...?"
+193		座ろうとする志乃さんに手を貸し、俺もその隣に腰掛ける。	I lend Shino a hand as she sits down, before sitting next to her.
+194		河原は水辺というだけあって涼しく、頬を撫でる程度の風がくすぐったい。	We're on the riverfront, and there's a cool breeze wafting up from the water. It tickles a little as it grazes my cheeks.
+195	志乃	「覚えてる？%D$vl1;　ちょっと前、%D$vl2;ここでお仕事してるときに、%D$vl3;アルネちゃんが落ちてきたこと」	"It's not that long ago that R-ne landed here while you guys were working. Do you remember?"
+196	景次	「ええ、あんな出来事、そうそう忘れられませんよ」	"Yeah, I'm not going to forget about that any time soon."
+197	志乃	「ま、そーだよね、%D$vl1;あはは。……%D$vl2;あれから、%D$vl3;色んなことがあったよね……%D$vl4;ほんっと、%D$vl5;いろんなことが……」	"Well, I guess not, ahaha. ...So many things have happened since then, though. So many things..."
+198	景次	「ですねー。宇宙海賊たちが来てからは特に」	"Yeah, especially after the space pirates arrived."
+199	志乃	「ほんとーだよ、%D$vl1;網で吊り上げられたり、%D$vl2;そのまま捕まったり……」	"Tell me about it. We got captured in a net and whisked away..."
+200	志乃	「でもね、印象に残ってるのは%D$vl1;そーゆーんじゃないんだ」	"But those aren't the things I remember the most."
+201		志乃さんは自身を抱くような仕草を見せて――。	Shino wraps her arms around her knees...
+202	志乃	「アルネちゃんに御飯を食べさせたり、%D$vl1;一緒に買い物したり、%D$vl2;お風呂に入ったり……%D$vl3;そーゆー、%D$vl4;なんでもなーいことばっかりなの」	"All the times I fed R-ne, or went shopping with her, or bathed with her... It's those little things that really stay with me."
+203	志乃	「真剣に本を読んでたり、%D$vl1;ボーッとしてる横顔とか、%D$vl2;ハッキリと思い出せるの」	"That serious expression she gets when she's reading, or how vacant she can get when she's spacing out... It's those things that are engraved in my memory."
+204	景次	「……志乃さんは、アルネの世話をずっとしてましたからね」	"No wonder, considering that you've been taking care of her this entire time."
+205	志乃	「もうすっかり成長して、%D$vl1;手がかからなくなっちゃったけどね」	"She used to be such a handful, but it's like she's all grown up now."
+206	志乃	「でも、なんでだろ、%D$vl1;わたしの中のアルネちゃんって、%D$vl2;まだまだあの頃のままで残ってて……」	"But, for some reason... In my mind, R-ne's still that same clueless little girl she used to be..."
+207	志乃	「ことあるごとに、%D$vl1;そういう態度で今のアルネちゃんに接して、%D$vl2;子供扱いするなって言われて――」	"When I approach R-ne with that kind of mindset, though, she tells me not to treat her like a little kid."
+208	志乃	「あー、%D$vl1;大きくなったんだなーって、%D$vl2;そのたびに思っちゃうの」	"And every time that happens, I realize again how much she's matured."
+209	景次	「…………」	"..."
+210	志乃	「あ……わたし、%D$vl1;いきなりなんの話してるんだろうね。%D$vl2;あははは」	"Ah... I wonder what I'm on about! That really came out of nowhere, ahahaha."
+211	景次	「いや、いいですよ。俺も最近、来たばかりのアルネのことよく考えますから」	"It's fine. I've been thinking about R-ne a lot too lately, especially about when she first arrived."
+212	景次	「それこそ、俺だって思い浮かぶのは、本当に最初の頃の、無邪気な顔で寝てるアルネばっかですよ」	"Yeah. The first thing that springs to mind when I think of R-ne is that angelic look she used to get when she was sleeping, right after we met her."
+213	志乃	「……景くん」	"...Kei."
+214		見つめ合い、頷き合う。お互い、同じものを感じてるのだと、確認するように。	We look at each other, and nod, as if confirming that we really are experiencing the same emotions.
+215	景次	「……これって、別れが近いからなんでしょうね」	"Maybe it's because we'll be parting ways soon."
+216	志乃	「たぶんねぇー。%D$vl1;ちゃんと子離れしないと」	"Probably. It's like we're letting go of our own child."
+217	景次	「いや、そもそもいつ親になったんだって話ですけどね」	"Wait, when did we become her parents?"
+218	志乃	「だねぇ……%D$vl1;あははははっ」	"I  know, right... Ahahahaha!"
+219		笑いあって、思い出を共有し合って、黙り合って。	We laugh together, lost in shared memories, before falling silent.
+220		風が頬を撫でるのすらためらうようになった頃。	Then, when even the wind has died down...
+221	志乃	「……でも、いつの間にかなってた」	"...Time really has flown by, hasn't it?"
+222	景次	「ですねぇ……」	"Yeah, it really has..."
+223		思わず、自然にそう漏らしていた。	Inadvertently, I blurt out something else.
+224	景次	「アルネはいなくなる」	"R-ne's going to be leaving us very soon."
+225	志乃	「うん」	"Yeah."
+226	景次	「寂しいですよね」	"I'm going to miss her."
+227	志乃	「……うん」	"...Me too."
+228	景次	「でも、あいつの思うままにしてやりたいですね」	"But I do want to make sure we grant her wish."
+229	志乃	「…………うんっ」	"...Yeah."
+230		隣から聞こえる声が、ちょっと揺れてた気がしたが、まあ気のせいだろう。	The voice coming from beside me sounds a little shaky, but I might just be imagining it.
+231		夕日が綺麗だ。	The sunset is beautiful that night.
+232		世界を朱く染めあげている。	It dyes everything scarlet.
+233		雲は我関せずと流れ続けて。	The clouds keep scudding past.
+234		世界は何事も起きないような顔をしてるのに。	And the world is at peace.
+235		きっとしばらくして、あの娘は故郷へと帰る。	But R-ne's about to leave it, and go home.
+236		――この空を越えて。	...Beyond those skies.
+237	景次	「今日はありがと、志乃さん」	"Thanks a lot for everything today, Shino."
+238	志乃	「ふぇ、%D$vl1;なにが？」	"Huh? What do you mean?"
+239	景次	「気晴らしに連れだしてくれて」	"You really helped me unwind."
+240	志乃	「あ……いや…………%D$vl1;やっぱバレバレだった？」	"Ah... Um... Was I that obvious?"
+241	景次	「うん、バレバレ」	"Yeah. I knew what you were up to."
+242	志乃	「あはは……でも、%D$vl1;景くんのためだけっていうんじゃないんだ。%D$vl2;わたしも、話したいこと、%D$vl3;たくさんあったから」	"Ahaha... But it wasn't just for your sake. I had a lot of things I wanted to talk about, too."
+243	志乃	「でもまあ、%D$vl1;いざとなったらアルネちゃんのことばっかりだったけど」	"Though I guess we just ended up talking about R-ne again."
+244	景次	「ほんと、俺たち、あいつに振り回されっぱなしですよね」	"It's like our entire lives revolve around her now."
+245	志乃	「だね、%D$vl1;あはは」	"Yeah. Ahaha."
+246		朱い顔を見せ合い、笑い合う。	We look at each other and laugh, our faces bathed in crimson sunlight.
+247		――それでも。	And yet...
+248	志乃	「――でも、%D$vl1;本当に楽しいよね」	"...It's such fun, though."
+249	景次	「ええ」	"Yeah."
+250		――『楽しいよね』。	..."It's such fun."
+251		そうして過去形で語られなかった言葉に、胸が痛む。	My heart aches a little to hear her say that in the present tense.
+252		同時に、温かいなにかを感じる。	Though there's real warmth in her words.
+253	志乃	「悩んで、不安になって、正解なんて全然わからなくて戸惑ってたのに」	"She caused us a lot of worry and anxiety, and we never knew if we were doing anything right."
+254	志乃	「でも、%D$vl1;振り返るとなんだか、%D$vl2;不思議と充実してて……」	"But looking back on everything, I feel strangely satisfied..."
+255	志乃	「何気ないことが、全部、愛おしく感じちゃうんだよね」	"All those silly things we went through together - they all feel so dear to me now."
+256	景次	「…………ですね」	"...Yeah."
+257		何気ない、不安や喜びの混じった、不格好な思い出たち。	Those "silly things" we went through were tinged with moments of both joy and real worry; my memories of this summer are mixed.
+258		それはパズルのようにピタリと嵌まったりはしないけれど、集まって美しいモノを見せてくれる。	They don't fit neatly together like the pieces of a puzzle. But, woven together, they do form something beautiful.
+259		ただひとつ、俺たちの思い出という形を取って。	But I guess that's how our memories do tend to take shape.
+260	志乃	「なんか、%D$vl1;幸せだよね」	"I feel so happy right now."
+261	景次	「ええ、もったいないぐらいに」	"Yeah. It feels almost too perfect."
+262	志乃	「えへへ……%D$vl1;けーくん」	"Ehehe... Kei."
+263	景次	「な、なんですか？」	"W-what?"
+264	志乃	「んーん、%D$vl1;呼んだだけ%f源ノ角ゴシックB;#00ff92cb;♥%fuser;#;」	"Mm-mm, it's nothing - I just wanted to say your name. ♡"
+265	景次	「…………なんですか、それ」	"...What's up with you, Shino?"
+266	志乃	「呼びたくなっちゃって」	"I just felt like it."
+267	景次	「…………」	"..."
+268		こちらを見つめる視線はどこまでも優しくて。	She looks at me - so, so tenderly.
+269		それに俺はドキドキを隠せなくて――。	I must have been unable to hide how fast my heart was beating...
+270		それが伝わったのか、志乃さんも次第に顔を真っ赤にして――。	...Because Shino's face turns bright red then, as if she's picked up on it.
+271	志乃	「な、%D$vl1;なに言ってるんだろうね。%D$vl2;感傷に浸り過ぎちゃって恥ずかしい。%D$vl3;うん、も、%D$vl4;もう帰ろうっ。ねっ――」	"W-what am I blabbering on about? It's not like me to get all mushy - how embarrassing. Anyway, l-let's go home, OK?"
+272	志乃	「あ――っ」	"Ah...!"
+273	景次	「志乃さんっ！」	"Shino!"
+274		慌てて立ち上がろうとした彼女が、足を滑らせ、その上体を浮かせる。	Trying to stand up in a hurry, Shino slips, and topples over backwards.
+275		俺は慌てて抱きかかえようとして――。	I panic, and try to catch her...
+276	景次	「――つぅ、大丈夫ですか、志乃さん」	"...Ack! Are you all right, Shino?"
+277		なんとか手を差し込んで、志乃さんが頭を打つのだけはカバーしたけど、結局押し倒すように倒れ込んでしまった。	I manage to get my hand underneath her head in time to keep her from banging it, but then I lose my balance too, and tumble down on top of her.
+278	志乃	「あ、あぅ……」	"Ah, uh..."
+279	景次	「？　どこか、打ち、ました……」	"...? Are you hurt anywhere...?"
+280		そこまで言ってようやく気付く。	It's then that I finally realize...
+281		――近い。	...we're incredibly close.
+282		慌ててどこうとするが、志乃さんを庇うために手は彼女の頭の下だ。	Flustered, I try to move away, but the hand I used to protect her is pinned beneath her head.
+283	景次	「あ、あの……志乃、さん……」	"Ah, um... Shino..."
+284	志乃	「あ、%D$vl1;う……え、%D$vl2;えと……あの、景くんは……%D$vl3;大丈夫？」	"Ah... Uh... U-um... Are... you all right, Kei?"
+285	景次	「……その、身体は、どこも」	"Um... I'm not injured, at least."
+286	志乃	「そうなんだ……%D$vl1;じゃあ、えと、%D$vl2;身体じゃないところは？」	"I see... Um... How about otherwise?"
+287	景次	「それは――」	"That's..."
+288		さっきのドキドキなんて比じゃない。今にも心臓が爆発しそうだ。	The fluttering I felt in my chest a moment ago is nothing compared to this; my heart's about to burst.
+289		志乃さんの顔を、こんな間近で見るのは――いつ以来だ？　いや、しょっちゅうある気もするけど――。	How long has it been since I last saw Shino's face up close like this? No, I suppose it's happened often enough recently, but...
+290		こんな、状況――は――。	Not... like this...
+291	志乃	「…………景、くん……？」	"...K-Kei?"
+292	景次	「…………」	"..."
+293		ああもう、そんな顔で見ないでくれ。そんな声で呼ばないでくれ。	Come on, don't look at me like that. Don't say my name - not like that.
+294		決定的――じゃないか。	It's bound to make me lose it.
+295	景次	「志乃……さん」	"Shino..."
+296		その名前を呼んでしまう。	I say her name too.
+297		決意も覚悟もないまま、自然に漏れた声。	I wasn't planning to, but it just slipped out.
+298		それに、志乃さんは――。	And besides, Shino is...
+299	志乃	「ん」	"Mm."
+300		小さく喉を鳴らして、目を閉じて――。	With that one, soft utterance, she closes her eyes...
+301	アルネ	「あー、いたー。%D$vl1;ケージ、シノー！」	"Ah, there you are! Kayjee, Sheeno!"
+302	志乃	「うはあああああああああああああああああああああ！！！！」	"Uwaaaaaaaaaaaaaaaaaaaaaah!!!"
+303	景次	「おわあああああああああああああああああああああ！！！！」	"Whoooooooooooooooooooooaah!!!"
+304		声をかけられ、思わず飛び上がった。	The sudden voice makes us jump.
+305		見れば、アルネが遠くからこちらに手を振っていた。	I look up, and see R-ne waving at us from afar.
+306	志乃	「ア、アアアアアアアルネちゃん、%D$vl1;むむむ、%D$vl2;迎えに来てくれたのー？」	"R-R-ne! D-d-d-did you come to pick us up?"
+307	アルネ	「んー！%D$vl1;　もう晩ご飯の時間ー！%D$vl2;　おなかすいたー！%D$vl3;　ほら、早く帰るのー！」	"Nn! It's almost dinnertime! I'm hungry! Hurry, let's go home!"
+308	志乃	「う、うん、%D$vl1;わかったー。%D$vl2;今行く！　行くねー！！」	"O-OK, got it. We're on our way!!"
+309		志乃さんの返事に大きく頷き、アルネが先に先にと行ってしまう。	I give a big nod in assent, and R-ne walks off ahead of us.
+310	志乃	「ビックリしたぁ……」	"That scared me..."
+311	景次	「ですね……はぁ……」	"Right...? Phew..."
+312		『でも、助かったかも』そんな顔を、お互いにしている気がした。	We look at each other, both aware that R-ne may just have saved us from ourselves.
+313		――って、気恥ずかしい。何か喋らないと――。	This is kind of embarrassing. I ought to say something...
+314	景次	「探して迎えに来てくれたのは嬉しいけど、メシの話しかしてないぞあいつ……」	"I'm happy that she came searching for us, but is dinner all she can think about...?"
+315	志乃	「ふふっ、懐かしい」	"Heh heh, that sure takes me back."
+316	景次	「志乃さん？」	"Shino?"
+317	志乃	「あのね、%D$vl1;小さいとき、%D$vl2;わたしが家出しようとして、%D$vl3;でもできなかったことがあってね」	"When I was little, I once tried to run away from home. But in the end, I couldn't go through with it."
+318	志乃	「そのとき、%D$vl1;ここで途方に暮れてたらさ、%D$vl2;景くんが探して迎えに来てくれたの」	"I was sitting right here, wondering what to do, when you came looking for me, Kei."
+319	景次	「ありましたっけ、そんなこと……」	"I don't remember this at all..."
+320	志乃	「あったよー？%D$vl1;　そして、%D$vl2;今のアルネちゃんみたいに、%D$vl3;早くご飯が食べたいーって、%D$vl4;ひとりで先に帰って」	"It really happened! And just like R-ne, you just said that you were hungry, and then went off again by yourself."
+321	景次	「あー……思い出した、そんなことありましたね」	"Ah... I remember that now, yeah."
+322	景次	「あのとき、最初は橋の向こうまで探しに行って見つけられなくて、そしたらこっち側に座ってるのを見つけて」	"At first, I went looking for you on the other side of the bridge, but I couldn't find you. And then I saw you sitting over here."
+323	景次	「――で、戻ろうとしたら、ちょうどこの橋が跳ね上がり始めて――」	"...But when I tried to go back, the drawbridge started to lift..."
+324	志乃	「で、%D$vl1;戻るのを待ってたら、%D$vl2;今みたいに陽が落ちちゃったんだよね。%D$vl3;それですっかり景くんお腹空いちゃってたんだね」	"And while you were waiting for it to drop back down, the sun started to set - just like today. You must have gotten really hungry in the meanwhile."
+325	景次	「――――」	"..."
+326	志乃	「景くん？%D$vl1;　どーしたの？」	"Kei? What's wrong?"
+327	景次	「そうだ、これだ――！！」	"That's it!!"
+328	志乃	「え、%D$vl1;ちょ……%D$vl2;なに？%D$vl3;　なにがなの？」	"Huh? Hey... What? What's it?"
+329	景次	「すみません志乃さん、俺、思いついたんです！　みんなのところに行ってきますから、先にアルネと帰っていてください！」	"I'm sorry, Shino. I just thought of something. I need to go and tell everyone - you should head off home with R-ne."
+330	志乃	「え、%D$vl1;ああ、%D$vl2;うん。%D$vl3;じゃあ、%D$vl4;あとで晩ご飯持っていくねー」	"Huh? Ah, got it. I'll bring you some dinner later then, OK?"
+331	景次	「ありがとうございます！　じゃあ！！」	"Thanks a lot! See you!"
+332		別れの挨拶もそこそこに、俺は駆けだしていた……。	With a hasty goodbye, I start running off...
+333	ユニィ	「跳ね上げ橋を使ったマスドライバーですか……」	"You want to stick the mass driver on top of the drawbridge...?"
+334		急遽みんなを集めて行った説明を受けて、ユニさんが思案げに呟いた。	Everybody gathered together in a hurry to listen to my idea. Yunie mutters something, seemingly lost in thought.
+335	景次	「ああ、どうかな！　今説明したとおりだけど、いけると思うんだ」	"Yeah, what do you think!? It might sound a bit simplistic the way I tell it, but I think it'll work."
+336	ユニィ	「たしかに、%D$vl1;角度は付けやすいですし、%D$vl2;なにより砲身全体を橋に立てかけられるので、%D$vl3;固定しやすくなりますね」	"You're right. It should help us to create the right angle, and if we set the whole cannon barrel upright against the bridge's surface, it'll be easy to fix in place."
+337	景次	「ああ、色々な問題がコレで解決する気がするんだ」	"Yeah, I feel like this should solve a lot of our problems."
+338	茱萸子	「あー、%D$vl1;盛り上がってるところ申し訳ないけど、%D$vl2;あたしも、%D$vl3;作業中に思いついたこと発表して……%D$vl4;いいかな？」	"Ah, sorry to interrupt you when you're all worked up like this, but... can I mention something I came up with during work today as well?"
+339	景次	「……ん、なんだ？」	"...Sure. What is it?"
+340	茱萸子	「えとさ、%D$vl1;あの煙突って元々は海賊船の主砲だったわけだよね？%D$vl2;　なら、%D$vl3;海賊船に取り付けて、%D$vl4;海の中から撃つってのはどうかなーって……」	"Um, the chimneys were originally the pirate ship's cannon, right? So how about we put the cannon back on the ship, and launch R-ne from the sea...?"
+341	景次	「なるほど、海の中から……か。それなら角度も付けやすいし、なにより宇宙船の大砲だから威力も充分そうだけど……」	"I see, a maritime launch... That should give us the right angle too, and as it %i1is%id a spaceship's cannon it should be able to handle that, but..."
+342	ユニィ	「名案ではありますし、%D$vl1;最初に検討もしましたが、%D$vl2;それは無理です。%D$vl3;フェリダエは動かせません」	"It's a good idea, but we've already considered it, and ultimately concluded that it's impossible. We just can't move the S.S. Felidae from its current location right now."
+343	茱萸子	「……？%D$vl1;　リリがいれば、%D$vl2;フェリダエは動くんじゃないの？」	"...? Isn't Lily able to move it for us?"
+344	ユニィ	「動かすこともままならない状態ですので、%D$vl1;潜水、%D$vl2;そして姿勢制御をするほどの燃料は残っていません」	"Technically, yes, but it wouldn't do much good. We don't have enough fuel left for diving, nor maintaining attitude control."
+345	茱萸子	「……あー、%D$vl1;なるほど。%D$vl2;たしかにそれは無理だね」	"...Ah, I see. I guess that's not an option then."
+346	景次	「俺もそれを聞かされて、最初に砲台を提案したんだよなぁ」	"When I heard that, I suggested we build a base for the cannon first."
+347	茱萸子	「あー、もう検討済みでしたか。%D$vl1;お恥ずかしい……%D$vl2;うぅ」	"Ah, so you'd already ruled it out. That's kinda embarrassing... Uh..."
+348	景次	「わりぃ、話してなかったな」	"Sorry for not telling you about it."
+349	志乃パパ	「んで、けー坊は、橋を砲台として使えば――って思いついたわけだな？」	"So, K-boy, is that how you came up with the idea of usin' the drawbridge as a launchpad?"
+350	魚政	「でもよ、あの橋ってもう、何年も動いてるところ見たことねーぞ。大丈夫カァ？」	"But I ain't seen that bridge get used in years. Is this really gonna work?"
+351	八百屋	「だなぁ。ヴォークスの工場があった頃は、船の行き来もたくさんあったからしょっちゅう跳ね上がってたけどよ……」	"Dunno... When we had the VORKS factories, we used to raise the bridge for passin' ships all the time, but now..."
+352	志乃パパ	「でもよ、動いたとしても、橋ってのはぐわんぐわん揺れんだぞ？　跳ね上げ橋ともなると更にだ」	"Besides, y'know, even if we manage to raise the bridge, won't it end up swayin' back and forth? It's a drawbridge, after all."
+353	景次	「それを逆に利用して、振動を殺せるように改良できないかな？」	"Can't we use that to our advantage - to absorb the cannon's vibrations?"
+354	電気屋	「なるほど……振動に強いものを作るんじゃなくて、あえて相殺する方向でいくわけか。それならどうにかできそうだね」	"That makes sense... Instead of buildin' something strong enough to withstand 'em, you wanna use something flexible, to offset 'em. Sounds feasible."
+355	志乃パパ	「そうか……算段が立つなら、いい案なんじゃねぇか？」	"I see... If you think you can manage it, then I don't see why not."
+356	肉花	「ああ、この際撃った衝撃で橋がぶっ壊れても問題ねぇ、また新しく造ってやらぁ！」	"Yeah, and if the shockwaves end up breakin' the bridge, it don't matter! We'll just build a new one!"
+357	乾湯主人	「まーた、オメェは適当なこと言いやがって……といいたいところだが、いいじゃねぇか、派手にいこうや！」	"I was gonna complain about your easygoin' attitude, but... that plan sounds fine to me - let's go all out with it!"
+358	リリ	「んだな。%D$vl1;あそこならフェリダエから物資も運びやすいし、%D$vl2;海と繋がっているからマスドライバーも移設しやすいしな」	"OK then. The bridge isn't too far from the S.S. Felidae, and the river leads out to the ocean, so it'll be easy to carry the mass driver and our other equipment over."
+359	電気屋	「万が一なにかあって火が出ても、水はたくさんあるしなぁ」	"And there's plenty of water, in case somethin' catches fire."
+360	ユニィ	「試してみる価値はありますね」	"I think it would be worthwhile giving it a try."
+361	景次	「でしょう！？　よぉーーーっし！　決定でいいんですよね！」	"Yeah! All right! So it's been decided then!?"
+362	志乃パパ	「ようし、そうとなりゃぁ、早速移設準備だぁ！　いくぞおめーら！」	"OK, let's start movin' stuff over there right away! Let's go, folks!"
+363	みんな	『「「「「おーーー！！」」」」』	"Yeah!!"
+364	志乃	「もー、『おー』じゃないって、%D$vl1;おとーさん」	"Geez, Dad. Now's not the time for that."
+365	志乃パパ	「志乃……おめー、いつの間に」	"Shino... When'd you get here?"
+366	アルネ	「アルネもいるー」	"R-ne is here too."
+367	景次	「どうしたんですか？」	"What's up?"
+368	志乃	「みなさん晩ご飯まだですよね？」	"None of you have had dinner yet, have you?"
+369	景次	「あ……うん、そーだけど……」	"Ah... Yeah, you're right, but..."
+370	志乃	「そう思って、%D$vl1;アルネちゃんとおにぎり作ってきました。%D$vl2;作業をするなら、%D$vl3;ちゃんと食べてからにしてください」	"I thought that'd be the case, so R-ne and I made rice balls. If you're going to work tonight, at least have something to eat first."
+371	リリ	「さすが志乃、%D$vl1;メシのことになると気が利いてるな%D$vl2;！！」	"That's Shino for ya! She's so considerate - at least when it comes to food!!"
+372	ユニィ	「ああ、%D$vl1;リリ様の慇懃無礼さが光っていますね……」	"Ah, Lady Lily, that was quite the backhanded compliment..."
+373	魚政	「こいつぁありがてぇ！　よぅし、さっさと喰って、チャッチャとやっちまうぞ！」	"Thanks a lot! Awright, let's scarf these down an' get to work!"
+374	志乃	「あのー、%D$vl1;それでちょっと思ったんですけど、%D$vl2;いいですか？」	"Um, there's something else I've been a little concerned about... May I?"
+375	魚政	「あん、なんだい志乃ちゃん、改まって」	"Huh? What's wrong, Shino? Why so formal?"
+376	志乃	「皆さんここ最近、%D$vl1;ずーっとこの計画に手を貸してくれていますけど……%D$vl2;それぞれのお仕事は大丈夫なんですか？」	"It's so great how you've all been helping us out with this project, but... How about your own jobs? Are you managing all right?"
+377	魚政	「…………」	"..."
+378	八百屋	「…………」	"..."
+379	肉花	「…………」	"..."
+380	志乃	「すみません、%D$vl1;実はおかみさんたちにその、%D$vl2;色々言われてるんですけど……」	"I'm sorry. The truth is, your wives have been nagging me about it..."
+381	アルネ	「具体的にはこう。%D$vl1;『あーあー、%D$vl2;ウチの旦那には炭水化物と水だけやっときゃいいから、%D$vl3;好きに使っちゃって』――%D$vl4;という具合」	"One of them told R-ne that as long as we kept you 'fed and watered,' we could use you as we wanted."
+382	肉花	「ああ、今のはウチのカーチャンか……」	"Ah, that musta been my wifey..."
+383	志乃	「あはは……あの、%D$vl1;こういうのもなんなんですけど、%D$vl2;コレを食べたら今日は早く帰ってあげてください。%D$vl3;作業は明日以降にしましょう」	"Ahaha... Um, yeah... So please go home once you've finished eating. You can continue working on it tomorrow."
+384	魚政	「いや、でもよぉ、鉄は熱い内に打てっていうだろぉ？　思い立ったが吉日、早いに越したことはねぇぜ！？」	"But Shino, don't they say ya gotta strike while the iron's hot? We gotta seize the moment - gotta get this thing movin' as soon as we can, don't ya think!?"
+385	志乃	「でも――」	"But..."
+386	アルネ	「それで、%D$vl1;倒れたらどーするの！%D$vl2;　心配で、今度はシノが倒れるよ！」	"But what if you collapsed from overwork!? Then Sheeno might collapse too - from worry!"
+387	志乃	「ア、%D$vl1;アルネちゃんっ！！」	"R-R-ne!!"
+388	魚政	「ずーん」	"Hrrrmm..."
+389	八百屋	「ずーん」	"Hrrrmm..."
+390	肉花	「ずーん」	"Hrrrmm..."
+391		なんて脅しだよ……。	That's the most persuasive argument I've heard yet...
+392		いや、事情を良く知るウチの町内会じゃ効果は[てきめん,1]覿面だけども。	It's probably extremely effective against the town council members, who have a pretty good idea of the situation with Shino.
+393	志乃	「と、ともかく、%D$vl1;アルネちゃんも最初に%D$vl2;言ってましたよね？%D$vl3;　みんなの協力は有り難いけど、%D$vl4;無理だけはしないで欲しいって」	"A-anyway, like R-ne's said from the start, we're grateful for your help, but we don't want you to force yourselves."
+394	アルネ	「怪我と病気はダメ！%D$vl1;　そんなのでうちに帰れても、%D$vl2;うれしくない」	"No forcing yourselves - no illnesses! Or else I won't be happy, even if I can go home."
+395	志乃パパ	「はん、オレたちの負けだな。こんなガキンチョに心配かけてる時点で駄目だ」	"Hmph, looks like we've lost this one, guys. Can't have lil' kids worryin' over us."
+396	志乃パパ	「よし、んじゃー今日は解散だ！　しっかり休んで、あとはカーチャン孝行してやれ！」	"All right, let's call it a day! Get plenty of rest, and go see to yer wives!"
+397	みんな	『「「「「あーい」」」」』	"Yeah..."
+398	志乃	「えー、%D$vl1;なんでそんなに嫌そうなんですか……」	"Huh? Why do you all sound so unhappy?"
+399	ユニィ	「志乃様。%D$vl1;私はメイド喫茶という特殊な職場で働いてきたからわかります。%D$vl2;中年男性が帰りたがらないのは、%D$vl3;家に居場所がないからです」	"Miss Shino, I know the answer to that, thanks to the all time I've spent in a very particular workplace: the good old maid cafe. Once they hit middle-age, men never want to go home, because they simply don't feel 'at home' there anymore."
+400	みんな	『「「「「！！」」」」』	"...!!"
+401	景次	「あーあ、言ってはならないことを……」	"Ahh... I think that sort of thing is better left unsaid..."
+402	魚政	「うおおおおお！　カーちゃんがなんだ！　加齢臭がなんだ！　今夜は飲むぞ！　付き合え景次！」	"Wahhhh! Who cares about the wife!? Who cares if I stink a little!? I'm gonna go out drinkin' tonight! Come with me, Keiji!"
+403	肉花	「そうだそうだ！　贅肉の１０キロや２０キロ、お互い様だろぉ！　とことん付き合え！　けー坊！」	"You said it, man! Who cares if we put on an extra kilo or ten - or even twenty!? Let's go, K-boy!"
+404	志乃	「もう、みなさーーーん！%D$vl1;　話聞いてた？！%D$vl2;　帰ってくださいってばぁ！」	"Geez, everyone! Were you even listening to me!? Please, go home!"
+405	みんな	「やーーーーだーーーーー！」	"Don't wannaaaaaaaaaa!"
+406	アルネ	「この町の男連中は、%D$vl1;おっきい子供なの」	"The men in this town are like big kids."
+407	景次	「情け容赦ゼロかよ」	"No mercy, huh."
+408		――というわけで、その後結局オジサン連中は日が変わるまでゴネて酒盛りをしたのだが……その後のことは推して知るべしである。	In the end, the old guys drowned their sorrows well into the morning... You can probably imagine the consequences.
+409	景次	「……うぅ、酷い目に遭った」	"...Ugh, that was the worst."
+410		酔っ払いの相手は疲れる。	Drunk people are exhausting to deal with.
+411		乾さんの禿げ頭をパーカッションに、八百尚さんの裸踊りが始まったあたりで、帰りが遅いとマジギレした奥さん連中がやって来て……。	Around when Mr. Inui started drumming on his bald head, Mr. Yaonao dancing naked to the beat, their wives stormed in, demanding to know why they were still out so late...
+412	景次	「……大惨事だったな。店の中がめちゃくちゃだ」	"...What a disaster. The cafe's a mess."
+413		目に見えるところは片付いたが、逆に言えば見えない場所に寄せただけとも言える。	I cleaned it up as best I could, so it would at least %i1look%id clean... But I mostly just hid the trash out of sight.
+414		この荒れよう……この前、ヴォークスでここに乗り込んだ時の方がまだマシだった気がする。	It's total chaos... Even when we raided the place in our mechs the other day, it wasn't quite %i1this%id bad.
+415		ああいうときに奏さんがいたら、奥さん連中にうまく言って平和に解散となってたんだけど――。	If only Ms. Kanade had been there, she'd have been able to make peace between the guys and their wives, and ensure that everybody went home...
+416	景次	（奏さん、か……）	(Ms. Kanade, huh...)
+417		思わず、足下――天使が捕らえられている方向を見る。	I look down at my feet. She's still locked up on the deck below at the moment.
+418		おじさんたちと一緒に楽しくお酒を飲んでいたのは、奏さん……だよな？	When Ms. Kanade went drinking with the guys, she was always herself... wasn't she?
+419		そういや、天使はいつ奏さんを乗っ取ったのだろう。	I wonder when, exactly, the angel possessed her.
+420		数年前、この町に来て俺のカウンセリングをしてるときは、もうすでに天使は奏さんを操っていた。	She was already under the angel's control when she came into town a few years ago, providing counselling to me.
+421		……でも、どう考えても、お酒を飲んだり、アルネたちを可愛がってる奏さんは、素の奏さんに思えた。	...But I can't help but believe that the drunk I knew, the one who always doted on R-ne so much, was the real Ms. Kanade.
+422		天使は、要所要所でしか現れてこないんだろうか……。	Maybe the angel only shows up when she needs to...
+423	景次	（――やめよう。これ以上考えても詮無いことだ。答えは、本人しかしらないことだ）	(...Enough. It's pointless to mull this over any longer. Only she knows the real answers.)
+424		今は、アルネを宇宙に帰すことが優先だ。	Right now, getting R-ne back to space is my top priority.
+425		奏さんのことは、それからでも遅くない。	I can deal with Ms. Kanade after that. I won't be leaving it too late.
+426	景次	「それにしても、さっきは本当にすごかったな……」	"Anyway, that really was a sight to behold..."
+427	景次	「俺も奥さんをもらったら、あんな風になるのだろうか……」	"I wonder if I'll end up like that, too, once I get married..."
+428	ユニィ	「ご安心を景次様。私は夫を立てます。%D$vl1;ええ、%D$vl2;それはもうこれでもかというぐらい立てますとも！」	"Rest assured, Master Keiji, I shall treat my husband with the respect he's due. I'll give you all the respect you can handle!"
+429	景次	「ユニさん、近い近い……！」	"Yunie, you're too close...!"
+430		いきなり出て来てなにを強調してるんだこの人は。	What's she on about now? And where did she come from?
+431	ユニィ	「それにしても、スゴイ惨状ですね。%D$vl1;手伝います。%D$vl2;子分のみんな、%D$vl3;よろしくおねがいします」	"In any case, this place is a disaster. Let me help you. Underlings, you help out too."
+432	子分Ａ	「ニャン・ナー……」	"MEOW NAH..."
+433	景次	「ユニさんのお願いを嫌がってるのを初めて見た……」	"I've never seen them disregard your orders, Yunie..."
+434		まあ、どんちゃん騒ぎのあとに嵐が来たような惨状だしな。	Well, after all our merrymaking, the place does look like a typhoon hit it.
+435		それでも子分達はダラダラと片付けを始めた（渋々働いてるのがわかるロボってスゴイよな……）。	Despite grumbling about Yunie's orders, the underlings reluctantly start tidying up. (It's pretty amazing how clearly they communicate their displeasure, considering that they're robots...)
+436	ユニィ	「ずっと片付けでお疲れでしょう。%D$vl1;景次様は少しお休みください」	"You must be tired from all the cleaning. Please take a little rest, Master Keiji."
+437	景次	「あー……助かります。正直、ずっと途方に暮れてたんで」	"Ah... Thanks. To be honest, I'm a bit overwhelmed here."
+438	ユニィ	「町の方達は、%D$vl1;酒盛りになるといつもこのような感じなのですか？%D$vl2;　まるで、%D$vl3;シャモーニ[いっか,1]一家のように豪快ですね」	"Are the townspeople always like this when they're intoxicated? They're almost as jolly as the Shamony Clan at their worst."
+439	景次	「ええ、祭りの後は大概こんなんですよ」	"Yeah, it ends up like this after pretty much every party or festival."
+440	景次	「いつもは志乃さんや茱萸子が片付けを手伝ってくれるんですけどねー、今日は先に帰ってしまって」	"Usually Shino and Kumiko help me clean up, but today they left without me."
+441		というか、一緒に帰ろうとしたのだが、俺だけ宴会に捕まったというのが正しいのだが。	Or rather, I tried to go home with them, but then got caught up in everyone else's merrymaking.
+442	ユニィ	「そうですか……%D$vl1;ふふ、%D$vl2;ララ様がいた頃のシャモーニ家を思い出しますね」	"Is that so... Heh heh, this reminds me of the Shamony Clan when Lady Lala was still around."
+443	景次	「ララさんもお酒大好きだったんですか？」	"Was she a big drinker or something?"
+444	ユニィ	「いえ、%D$vl1;全然弱かったですね。%D$vl2;ただ、%D$vl3;明るくて楽しくて、%D$vl4;いるだけでその場が賑やかになる人でした」	"No, she couldn't hold her liquor at all. She was always so bright and cheerful, though. Her mere presence was enough to liven up any party."
+445	景次	「そうですか……じゃあ、ララさんがいなくなった後はさぞかし静かだったでしょうね」	"I see... It must have seemed kind of quiet after she left, then."
+446	ユニィ	「ええ。%D$vl1;下の３姉妹の方々も暫くは酷く落ち込んでらっしゃいました。%D$vl2;――だから、%D$vl3;リリ様は[うみ,1]宇宙へと姉捜しに出られたのでしょうね」	"Indeed. For the longest time, the three youngest sisters were extremely dejected - that's partly why Lady Lily 'took to the seas' in search of her."
+447	景次	「……なんだかんだで姉妹想いですよね、あいつ」	"...She must really care about her sisters, despite everything she says."
+448	ユニィ	「ええ。私が惚れ込んだ%D$vl1;宇宙海賊ですから」	"Yes, very much so. She's the space pirate who won my heart, after all."
+449	景次	「なんか、羨ましいですね」	"I'm kind of jealous of you guys."
+450	ユニィ	「あ、ご安心を、%D$vl1;リリ様への親愛はあくまで宇宙海賊としてです。%D$vl2;性的な目で見ているのは景次様だけです」	"Oh, don't worry. My affection for Lady Lily is mere comradeship. You're the only one to have caught my eye %i1sexually%id, Master Keiji."
+451	景次	「ですから、近いですって」	"Um, you're really too close."
+452	ユニィ	「はぁ、景次様は奥手というかなんというか……%D$vl1;噂では、%D$vl2;この[ほし,1]惑星の殿方は、%D$vl3;ここまで迫られたら気のない相手でも既成事実の%D$vl4;ひとつやふたつこしらえるはずでは？」	"...*sigh* You're such a late bloomer, Master Keiji. Rumor has it that the men on this planet are quite willing to dive into an affair when they've been seduced like this, even if they're not that interested, initially, in the seductress herself."
+453	景次	「みんながみんなそうじゃないですよ」	"Don't lump us all together. Not everybody is like that."
+454	ユニィ	「しかし、ここまでくると、%D$vl1;私も雌としていささか自信をなくして……%D$vl2;もしや、相性が……しかし、%D$vl3;それだと……？」	"Though this does rather make me question my feminine charms... Could it be that we're not... compatible? But then...?"
+455	景次	「あのー、ユニさーん……？」	"Umm... Yunie...?"
+456		なにやらぶつぶつと考え込んでしまったぞ……。	She starts muttering to herself about something...
+457		かと思えば、ユニさんは一度深く頷き、ごそごそとなにかを取り出した。	Then she gives a big nod, and starts rummaging around for something.
+458	ユニィ	「景次様、少しおつきあいいただけますでしょうか？」	"Master Keiji, may I have a little of your time?"
+459	景次	「なんでしょうか――」	"What for?"
+460		――プシュ。	...*psssht*
+461	景次	「――って、なんですかその小瓶。今、なにを吹きかけました？！　睡眠薬ですか？！」	"...What's that little bottle? Did you just spray something on me!? Are you trying to roofie me!?"
+462	ユニィ	「そう構えないでください。ただの香水ですので」	"Please relax. It's just perfume."
+463	景次	「香水？　なんだ……香水か」	"Perfume? Standard, run-of-the-mill perfume...?"
+464	ユニィ	「しかし、睡眠薬ですか……なるほど、そういう手は思いつきませんでしたね……」	"But a sedative, hm...? I hadn't thought of that, but that's not a bad idea either."
+465	景次	「なら、そのまま忘れてください」	"I'd rather you forgot about that."
+466	ユニィ	「…………ニャン・ニャー」	"...Mew meoooow."
+467		ダメだ、あの顔は脳内メモにしっかり刻まれた顔だ。	Oh dear. She's obviously just made a mental note of my "suggestion."
+468	景次	「でも、なんで香水なんて……あ、これ、もしかしてユニさんがいつも使ってるものですか？」	"But why perfume...? Ah, is this the one you usually use yourself?"
+469	ユニィ	「いえ、私は――というより、我々ニャンコニアは基本的に香水を使いませんが……？」	"No, I don't use perfume - or rather, we Nyanconians generally never use it..."
+470	景次	「ああ、そうだったんですか。隣で作業してるときとか、なんかいい香りがするなーって思ってたんですがこの香水じゃなかったんですね……」	"Oh, I see. Whenever I'm working beside you, I always notice this nice fragrance - it's not your perfume...?"
+471	ユニィ	「…………」	"..."
+472	景次	「――って、すみません。なんか今の、セクハラっぽいですよね、忘れてください」	"...Ah, I'm sorry. That must have come out wrong. Please forget I said that."
+473	ユニィ	「これは、脈有り、ですね」	"That means that there's still hope... Right?"
+474	景次	「え、なにが？」	"Huh? Hope for what?"
+475	ユニィ	「匂いというのは本能的なものです。それが合う合わないというのは、お互いの相性において大事な要素と言えますので」	"Scent is a matter of instinct. If you find another's scent pleasant, it means you're compatible with them. They say it's an important factor in determining your personal chemistry."
+476	ユニィ	「そこで、景次様のことを想って作ったこの香水を、是非とも試していただきたかったのです」	"That's why I created this perfume, with you in mind. I'd love for you to try it out."
+477	景次	「なるほど、そういうことでしたか……」	"I see, so that's what this is all about..."
+478	ユニィ	「はぁ……じっくりと嗅いでみてください、いかがでしょうか？」	"Huff... Please give it a good sniff. How do you like it?"
+479	景次	「あ……はい、えと……くんくん、くんくん……」	"Ah... OK, here goes... *sniff* *sniff*... *sniff* *sniff*..."
+480		言われたとおり、素直に匂いを嗅いでみる。	I do exactly as I'm told.
+481		さっきの反応から、変な薬とかではないみたいだし……。	Based on what she said earlier, it does at least seem that the perfume's drug-free...
+482	景次	「あ……いい匂い、だと思います」	"Oh... This actually smells pretty nice."
+483	ユニィ	「ほう……！　もっと詳しく！」	"Oho...! Please, tell me more!"
+484		自作の物が褒められたのがよっぽど嬉しかったのか、ユニさんが前のめりになる。	Yunie leans forward. She must be very happy receiving praise for something that she made herself.
+485	景次	「えと、詳しいことはわかりませんが。不快な匂いではないです」	"Um, I couldn't really go into it in any detail, but... it's certainly not an unpleasant scent."
+486	ユニィ	「ほう！　不快ではない！」	"Oho! Not unpleasant!"
+487	景次	「そうですね、ちょっとクセはありますが、残り香が切ないというか……出来ればもっと嗅いでいたいような……」	"No... It's a little peculiar, but this bittersweet base note is pretty intoxicating - it actually makes me want to sniff it some more..."
+488	ユニィ	「ほう！　ほうほうほう！　もっと嗅いでいたいと！」	"Oho! Oho, oho, oho! You say you want more!"
+489		――プシュ！　――プシュ！　――プシュ！！	...*psssht*! ...*psssht*! ...*psssht*!
+490	景次	「ちょ、ユ、ユニさん、これは、かけ過ぎっ……！」	"Hey, Y-Yunie, that's... a little too much...!"
+491	ユニィ	「いかがですか、景次様！　私の香水……いかがですかっ！」	"What do you think, Master Keiji!? Please have more... of my perfume!"
+492	景次	「わ、わかりましたから。いい匂いなのは認めますから――、もういいですって！」	"OK, OK. I admit that it's a nice scent, but I've had enough now!"
+493	ユニィ	「はーっ、はーっ、はーっ……！」	"Huff! Huff! Huff...!"
+494	景次	「こ、怖い、落ち着いてユニさん！」	"Y-you're scaring me, Yunie! Please, calm down!"
+495	ユニィ	「ハ――ッ！　コレは申しわけございません、私としたことが、つい歓喜のあまり我を失ってぶっかけてしまいました！」	"...*gasp*! I'm so terribly sorry. I'm just beside myself with happiness - I couldn't help but spray you with a bit more!"
+496	景次	「あはは……まあ、一生懸命作ったものを褒めてもらえると嬉しいですからね、わかりますよ」	"Ahaha... Well, I'm sure you did your best to make your perfume, so you must be happy that it went down well. I totally get it."
+497	ユニィ	「……ええ、今、最高にときめいております。この感動！　興奮！　久しく忘れていた感情です」	"Indeed. I'm quite overcome with excitement! I'm so touched! So moved! I'd almost forgotten what it is to feel these kinds of emotions."
+498	景次	「ユニさん、意外と情熱的ですよね。でも、その香水ならどんな男でもイチコロですよ」	"Yunie, I'd never have expected such passion from you! But I'm sure you can get any man you want with that perfume."
+499	ユニィ	「そんな、勘違いなさらないでください。この香水は景次様を想って作った特別製です。そのように、誰彼構わずぶっかけるようなふしだらなことは致しません」	"No, please don't misunderstand my intentions. I made this perfume especially for you, Master Keiji. I'm not going to wander around spraying it on everyone like some kind of slut."
+500	景次	「あはは……そりゃ光栄です」	"Ahaha... What an honor."
+501	景次	「それにしても、やたらいい匂いですけど、なんの香水なんですか？」	"Anyway, it's a really nice scent - what's it made of?"
+502	ユニィ	「ああ、これはですね――」	"Ah, let me show you..."
+503		と、ユニさんが小瓶を掲げて見せたところで気付く。	Yunie holds the bottle up in front of my face, but then I realize...
+504	景次	「あー、中身、なくなっちゃってますね」	"Ah, it's all gone."
+505	ユニィ	「ああ……私としたことが、調子に乗って使い果たしてしまいました」	"Oh... I must have gotten carried away and used it all up."
+506	景次	「それは残念ですね……」	"That's too bad..."
+507	ユニィ	「まだまだ嗅ぎたかったですか？　物足りないと？」	"You wanted to smell it some more, right? You're not satisfied yet, are you?"
+508	景次	「いや、さすがに今はもう遠慮しますけど。まあ……たまになら、歓迎ですよ」	"No, it might be nice once in a while, but... I'll hold back for now."
+509	ユニィ	「そうですか……では、いつでも嗅げるように新しいのをお作りしてお渡ししますね」	"I see... In that case, I'll make you up some more, so you can take a whiff of it whenever you want."
+510	景次	「ええ？！　いや、いいですって。俺、日頃香水なんてつけないんで！」	"Huh!? No, it's fine, really. I never usually wear cologne!"
+511	ユニィ	「いえ、遠慮なさらずに。私を思い出したいときや、[・]そ[・]う[・]い[・]う[・]と[・]きにお使いください！」	"Please, don't hold back. You're free to use it whenever you want to think of me - whenever you're 'in the mood,' as it were."
+512	景次	「いやいや、そういうときってなんですか……」	"Hold on, what does that mean...?"
+513	ユニィ	「まさか、ここまで景次様に喜んでいただけるとは……私たちの相性は銀河の壁を越えてバッチリですね」	"I didn't expect this to gratify you so, Master Keiji... Our love may indeed be strong enough to overcome the intergalactic cultural barrier between us."
+514	ユニィ	「ともかく、至急原料を用意して作って参りますので、少々お待ちください」	"At any rate, I'll go and prepare the ingredients right away, if you'll wait just a moment."
+515	景次	「え、ちょっと、ユニさん？　どこに――？！」	"Huh? Wait, Yunie? Where are you going!?"
+516	ユニィ	「トイレです」	"To the lavatory."
+517	景次	「――ああ、トイレですか」	"...Oh, the toilet?"
+518	景次	「え、原料を用意しに……行くんじゃ…………」	"Huh? Weren't you going... to get ingredients...?"
+519	景次	「…………」	"..."
+520	景次	「！？！？！？！？！？！？！？！？！？！？」	"...!?!?!?!?!?!?!?!?!?!?"
