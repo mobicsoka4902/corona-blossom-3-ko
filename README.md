@@ -1,4 +1,4 @@
-# Corona Blossom Vol.3 Journey to the Stars 비공식 한국어 패치 v1.0.0
+# Corona Blossom Vol.3 Journey to the Stars 비공식 한국어 패치 v1.0.1
 
 개인이 만든 무료·비영리 팬 한국어 패치입니다.
 원작사 Frontwing과 공식 배포처가 제작하거나 승인한 공식 제품이 아닙니다.
@@ -72,8 +72,9 @@ Frontwing이 만든 비주얼 노벨 「코로나 블라썸」 시리즈의 세 
 
 ## 패치 파일 정보
 
-- `patch3.xp3` — 6,731,351 bytes, MD5 `54c67b131e38f2b5653f13989c79787b`
+- `patch3.xp3` — 6,731,321 bytes, MD5 `7c14c2dcc076226af5970601859fd275`
 
 ## 변경 기록
 
+- v1.0.1 — 오역 수정(전체 정독 결과 반영, 대사 6줄)
 - v1.0.0 — 첫 공개판
